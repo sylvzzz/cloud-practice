@@ -45,6 +45,15 @@ export default function Lesson({
   const detail = lessonDetails[concept.id];
   const completed = p.lessons.includes(concept.id);
   const domain = domains.find((d) => d.id === concept.domain);
+  const domainTopics = concepts.filter((c) => c.domain === concept.domain);
+  const domainCompleted = domainTopics.filter((c) =>
+    p.lessons.includes(c.id),
+  ).length;
+  const nextLesson =
+    domainTopics
+      .slice(domainTopics.indexOf(concept) + 1)
+      .find((c) => !p.lessons.includes(c.id)) ??
+    concepts.find((c) => c.id !== concept.id && !p.lessons.includes(c.id));
   const relatedComparisons = comparisons.filter((c) =>
     c.items.includes(concept.id),
   );
@@ -65,8 +74,8 @@ export default function Lesson({
           {service && <span className="badge">{t(service.category)}</span>}
           {completed && <span className="badge green">{t("Completed")}</span>}
         </div>
-        <h1>{concept.name}</h1>
-        <p className="lead">{concept.summary}.</p>
+        <h1>{t(concept.name)}</h1>
+        <p className="lead">{t(concept.summary)}.</p>
         <div className="lesson-actions">
           <Link className="primary" to={"/practice?concept=" + concept.id}>
             {t("Practice this topic")} <ArrowRight size={17} />
@@ -88,33 +97,48 @@ export default function Lesson({
           </button>
         </div>
       </div>
+      <div className="lesson-coverage">
+        <span>
+          {t("Lesson progress")}{" "}
+          <strong>
+            {domainCompleted}/{domainTopics.length}
+          </strong>
+        </span>
+        <div className="progress">
+          <div
+            style={{
+              width: `${(domainCompleted / domainTopics.length) * 100}%`,
+            }}
+          />
+        </div>
+      </div>
       <Diagram key={concept.id} flow={concept.flow} name={concept.name} />
       <Special key={concept.id} name={concept.name} />
       <section className="card lesson-section">
         <h2>
           <BookOpen size={22} /> {t("What it is and how it works")}
         </h2>
-        <p>{detail.how}</p>
+        <p>{t(detail.how)}</p>
       </section>
       <div className="lesson-grid">
         <section className="card lesson-section">
           <h2>
             <Code2 size={22} /> {t("Real-world example")}
           </h2>
-          <p>{detail.example}</p>
+          <p>{t(detail.example)}</p>
         </section>
         <section className="card lesson-section">
           <h2>
             <CircleHelp size={22} /> {t("Common confusion")}
           </h2>
-          <p>{detail.pitfall}</p>
+          <p>{t(detail.pitfall)}</p>
         </section>
       </div>
       <section className="card lesson-section exam-focus">
         <h2>
           <Target size={23} /> {t("How to recognize it on the exam")}
         </h2>
-        <p>{detail.exam}</p>
+        <p>{t(detail.exam)}</p>
         <div className="lesson-actions">
           <Link className="secondary" to={"/practice?concept=" + concept.id}>
             {t("Try practice questions")} <ArrowRight size={16} />
@@ -128,7 +152,7 @@ export default function Lesson({
               <Wallet size={22} /> {t("What drives cost")}
             </h2>
             <p>
-              {service.pricing}
+              {t(service.pricing)}
               {t(
                 ". Check the official pricing documentation for current rates, dimensions and eligibility.",
               )}
@@ -138,7 +162,7 @@ export default function Lesson({
             <h2>
               <Lightbulb size={22} /> {t("Remember this use case")}
             </h2>
-            <p>{concept.example}.</p>
+            <p>{t(concept.example)}.</p>
           </section>
         </div>
       )}
@@ -146,7 +170,7 @@ export default function Lesson({
         <details className="card lesson-section">
           <summary>{t("Approximate Google Cloud equivalent")}</summary>
           <p>
-            {service.gcp}
+            {t(service.gcp)}
             {t(
               ". This is a conceptual comparison; capabilities and pricing differ. Consult each provider's current documentation.",
             )}
@@ -160,7 +184,7 @@ export default function Lesson({
             <div className="lesson-related">
               {relatedComparisons.map((c) => (
                 <Link key={c.id} to={"/compare?id=" + c.id}>
-                  {c.name}
+                  {t(c.name)}
                   <ArrowRight size={16} />
                 </Link>
               ))}
@@ -170,7 +194,7 @@ export default function Lesson({
             <div className="lesson-related">
               {related.map((id) => (
                 <Link key={id} to={"/learn?id=" + id}>
-                  {concepts.find((c) => c.id === id)?.name}
+                  {t(concepts.find((c) => c.id === id)?.name ?? "")}
                   <ArrowRight size={16} />
                 </Link>
               ))}
@@ -199,6 +223,41 @@ export default function Lesson({
           </a>
         </div>
       </section>
+      <div className="card lesson-next">
+        <div>
+          <h3>
+            {nextLesson ? t("Next lesson") : t("Check your exam readiness")}
+          </h3>
+          <p>
+            {t(
+              nextLesson?.name ||
+                "Put your knowledge to the test in a timed simulation.",
+            )}
+          </p>
+        </div>
+        <button
+          className="secondary"
+          aria-pressed={completed}
+          onClick={() =>
+            set((x) => ({
+              ...x,
+              lessons: completed
+                ? x.lessons.filter((id) => id !== concept.id)
+                : [...new Set([...x.lessons, concept.id])],
+            }))
+          }
+        >
+          <Check size={17} />{" "}
+          {completed ? t("Lesson complete") : t("Mark lesson complete")}
+        </button>
+        <Link
+          className="primary"
+          to={nextLesson ? `/learn?id=${nextLesson.id}` : "/exams"}
+        >
+          {nextLesson ? t("Continue learning") : t("Take a mock exam")}{" "}
+          <ArrowRight size={16} />
+        </Link>
+      </div>
     </article>
   );
 }

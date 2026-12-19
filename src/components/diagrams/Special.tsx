@@ -209,7 +209,7 @@ export default function Special({ name }: { name: string }) {
               onClick={() => setSelected(row[0])}
             >
               <Database size={25} />
-              <strong>{row[0]}</strong>
+              <strong>{t(row[0])}</strong>
               <small>
                 {t(row[1])} {t("access")}
               </small>
@@ -270,7 +270,7 @@ export default function Special({ name }: { name: string }) {
         <p>{t("Select a component to understand its role in the VPC.")}</p>
         <div className="vpc-diagram">
           <Globe size={30} />
-          <span>Internet</span>
+          <span>{t("Internet")}</span>
           <ArrowDown />
           <button
             onClick={() => setSelected("Internet Gateway")}
@@ -301,7 +301,7 @@ export default function Special({ name }: { name: string }) {
                     onClick={() => setSelected("NAT Gateway")}
                   >
                     <Shield />
-                    NAT Gateway
+                    {t("NAT Gateway")}
                   </button>
                 </div>
                 <ArrowRight />
@@ -405,7 +405,7 @@ export default function Special({ name }: { name: string }) {
           {t("Example values only, not AWS prices or guaranteed discounts.")}
         </p>
         {[
-          ["On-Demand", 100],
+          [t("On-Demand"), 100],
           [t("Reserved commitment"), 65],
           [t("Savings Plans commitment"), 65],
           [t("Spot (interruptible)"), 30],

@@ -1,4 +1,4 @@
-import { translate } from "../../utils/language";
+import { translate, matchesSearch } from "../../utils/language";
 import {
   BarChart3,
   Bookmark,
@@ -66,8 +66,10 @@ export default function App() {
   const route = useLocation();
   const matches = query.trim()
     ? concepts
-        .filter((c) =>
-          c.name.toLowerCase().includes(query.trim().toLowerCase()),
+        .filter(
+          (c) =>
+            matchesSearch(p.language, c.name, query) ||
+            matchesSearch(p.language, c.summary, query),
         )
         .slice(0, 8)
     : [];
@@ -80,7 +82,7 @@ export default function App() {
   const { page = "" } = useParams();
   useLayoutEffect(() => {
     document.documentElement.classList.toggle("light", p.theme === "light");
-    document.documentElement.lang = p.language ?? "en";
+    document.documentElement.lang = p.language === "pt" ? "pt-PT" : "en";
   }, [p.theme, p.language]);
   useEffect(() => {
     try {
@@ -171,23 +173,27 @@ export default function App() {
           </button>
           <Link to="/" className="brand" onClick={() => setMobile(false)}>
             <div className="brand-icon">
-              <Cloud size={24} />
+              <Cloud size={25} />
             </div>
             <div>
-              AWS Cloud<span> Practice</span>
-              <small>{t("CLF-C02 STUDY PLATFORM")}</small>
+              Cloud<span>Practice</span>
+              <small>{"AWS · CLF-C02"}</small>
             </div>
           </Link>
           <div className="nav-label">{t("WORKSPACE")}</div>
           {nav.map(([label, path, Icon], i) => (
             <React.Fragment key={path}>
+              {i === 1 && <div className="nav-label">{t("LEARN")}</div>}
               {i === 5 && (
                 <div className="nav-label">{t("PRACTICE & REVIEW")}</div>
               )}
               {i === 10 && <div className="nav-label">{t("INSIGHTS")}</div>}
               <NavLink end to={"/" + path} onClick={() => setMobile(false)}>
                 <Icon size={18} />
-                {t(label)}
+                <span>{t(label)}</span>
+                {path === "bookmarks" && p.bookmarks.length > 0 && (
+                  <span className="nav-count">{p.bookmarks.length}</span>
+                )}
               </NavLink>
             </React.Fragment>
           ))}
@@ -196,7 +202,7 @@ export default function App() {
               <GraduationCap size={22} />
               <div>
                 <strong>CLF-C02</strong>
-                <small>Cloud Practitioner</small>
+                <small>{t("Cloud Practitioner")}</small>
               </div>
             </div>
             <span className={"local-dot" + (saved ? "" : " unsaved")} />{" "}
@@ -250,7 +256,8 @@ export default function App() {
                   {matches.length ? (
                     matches.map((c) => (
                       <button key={c.id} onClick={() => openConcept(c.id)}>
-                        {c.name}
+                        <Cloud size={16} /> <span>{t(c.name)}</span>{" "}
+                        <ChevronRight size={14} />
                       </button>
                     ))
                   ) : (

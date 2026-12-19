@@ -19,23 +19,24 @@ export default function Preferences() {
       <div className="card setup settings-group">
         <h3>{t("Appearance")}</h3>
         <label>
-          {t("Interface language")}
+          {t("Language")}
           <select
+            aria-label={t("Language")}
             value={p.language ?? "en"}
             onChange={(e) => {
               const language = e.target.value === "pt" ? "pt" : "en";
               set((x) => ({ ...x, language }));
             }}
           >
-            <option value="en" lang="en">
-              English
-            </option>
-            <option value="pt" lang="pt">
-              Português
-            </option>
+            <option value="en">{t("English")}</option>
+            <option value="pt">{t("Portuguese")}</option>
           </select>
         </label>
-        <p>{t("Study content is currently available in English.")}</p>
+        <p>
+          {t(
+            "The selected language applies to the entire platform, including study content and exams.",
+          )}
+        </p>
         <button
           className="secondary"
           onClick={() =>

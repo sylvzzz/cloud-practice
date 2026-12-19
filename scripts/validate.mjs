@@ -129,3 +129,116 @@ for (const [id, entry] of Object.entries(details)) {
   if (entry.flow) assert(entry.flow.length >= 2);
   assert(/^https:\/\/(docs\.)?aws\.amazon\.com\//.test(entry.reference));
 }
+
+// A missing localized value must fail validation before new study material ships.
+const portuguese = {
+  ...read("pt-content"),
+  ...JSON.parse(fs.readFileSync("src/utils/pt.json", "utf8")),
+};
+const localizedFields = new Set([
+  "name",
+  "summary",
+  "example",
+  "question",
+  "answer",
+  "text",
+  "explanation",
+  "examTip",
+  "how",
+  "pitfall",
+  "exam",
+  "pricing",
+  "flow",
+  "rationale",
+  "benefit",
+  "limitation",
+  "alternative",
+  "category",
+  "avoid",
+  "features",
+  "gcp",
+  "services",
+]);
+const localizedSources = new Set();
+function collectLocalizedFields(value, localizable = false) {
+  if (typeof value === "string" && localizable && value)
+    localizedSources.add(value);
+  else if (Array.isArray(value))
+    value.forEach((item) => collectLocalizedFields(item, localizable));
+  else if (value && typeof value === "object") {
+    for (const [key, item] of Object.entries(value)) {
+      collectLocalizedFields(item, localizedFields.has(key));
+    }
+  }
+}
+for (const source of [
+  domains,
+  concepts,
+  services,
+  comparisons,
+  architectures,
+  flashcards,
+  details,
+  all,
+  ...domains.map((d) => read("lessons/" + d.id)),
+])
+  collectLocalizedFields(source);
+const missing = [...localizedSources].filter(
+  (source) => !Object.hasOwn(portuguese, source) || !portuguese[source].trim(),
+);
+assert.deepEqual(missing, [], "Missing Portuguese study content");
+for (const concept of concepts)
+  assert.equal(
+    portuguese[concept.name],
+    concept.name,
+    "Preserve English AWS and technical names",
+  );
+assert.equal(
+  new Set(all.map((q) => portuguese[q.question])).size,
+  all.length,
+  "Localized questions must remain distinct",
+);
+for (const q of all) {
+  assert.equal(
+    new Set(q.options.map((o) => portuguese[o.text])).size,
+    q.options.length,
+    `Localized answer choices must remain distinct: ${q.id}`,
+  );
+}
+console.log(
+  `Validated ${localizedSources.size} localized study strings and preserved technical names.`,
+);
+const fixedTerms = [
+  "load balancer",
+  "horizontal scaling",
+  "vertical scaling",
+  "scalability",
+  "elasticity",
+  "Availability Zone",
+  "IAM role",
+  "IAM user",
+  "IAM group",
+  "IAM policy",
+  "security group",
+  "NAT Gateway",
+  "Internet Gateway",
+  "bucket",
+  "serverless",
+  "failover",
+  "snapshot",
+  "VPC endpoint",
+  "root user",
+  "object storage",
+  "block storage",
+  "file storage",
+];
+for (const term of fixedTerms) {
+  const pattern = new RegExp(`\\b${term}s?\\b`, "i");
+  for (const source of localizedSources) {
+    if (pattern.test(source))
+      assert(
+        pattern.test(portuguese[source]),
+        `Technical terminology changed: ${term}: ${source}`,
+      );
+  }
+}

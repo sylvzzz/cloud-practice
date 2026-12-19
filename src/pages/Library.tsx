@@ -1,6 +1,25 @@
 import { useTranslation } from "../hooks/progress";
+import { matchesSearch } from "../utils/language";
 import Lesson, { lessonDetails } from "../components/learning/Lesson";
-import { ArrowRight, Cloud, GitCompare, Network, Search } from "lucide-react";
+import {
+  ArrowRight,
+  CheckCircle2,
+  Cloud,
+  GitCompare,
+  Network,
+  Search,
+  ShieldCheck,
+  Boxes,
+  Wallet,
+  Activity,
+  Bot,
+  Database,
+  HardDrive,
+  Mail,
+  Server,
+  ArrowLeftRight,
+  Monitor,
+} from "lucide-react";
 import { useEffect, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import Diagram from "../components/diagrams/Diagram";
@@ -14,6 +33,22 @@ import {
   domains,
   services,
 } from "../utils/data";
+const categoryIcons: Record<string, typeof Cloud> = {
+  Compute: Server,
+  Storage: HardDrive,
+  Databases: Database,
+  Networking: Network,
+  Security: ShieldCheck,
+  Messaging: Mail,
+  Management: Activity,
+  Billing: Wallet,
+  Migration: ArrowLeftRight,
+  "AI/ML": Bot,
+  "Analytics & AI": Activity,
+  "End User Computing": Monitor,
+};
+const domainIcons = [Cloud, ShieldCheck, Boxes, Wallet];
+
 export default function Library({
   kind,
 }: {
@@ -23,7 +58,8 @@ export default function Library({
   const [params, setParams] = useSearchParams();
   const [query, setQuery] = useState(""),
     [filter, setFilter] = useState(params.get("domain") || "all"),
-    [open, setOpen] = useState(params.get("id") || "");
+    [open, setOpen] = useState(params.get("id") || ""),
+    [completion, setCompletion] = useState("all");
   const { p } = useProgress();
   const [inspect, setInspect] = useState("");
   const list =
@@ -47,12 +83,16 @@ export default function Library({
   }, [params]);
   const filtered = list.filter(
     (x) =>
-      (x.name.toLowerCase().includes(query.trim().toLowerCase()) ||
-        ("summary" in x &&
-          x.summary.toLowerCase().includes(query.trim().toLowerCase()))) &&
+      (matchesSearch(p.language, x.name, query) ||
+        ("summary" in x && matchesSearch(p.language, x.summary, query))) &&
       (filter === "all" ||
         ("category" in x && x.category === filter) ||
-        ("domain" in x && x.domain === filter)),
+        ("domain" in x && x.domain === filter)) &&
+      (kind !== "learn" ||
+        completion === "all" ||
+        (completion === "completed"
+          ? p.lessons.includes(x.id)
+          : !p.lessons.includes(x.id))),
   );
   return (
     <>
@@ -94,7 +134,7 @@ export default function Library({
             <Lesson key={concept.id} concept={concept} service={service} />
           ) : (
             <div className="card lesson-detail">
-              <h2>{item.name}</h2>
+              <h2>{t(item.name)}</h2>
               {compare && (
                 <>
                   <div className="overflow-auto">
@@ -111,9 +151,9 @@ export default function Library({
                           const c = concepts.find((x) => x.id === id)!;
                           return (
                             <tr key={id}>
-                              <td>{c.name}</td>
-                              <td>{c.summary}</td>
-                              <td>{c.example}</td>
+                              <td>{t(c.name)}</td>
+                              <td>{t(c.summary)}</td>
+                              <td>{t(c.example)}</td>
                             </tr>
                           );
                         })}
@@ -125,14 +165,14 @@ export default function Library({
                       const c = concepts.find((x) => x.id === id)!;
                       return (
                         <div className="card" key={id}>
-                          <h3>{c.name}</h3>
-                          <p>{c.summary}</p>
+                          <h3>{t(c.name)}</h3>
+                          <p>{t(c.summary)}</p>
                           <Diagram name={c.name} flow={c.flow} />
                           <Special name={c.name} />
                           <h4>{t("Choose when")}</h4>
-                          <p>{lessonDetails[id].example}</p>
+                          <p>{t(lessonDetails[id].example)}</p>
                           <h4>{t("Exam distinction")}</h4>
-                          <p>{lessonDetails[id].exam}</p>
+                          <p>{t(lessonDetails[id].exam)}</p>
                           <Link className="orange" to={"/learn?id=" + id}>
                             {t("Read full lesson →")}
                           </Link>
@@ -148,7 +188,7 @@ export default function Library({
               )}
               {architecture && (
                 <>
-                  <p className="lead">{architecture.summary}</p>
+                  <p className="lead">{t(architecture.summary)}</p>
                   <Diagram
                     key={architecture.id}
                     name={architecture.name}
@@ -160,26 +200,28 @@ export default function Library({
                   {architecture.flow.map((s, i) => (
                     <div className="list-row" key={i}>
                       <span className="badge">{i + 1}</span>
-                      <strong>{s}</strong>
+                      <strong>{t(s)}</strong>
                       <span>
-                        {concepts.find((c) => c.name === s)?.summary ||
-                          t("Initiates or receives the flow.")}
+                        {t(
+                          concepts.find((c) => c.name === s)?.summary ||
+                            "Initiates or receives the flow.",
+                        )}
                       </span>
                     </div>
                   ))}
                   <h3>{t("Why these services?")}</h3>
-                  <p>{architecture.rationale}</p>
+                  <p>{t(architecture.rationale)}</p>
                   <h3>{t("Benefits")}</h3>
-                  <p>{architecture.benefit}</p>
+                  <p>{t(architecture.benefit)}</p>
                   <h3>{t("Limitations")}</h3>
-                  <p>{architecture.limitation}</p>
+                  <p>{t(architecture.limitation)}</p>
                   <h3>{t("Alternative")}</h3>
-                  <p>{architecture.alternative}</p>
+                  <p>{t(architecture.alternative)}</p>
                   {inspect && service && (
                     <div className="card mt-4">
-                      <h3>{service.name}</h3>
-                      <p>{service.summary}</p>
-                      <p>{service.example}</p>
+                      <h3>{t(service.name)}</h3>
+                      <p>{t(service.summary)}</p>
+                      <p>{t(service.example)}</p>
                       <Link to={"/services?id=" + service.id}>
                         {t("Full documentation →")}
                       </Link>
@@ -193,7 +235,7 @@ export default function Library({
                         to={"/practice?concept=" + id}
                       >
                         {t("Practice")}{" "}
-                        {concepts.find((c) => c.id === id)?.name}
+                        {t(concepts.find((c) => c.id === id)?.name ?? "")}
                       </Link>
                     ))}
                   </div>
@@ -206,7 +248,8 @@ export default function Library({
         <>
           {kind === "learn" && (
             <div className="learning-domain-picker">
-              {domains.map((domain) => {
+              {domains.map((domain, i) => {
+                const Icon = domainIcons[i];
                 const topics = concepts.filter((c) => c.domain === domain.id);
                 const completed = topics.filter((c) =>
                   p.lessons.includes(c.id),
@@ -226,6 +269,9 @@ export default function Library({
                     }
                   >
                     <span className="learning-domain-name">
+                      <span className={`domain-icon d${i}`}>
+                        <Icon size={20} />
+                      </span>
                       {t(domain.name)}
                       <span className="badge">
                         {domain.weight}
@@ -257,6 +303,17 @@ export default function Library({
                 onChange={(e) => setQuery(e.target.value)}
               />
             </div>
+            {kind === "learn" && (
+              <select
+                aria-label={t("Filter by completion")}
+                value={completion}
+                onChange={(e) => setCompletion(e.target.value)}
+              >
+                <option value="all">{t("All lessons")}</option>
+                <option value="pending">{t("To complete")}</option>
+                <option value="completed">{t("Completed")}</option>
+              </select>
+            )}
             {(kind === "services" || kind === "learn") && (
               <select
                 aria-label={t("Filter library")}
@@ -296,6 +353,7 @@ export default function Library({
                 className="secondary mt-4"
                 onClick={() => {
                   setQuery("");
+                  setCompletion("all");
                   setFilter("all");
                   setParams({});
                 }}
@@ -305,45 +363,71 @@ export default function Library({
             </div>
           )}
           <div className="library-grid">
-            {filtered.map((x) => (
-              <button
-                className="card library-card"
-                key={x.id}
-                onClick={() =>
-                  setParams({
-                    id: x.id,
-                    ...(filter === "all" ? {} : { domain: filter }),
-                  })
-                }
-              >
-                <div className="domain-icon d2">
-                  {kind === "architecture" ? (
-                    <Network />
-                  ) : kind === "compare" ? (
-                    <GitCompare />
-                  ) : (
-                    <Cloud />
+            {filtered.map((x) => {
+              const category =
+                "category" in x && typeof x.category === "string"
+                  ? x.category
+                  : undefined;
+              const domainIndex =
+                "domain" in x ? domains.findIndex((d) => d.id === x.domain) : 2;
+              const Icon =
+                kind === "architecture"
+                  ? Network
+                  : kind === "compare"
+                    ? GitCompare
+                    : category
+                      ? categoryIcons[category] || Cloud
+                      : domainIcons[domainIndex] || Cloud;
+              return (
+                <button
+                  className="card library-card"
+                  key={x.id}
+                  onClick={() =>
+                    setParams({
+                      id: x.id,
+                      ...(filter === "all" ? {} : { domain: filter }),
+                    })
+                  }
+                >
+                  <div className="library-card-top">
+                    <span className={`domain-icon d${domainIndex}`}>
+                      <Icon size={22} />
+                    </span>
+                    {category && <small>{t(category)}</small>}
+                  </div>
+                  <h3>{t(x.name)}</h3>
+                  {(kind === "learn" || kind === "services") &&
+                    p.lessons.includes(x.id) && (
+                      <span className="library-complete">
+                        <CheckCircle2 size={14} />
+                        {t("Completed")}
+                      </span>
+                    )}
+                  <p>
+                    {"summary" in x
+                      ? t(x.summary)
+                      : "flow" in x && Array.isArray(x.flow)
+                        ? x.flow.map(t).join(" → ")
+                        : "items" in x
+                          ? x.items.length + t(" related concepts")
+                          : ""}
+                  </p>
+                  {kind === "architecture" && "flow" in x && (
+                    <span className="architecture-preview">
+                      {x.flow.map((node, i) => (
+                        <span key={i}>
+                          {i > 0 && <ArrowRight size={12} />}
+                          {t(node)}
+                        </span>
+                      ))}
+                    </span>
                   )}
-                </div>
-                <h3>{x.name}</h3>
-                {(kind === "learn" || kind === "services") &&
-                  p.lessons.includes(x.id) && (
-                    <span className="badge green">{t("Completed")}</span>
-                  )}
-                <p>
-                  {"summary" in x
-                    ? x.summary
-                    : "flow" in x && Array.isArray(x.flow)
-                      ? x.flow.join(" → ")
-                      : "items" in x
-                        ? x.items.length + t(" related concepts")
-                        : ""}
-                </p>
-                <span className="orange">
-                  {t("Explore")} <ArrowRight size={14} />
-                </span>
-              </button>
-            ))}
+                  <span className="orange">
+                    {t("Explore")} <ArrowRight size={14} />
+                  </span>
+                </button>
+              );
+            })}
           </div>
         </>
       )}

@@ -361,7 +361,7 @@ export default function Diagram({
   return (
     <section
       className="diagram learning-diagram"
-      aria-label={name + t(" interactive walkthrough")}
+      aria-label={t(name) + t(" interactive walkthrough")}
     >
       <div className="diagram-heading">
         <div>

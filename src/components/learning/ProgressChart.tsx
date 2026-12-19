@@ -5,76 +5,116 @@ import {
   CartesianGrid,
   Line,
   LineChart,
+  ReferenceLine,
   ResponsiveContainer,
   Tooltip,
   XAxis,
   YAxis,
 } from "recharts";
 
-type Datum = { name: string; score: number };
+type Activity = { name: string; correct: number; incorrect: number };
+type ExamScore = { name: string; score: number };
 
 export default function ProgressChart({
-  data,
-  history = false,
+  activity,
+  history,
 }: {
-  data: Datum[];
-  history?: boolean;
+  activity?: Activity[];
+  history?: ExamScore[];
 }) {
   const t = useTranslation();
   const axes = [
     <CartesianGrid
       key="grid"
       vertical={false}
-      strokeDasharray="3 3"
       stroke="var(--border)"
+      strokeDasharray="3 4"
     />,
     <XAxis
       key="x"
       dataKey="name"
-      tick={{ fill: "var(--muted)", fontSize: 12 }}
+      axisLine={false}
+      tickLine={false}
+      tickMargin={10}
+      minTickGap={20}
+      tick={{ fill: "var(--muted)", fontSize: 11 }}
     />,
     <YAxis
       key="y"
-      domain={[0, 100]}
-      tick={{ fill: "var(--muted)", fontSize: 12 }}
+      domain={history ? [0, 100] : [0, "auto"]}
+      allowDecimals={false}
+      axisLine={false}
+      tickLine={false}
+      width={34}
+      tick={{ fill: "var(--muted)", fontSize: 11 }}
+      tickFormatter={(value) => (history ? `${value}%` : String(value))}
     />,
     <Tooltip
       key="tip"
       contentStyle={{
         background: "var(--surface)",
         borderColor: "var(--border)",
-        borderRadius: 12,
+        borderRadius: 10,
         color: "var(--text)",
+        boxShadow: "var(--shadow)",
       }}
       itemStyle={{ color: "var(--text)" }}
       cursor={{ fill: "var(--accent-soft)" }}
     />,
   ];
   return (
-    <ResponsiveContainer width="100%" height={220}>
-      {history ? (
-        <LineChart data={data}>
-          {axes}
-          <Line
-            name={t("Score (%)")}
-            dataKey="score"
-            stroke="var(--accent-fill)"
-            strokeWidth={2}
-            isAnimationActive={false}
-          />
-        </LineChart>
-      ) : (
-        <BarChart data={data}>
-          {axes}
-          <Bar
-            name={t("Accuracy (%)")}
-            dataKey="score"
-            fill="var(--accent-fill)"
-            radius={[6, 6, 0, 0]}
-            isAnimationActive={false}
-          />
-        </BarChart>
-      )}
-    </ResponsiveContainer>
+    <div className="progress-chart">
+      <ResponsiveContainer width="100%" height={210}>
+        {history ? (
+          <LineChart
+            data={history}
+            margin={{ left: 0, right: 12, top: 8, bottom: 4 }}
+            accessibilityLayer
+          >
+            {axes}
+            <ReferenceLine y={85} stroke="var(--muted)" strokeDasharray="4 4" />
+            <Line
+              name={t("Score (%)")}
+              dataKey="score"
+              type="monotone"
+              stroke="var(--accent-fill)"
+              strokeWidth={3}
+              dot={{
+                r: 4,
+                fill: "var(--accent-fill)",
+                stroke: "var(--surface)",
+              }}
+              isAnimationActive={false}
+            />
+          </LineChart>
+        ) : (
+          <BarChart
+            data={activity}
+            margin={{ left: 0, right: 6, top: 8, bottom: 4 }}
+            accessibilityLayer
+          >
+            {axes}
+            <Bar
+              name={t("Correct")}
+              dataKey="correct"
+              stackId="answers"
+              fill="var(--chart-correct)"
+              maxBarSize={28}
+              isAnimationActive={false}
+              radius={[3, 3, 0, 0]}
+            />
+            <Bar
+              name={t("Incorrect")}
+              dataKey="incorrect"
+              stackId="answers"
+              fill="var(--chart-incorrect)"
+              maxBarSize={28}
+              isAnimationActive={false}
+              radius={[3, 3, 0, 0]}
+            />
+          </BarChart>
+        )}
+      </ResponsiveContainer>
+    </div>
   );
 }

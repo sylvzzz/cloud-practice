@@ -14,6 +14,8 @@ npm run build
 
 Open the URL Vite prints. All learning content is stored in local JSON. Progress stays in browser LocalStorage and can be exported/imported through Settings.
 
+English is the default language. Settings changes the language of the entire application, including questions, answer explanations, lessons, flashcards and diagrams. Portuguese content is stored in `src/data/pt-content.json`, UI strings and fixed technical terminology in `src/utils/pt.json`. AWS service names and exam-specific technical terms retain their English wording in both languages. `npm run validate` checks that all study strings have a Portuguese entry and that translated questions and answer choices remain distinct.
+
 ## Vercel
 
 Use the Vite preset, install command `npm install`, build command `npm run build`, output directory `dist`. No environment variables are needed. The included vercel.json rewrites routes to the frontend.
@@ -31,4 +33,4 @@ The readiness target of 85% is educational; AWS uses scaled scores with a passin
 - 15 architecture flows, 21 service/concept comparisons, and 180 flashcards.
 - 180 expanded lessons in `src/data/learning-details.json`, with explanations, scenarios, common confusion, exam cues and source links.
 
-Structural validation and 12 automated tests pass. The similarity report uses a lexical threshold; it cannot establish that two questions test genuinely distinct reasoning. The application still needs an individual technical and pedagogical review of generated variants, service references, and approximate GCP comparisons. Chromium smoke tests cover desktop and mobile layouts, navigation, lesson playback, simulation controls, and starting practice. A complete technical editorial review and broader browser test suite remain pending.
+Structural validation and automated tests cover the study engine, language settings and localized learning content. The similarity report uses a lexical threshold; it cannot establish that two questions test genuinely distinct reasoning. The application still needs an individual technical and pedagogical review of generated variants, service references, and approximate GCP comparisons. Chromium smoke tests cover desktop and mobile layouts, navigation, lesson playback, simulation controls, and starting practice. A complete technical editorial review and broader browser test suite remain pending.

@@ -1,5 +1,5 @@
 import { useTranslation } from "../../hooks/progress";
-import { Bookmark } from "lucide-react";
+import { Bookmark, CheckCircle2, CircleAlert, Lightbulb } from "lucide-react";
 import { useMemo } from "react";
 import { Link } from "react-router-dom";
 import { title, useProgress } from "../../hooks/progress";
@@ -30,7 +30,7 @@ export default function QuestionView({
   return (
     <div className="card question" key={q.id}>
       {!exam && (
-        <div className="chips">
+        <div className="chips question-meta">
           <span className="badge">{t(title(q.domain))}</span>
           <span className="badge">{t(q.difficulty)}</span>
           <button
@@ -55,7 +55,7 @@ export default function QuestionView({
           </button>
         </div>
       )}
-      <h2>{q.question}</h2>
+      <h2>{t(q.question)}</h2>
       <p>
         {t(
           q.requiredSelections === 1
@@ -100,21 +100,53 @@ export default function QuestionView({
               }
             />
             <div>
-              {o.text}
+              <span>{t(o.text)}</span>
               {feedback && (
-                <p className="answer-explanation">{o.explanation}</p>
+                <p className="answer-explanation">{t(o.explanation)}</p>
               )}
             </div>
+            {feedback && q.correctAnswers.includes(o.id) && (
+              <CheckCircle2
+                aria-label={t("Correct answer")}
+                className="option-status green"
+                size={20}
+              />
+            )}
+            {feedback &&
+              !q.correctAnswers.includes(o.id) &&
+              answer.includes(o.id) && (
+                <CircleAlert
+                  aria-label={t("Incorrect")}
+                  className="option-status danger"
+                  size={20}
+                />
+              )}
           </label>
         ))}
       </div>
       {feedback && (
         <>
-          <h3 className={correct(q, answer) ? "green" : "orange"}>
-            {correct(q, answer) ? t("Correct!") : t("Review this concept")}
-          </h3>
-          <p>{q.explanation}</p>
-          <p>{q.examTip}</p>
+          <div
+            className={`answer-feedback ${correct(q, answer) ? "success" : "review"}`}
+            role="status"
+          >
+            <h3>
+              {correct(q, answer) ? (
+                <CheckCircle2 size={22} />
+              ) : (
+                <CircleAlert size={22} />
+              )}
+              {correct(q, answer) ? t("Correct!") : t("Review this concept")}
+            </h3>
+            <p>{t(q.explanation)}</p>
+            <div className="exam-tip">
+              <Lightbulb size={19} />
+              <div>
+                <strong>{t("Exam tip")}</strong>
+                <p>{t(q.examTip)}</p>
+              </div>
+            </div>
+          </div>
           {!correct(q, answer) &&
             concepts.find((c) => c.id === q.conceptId) && (
               <>
@@ -133,8 +165,8 @@ export default function QuestionView({
                           const item = concepts.find((x) => x.id === id)!;
                           return (
                             <div key={id}>
-                              <strong>{item.name}</strong>
-                              <p>{item.summary}</p>
+                              <strong>{t(item.name)}</strong>
+                              <p>{t(item.summary)}</p>
                               <Diagram name={item.name} flow={item.flow} />
                             </div>
                           );

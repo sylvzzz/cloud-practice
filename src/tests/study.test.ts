@@ -2,7 +2,9 @@ import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { MemoryRouter, Routes, Route } from "react-router-dom";
 import App from "../components/layout/App";
-import { translate } from "../utils/language";
+import { matchesSearch, translate } from "../utils/language";
+import { progressContext } from "../hooks/progress";
+import QuestionView from "../components/questions/QuestionView";
 import { describe,expect,it,vi } from "vitest";
 import {
 correct,
@@ -144,15 +146,93 @@ it("renders settings and navigation using the saved language", () => {
     );
     const portuguese = renderSettings();
     expect(portuguese).toContain("Definições");
-    expect(portuguese).toContain("Idioma da interface");
+    expect(portuguese).toContain("Idioma");
     expect(portuguese).toContain("Prática inteligente");
-    expect(portuguese).toContain('value="pt" lang="pt" selected=""');
+    expect(portuguese).toContain('value="pt" selected=""');
     storage.getItem.mockReturnValue(JSON.stringify(initial));
     const english = renderSettings();
-    expect(english).toContain("Interface language");
+    expect(english).toContain("Language");
     expect(english).toContain("Smart Practice");
-    expect(english).toContain('value="en" lang="en" selected=""');
+    expect(english).toContain('value="en" selected=""');
   } finally {
     vi.unstubAllGlobals();
   }
+});
+
+it("does not count unanswered mock exam questions as answered activity", () => {
+  const [answered, unanswered] = questions;
+  const date = Date.now();
+  const progress = {
+    ...initial,
+    attempts: [
+      { id: answered.id, correct: true, selected: answered.correctAnswers, date, session: "exam", fresh: true },
+      { id: unanswered.id, correct: false, selected: [], date, session: "exam", fresh: true },
+    ],
+  };
+  vi.stubGlobal("localStorage", { getItem: vi.fn().mockReturnValue(JSON.stringify(progress)) });
+  try {
+    const dashboard = renderToStaticMarkup(
+      createElement(MemoryRouter, { initialEntries: ["/"] },
+        createElement(Routes, null,
+          createElement(Route, { path: "/:page?", element: createElement(App) }),
+        ),
+      ),
+    );
+    expect(dashboard).toContain('Questions answered</span></div><div class="metric-value">1</div>');
+    expect(dashboard).toContain('<div class="analytics-value">1 <span>answer</span></div>');
+  } finally {
+    vi.unstubAllGlobals();
+  }
+});
+
+it("localizes complete lesson content while preserving English technical terms", () => {
+  const original = "Scalability is the ability to handle growth; elasticity also includes scaling down as demand falls.";
+  const localized = "Scalability é a capacidade de suportar o crescimento. Elasticity inclui também a redução da capacidade quando a procura diminui.";
+  const storage = { getItem: vi.fn().mockReturnValue(JSON.stringify({ ...initial, language: "pt" })) };
+  vi.stubGlobal("localStorage", storage);
+  try {
+    const renderLesson = () => renderToStaticMarkup(
+      createElement(MemoryRouter, { initialEntries: ["/learn?id=elasticity"] },
+        createElement(Routes, null,
+          createElement(Route, { path: "/:page?", element: createElement(App) }),
+        ),
+      ),
+    );
+    const portuguese = renderLesson();
+    expect(portuguese).toContain("Confusão comum");
+    expect(portuguese).toContain(localized);
+    expect(portuguese).not.toContain(original);
+    expect(portuguese).toContain("<h1>Elasticity</h1>");
+    storage.getItem.mockReturnValue(null);
+    const english = renderLesson();
+    expect(english).toContain("Common confusion");
+    expect(english).toContain(original);
+    expect(english).not.toContain(localized);
+    expect(translate("pt", "Horizontal scaling")).toBe("Horizontal scaling");
+    expect(translate("pt", "Load balancer")).toBe("Load balancer");
+    expect(matchesSearch("pt", "Static website hosting", "alojamento de site estatico")).toBe(true);
+  } finally {
+    vi.unstubAllGlobals();
+  }
+});
+
+it("localizes question text, feedback and explanations without changing option IDs", () => {
+  const q = questions[0];
+  const render = (language: "en" | "pt") => renderToStaticMarkup(
+    createElement(progressContext.Provider, { value: { p: { ...initial, language }, set: vi.fn() } },
+      createElement(MemoryRouter, null,
+        createElement(QuestionView, { q, answer: q.correctAnswers, feedback: true, change: vi.fn() }),
+      ),
+    ),
+  );
+  const portuguese = render("pt");
+  expect(portuguese).toContain(translate("pt", q.question));
+  expect(portuguese).not.toContain(q.question);
+  expect(portuguese).toContain(translate("pt", q.explanation));
+  expect(portuguese).toContain(translate("pt", q.examTip));
+  for (const option of q.options) {
+    expect(portuguese).toContain(option.text);
+    expect(portuguese).toContain(translate("pt", option.explanation));
+  }
+  expect(render("en")).toContain(q.question);
 });
