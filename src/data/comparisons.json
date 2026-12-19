@@ -1,0 +1,181 @@
+[
+  {
+    "id": "s3-vs-ebs-vs-efs",
+    "name": "S3 vs EBS vs EFS",
+    "items": [
+      "amazon-s3",
+      "amazon-ebs",
+      "amazon-efs"
+    ]
+  },
+  {
+    "id": "s3-storage-classes",
+    "name": "S3 storage classes",
+    "items": [
+      "amazon-s3",
+      "s3-storage-classes"
+    ]
+  },
+  {
+    "id": "ec2-vs-lambda-vs-fargate",
+    "name": "EC2 vs Lambda vs Fargate",
+    "items": [
+      "amazon-ec2",
+      "aws-lambda",
+      "aws-fargate"
+    ]
+  },
+  {
+    "id": "ecs-vs-eks",
+    "name": "ECS vs EKS",
+    "items": [
+      "amazon-ecs",
+      "amazon-eks"
+    ]
+  },
+  {
+    "id": "ec2-vs-elastic-beanstalk",
+    "name": "EC2 vs Elastic Beanstalk",
+    "items": [
+      "amazon-ec2",
+      "aws-elastic-beanstalk"
+    ]
+  },
+  {
+    "id": "rds-vs-aurora-vs-dynamodb",
+    "name": "RDS vs Aurora vs DynamoDB",
+    "items": [
+      "amazon-rds",
+      "amazon-aurora",
+      "amazon-dynamodb"
+    ]
+  },
+  {
+    "id": "rds-vs-redshift",
+    "name": "RDS vs Redshift",
+    "items": [
+      "amazon-rds",
+      "amazon-redshift"
+    ]
+  },
+  {
+    "id": "guardduty-vs-inspector-vs-macie",
+    "name": "GuardDuty vs Inspector vs Macie",
+    "items": [
+      "amazon-guardduty",
+      "amazon-inspector",
+      "amazon-macie"
+    ]
+  },
+  {
+    "id": "shield-vs-waf",
+    "name": "Shield vs WAF",
+    "items": [
+      "aws-shield",
+      "aws-waf"
+    ]
+  },
+  {
+    "id": "kms-vs-secrets-manager",
+    "name": "KMS vs Secrets Manager",
+    "items": [
+      "aws-kms",
+      "aws-secrets-manager"
+    ]
+  },
+  {
+    "id": "cloudwatch-vs-cloudtrail-vs-config",
+    "name": "CloudWatch vs CloudTrail vs Config",
+    "items": [
+      "amazon-cloudwatch",
+      "aws-cloudtrail",
+      "aws-config"
+    ]
+  },
+  {
+    "id": "sqs-vs-sns-vs-eventbridge",
+    "name": "SQS vs SNS vs EventBridge",
+    "items": [
+      "amazon-sqs",
+      "amazon-sns",
+      "amazon-eventbridge"
+    ]
+  },
+  {
+    "id": "direct-connect-vs-vpn",
+    "name": "Direct Connect vs VPN",
+    "items": [
+      "aws-direct-connect",
+      "aws-site-to-site-vpn"
+    ]
+  },
+  {
+    "id": "security-groups-vs-network-acls",
+    "name": "Security Groups vs Network ACLs",
+    "items": [
+      "security-groups",
+      "network-acls"
+    ]
+  },
+  {
+    "id": "internet-gateway-vs-nat-gateway",
+    "name": "Internet Gateway vs NAT Gateway",
+    "items": [
+      "internet-gateway",
+      "nat-gateway"
+    ]
+  },
+  {
+    "id": "region-vs-az-vs-edge",
+    "name": "Region vs AZ vs Edge",
+    "items": [
+      "region",
+      "availability-zone",
+      "edge-location"
+    ]
+  },
+  {
+    "id": "cost-management-tools",
+    "name": "Cost management tools",
+    "items": [
+      "aws-budgets",
+      "aws-cost-explorer",
+      "aws-pricing-calculator"
+    ]
+  },
+  {
+    "id": "ec2-purchasing-options",
+    "name": "EC2 purchasing options",
+    "items": [
+      "savings-plans",
+      "reserved-instances",
+      "spot-instances"
+    ]
+  },
+  {
+    "id": "organizations-vs-control-tower",
+    "name": "Organizations vs Control Tower",
+    "items": [
+      "aws-organizations",
+      "aws-control-tower"
+    ]
+  },
+  {
+    "id": "availability-vs-resilience",
+    "name": "Availability vs resilience",
+    "items": [
+      "high-availability",
+      "fault-tolerance",
+      "disaster-recovery"
+    ]
+  },
+  {
+    "id": "scalability-vs-elasticity",
+    "name": "Scalability vs elasticity",
+    "items": [
+      "horizontal-scaling",
+      "vertical-scaling",
+      "elasticity"
+    ]
+  }
+]

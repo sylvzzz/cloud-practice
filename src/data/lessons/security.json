@@ -1,0 +1,479 @@
+[
+  {
+    "id": "shared-responsibility-model",
+    "domain": "security",
+    "name": "Shared responsibility model",
+    "summary": "AWS secures cloud infrastructure while customers secure their workloads according to service type",
+    "example": "Distinguish physical data center security from customer access control",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Shared responsibility model",
+      "Business outcome"
+    ],
+    "diagram": "shared-responsibility-model"
+  },
+  {
+    "id": "least-privilege",
+    "domain": "security",
+    "name": "Least privilege",
+    "summary": "Grant only permissions needed for a task",
+    "example": "Allow a role to read one bucket",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Least privilege",
+      "Business outcome"
+    ],
+    "diagram": "least-privilege"
+  },
+  {
+    "id": "mfa",
+    "domain": "security",
+    "name": "MFA",
+    "summary": "Require an additional authentication factor",
+    "example": "Protect account sign-in with a security key",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "MFA",
+      "Business outcome"
+    ],
+    "diagram": "mfa"
+  },
+  {
+    "id": "root-user",
+    "domain": "security",
+    "name": "Root user",
+    "summary": "Highly privileged identity created with the account",
+    "example": "Reserve root access for tasks requiring root credentials",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Root user",
+      "Business outcome"
+    ],
+    "diagram": "root-user"
+  },
+  {
+    "id": "iam-user",
+    "domain": "security",
+    "name": "IAM user",
+    "summary": "Identity with a unique account principal",
+    "example": "Identify an individual IAM principal",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "IAM user",
+      "Business outcome"
+    ],
+    "diagram": "iam-user"
+  },
+  {
+    "id": "iam-group",
+    "domain": "security",
+    "name": "IAM group",
+    "summary": "Collection of IAM users for shared permissions",
+    "example": "Assign common permissions to a set of users",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "IAM group",
+      "Business outcome"
+    ],
+    "diagram": "iam-group"
+  },
+  {
+    "id": "iam-role",
+    "domain": "security",
+    "name": "IAM role",
+    "summary": "Assumable identity with temporary credentials",
+    "example": "Allow an EC2 application to access S3",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "IAM role",
+      "Business outcome"
+    ],
+    "diagram": "iam-role"
+  },
+  {
+    "id": "iam-policy",
+    "domain": "security",
+    "name": "IAM policy",
+    "summary": "Document defining permissions",
+    "example": "Specify permitted AWS actions and resources",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "IAM policy",
+      "Business outcome"
+    ],
+    "diagram": "iam-policy"
+  },
+  {
+    "id": "encryption-at-rest",
+    "domain": "security",
+    "name": "Encryption at rest",
+    "summary": "Protect stored data with encryption",
+    "example": "Encrypt database storage volumes",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Encryption at rest",
+      "Business outcome"
+    ],
+    "diagram": "encryption-at-rest"
+  },
+  {
+    "id": "encryption-in-transit",
+    "domain": "security",
+    "name": "Encryption in transit",
+    "summary": "Protect data moving over a network",
+    "example": "Use TLS for a web connection",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Encryption in transit",
+      "Business outcome"
+    ],
+    "diagram": "encryption-in-transit"
+  },
+  {
+    "id": "governance",
+    "domain": "security",
+    "name": "Governance",
+    "summary": "Establish controls for consistent resource management",
+    "example": "Enforce account-wide policies",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Governance",
+      "Business outcome"
+    ],
+    "diagram": "governance"
+  },
+  {
+    "id": "compliance",
+    "domain": "security",
+    "name": "Compliance",
+    "summary": "Meet applicable regulatory and contractual requirements",
+    "example": "Gather audit evidence for an assessment",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Compliance",
+      "Business outcome"
+    ],
+    "diagram": "compliance"
+  },
+  {
+    "id": "aws-iam",
+    "domain": "security",
+    "name": "AWS IAM",
+    "summary": "Control access to AWS resources with identities and policies",
+    "example": "Grant an application only S3 read permissions",
+    "reference": "https://docs.aws.amazon.com/iam/",
+    "flow": [
+      "User or role",
+      "Policy",
+      "AWS resource"
+    ],
+    "diagram": "aws-iam"
+  },
+  {
+    "id": "aws-iam-identity-center",
+    "domain": "security",
+    "name": "AWS IAM Identity Center",
+    "summary": "Centralize workforce access to AWS accounts",
+    "example": "Give employees single sign-on across accounts",
+    "reference": "https://docs.aws.amazon.com/singlesignon/",
+    "flow": [
+      "Employee",
+      "Identity Center",
+      "Account roles"
+    ],
+    "diagram": "aws-iam-identity-center"
+  },
+  {
+    "id": "aws-kms",
+    "domain": "security",
+    "name": "AWS KMS",
+    "summary": "Create and manage cryptographic keys",
+    "example": "Encrypt application data with managed keys",
+    "reference": "https://docs.aws.amazon.com/kms/",
+    "flow": [
+      "Application",
+      "KMS key",
+      "Encrypted data"
+    ],
+    "diagram": "aws-kms"
+  },
+  {
+    "id": "aws-secrets-manager",
+    "domain": "security",
+    "name": "AWS Secrets Manager",
+    "summary": "Store and rotate application secrets",
+    "example": "Rotate database credentials automatically",
+    "reference": "https://docs.aws.amazon.com/secretsmanager/",
+    "flow": [
+      "Application",
+      "Secrets Manager",
+      "Database credentials"
+    ],
+    "diagram": "aws-secrets-manager"
+  },
+  {
+    "id": "aws-shield",
+    "domain": "security",
+    "name": "AWS Shield",
+    "summary": "Protect against distributed denial-of-service attacks",
+    "example": "Mitigate volumetric attacks against public endpoints",
+    "reference": "https://docs.aws.amazon.com/waf/",
+    "flow": [
+      "Attack traffic",
+      "Shield",
+      "Protected endpoint"
+    ],
+    "diagram": "aws-shield"
+  },
+  {
+    "id": "aws-waf",
+    "domain": "security",
+    "name": "AWS WAF",
+    "summary": "Filter HTTP requests using web access rules",
+    "example": "Block SQL injection patterns at a web application",
+    "reference": "https://docs.aws.amazon.com/waf/",
+    "flow": [
+      "HTTP request",
+      "Web ACL",
+      "Web application"
+    ],
+    "diagram": "aws-waf"
+  },
+  {
+    "id": "amazon-guardduty",
+    "domain": "security",
+    "name": "Amazon GuardDuty",
+    "summary": "Detect suspicious activity and potential threats",
+    "example": "Identify unusual API behavior indicating compromised credentials",
+    "reference": "https://docs.aws.amazon.com/guardduty/",
+    "flow": [
+      "Activity signals",
+      "Threat detection",
+      "Findings"
+    ],
+    "diagram": "amazon-guardduty"
+  },
+  {
+    "id": "amazon-inspector",
+    "domain": "security",
+    "name": "Amazon Inspector",
+    "summary": "Find software vulnerabilities in supported workloads",
+    "example": "Scan EC2 and container images for known CVEs",
+    "reference": "https://docs.aws.amazon.com/inspector/",
+    "flow": [
+      "Workload",
+      "Software scan",
+      "Vulnerability findings"
+    ],
+    "diagram": "amazon-inspector"
+  },
+  {
+    "id": "amazon-macie",
+    "domain": "security",
+    "name": "Amazon Macie",
+    "summary": "Discover sensitive data in S3",
+    "example": "Locate personal information in stored objects",
+    "reference": "https://docs.aws.amazon.com/macie/",
+    "flow": [
+      "S3 objects",
+      "Data discovery",
+      "Sensitive data findings"
+    ],
+    "diagram": "amazon-macie"
+  },
+  {
+    "id": "aws-security-hub",
+    "domain": "security",
+    "name": "AWS Security Hub",
+    "summary": "Aggregate security findings and assess security posture",
+    "example": "Review security findings across accounts centrally",
+    "reference": "https://docs.aws.amazon.com/securityhub/",
+    "flow": [
+      "Security tools",
+      "Security Hub",
+      "Prioritized findings"
+    ],
+    "diagram": "aws-security-hub"
+  },
+  {
+    "id": "aws-artifact",
+    "domain": "security",
+    "name": "AWS Artifact",
+    "summary": "Access AWS compliance documents and agreements",
+    "example": "Download an AWS audit report",
+    "reference": "https://docs.aws.amazon.com/artifact/",
+    "flow": [
+      "Auditor",
+      "Artifact",
+      "Compliance report"
+    ],
+    "diagram": "aws-artifact"
+  },
+  {
+    "id": "amazon-cognito",
+    "domain": "security",
+    "name": "Amazon Cognito",
+    "summary": "Provide authentication and identity for applications",
+    "example": "Enable customer sign-up for a mobile application",
+    "reference": "https://docs.aws.amazon.com/cognito/",
+    "flow": [
+      "App user",
+      "User pool",
+      "Application token"
+    ],
+    "diagram": "amazon-cognito"
+  },
+  {
+    "id": "aws-certificate-manager",
+    "domain": "security",
+    "name": "AWS Certificate Manager",
+    "summary": "Provision and manage TLS certificates",
+    "example": "Enable HTTPS for a load balancer",
+    "reference": "https://docs.aws.amazon.com/acm/",
+    "flow": [
+      "Domain validation",
+      "Certificate",
+      "TLS endpoint"
+    ],
+    "diagram": "aws-certificate-manager"
+  },
+  {
+    "id": "aws-audit-manager",
+    "domain": "security",
+    "name": "AWS Audit Manager",
+    "summary": "Collect evidence for audit assessments",
+    "example": "Organize AWS resource evidence against an audit framework",
+    "reference": "https://docs.aws.amazon.com/audit-manager/",
+    "flow": [
+      "Controls",
+      "Collected evidence",
+      "Assessment"
+    ],
+    "diagram": "aws-audit-manager"
+  },
+  {
+    "id": "aws-cloudtrail",
+    "domain": "security",
+    "name": "AWS CloudTrail",
+    "summary": "Record AWS account activity and API events",
+    "example": "Identify who deleted an AWS resource",
+    "reference": "https://docs.aws.amazon.com/cloudtrail/",
+    "flow": [
+      "API call",
+      "Event record",
+      "Audit trail"
+    ],
+    "diagram": "aws-cloudtrail"
+  },
+  {
+    "id": "aws-config",
+    "domain": "security",
+    "name": "AWS Config",
+    "summary": "Record resource configurations and evaluate rules",
+    "example": "Detect resources that violate configuration policies",
+    "reference": "https://docs.aws.amazon.com/config/",
+    "flow": [
+      "Resource configuration",
+      "Config rule",
+      "Compliance status"
+    ],
+    "diagram": "aws-config"
+  },
+  {
+    "id": "aws-trusted-advisor",
+    "domain": "security",
+    "name": "AWS Trusted Advisor",
+    "summary": "Provide recommendations across operational categories",
+    "example": "Find cost optimization and security opportunities",
+    "reference": "https://docs.aws.amazon.com/trustedadvisor/",
+    "flow": [
+      "Account resources",
+      "Checks",
+      "Recommendations"
+    ],
+    "diagram": "aws-trusted-advisor"
+  },
+  {
+    "id": "aws-cloudhsm",
+    "domain": "security",
+    "name": "AWS CloudHSM",
+    "summary": "Operate dedicated hardware security modules",
+    "example": "Meet a requirement for customer-controlled HSM keys",
+    "reference": "https://docs.aws.amazon.com/cloudhsm/",
+    "flow": [
+      "Application",
+      "HSM cluster",
+      "Keys"
+    ],
+    "diagram": "aws-cloudhsm"
+  },
+  {
+    "id": "aws-firewall-manager",
+    "domain": "security",
+    "name": "AWS Firewall Manager",
+    "summary": "Administer security policies centrally across accounts",
+    "example": "Apply WAF rules across organization resources",
+    "reference": "https://docs.aws.amazon.com/fms/",
+    "flow": [
+      "Administrator",
+      "Security policy",
+      "Member accounts"
+    ],
+    "diagram": "aws-firewall-manager"
+  },
+  {
+    "id": "aws-resource-access-manager",
+    "domain": "security",
+    "name": "AWS Resource Access Manager",
+    "summary": "Share supported AWS resources across accounts",
+    "example": "Share a subnet with another account",
+    "reference": "https://docs.aws.amazon.com/ram/",
+    "flow": [
+      "Resource owner",
+      "Resource share",
+      "Participant"
+    ],
+    "diagram": "aws-resource-access-manager"
+  },
+  {
+    "id": "amazon-detective",
+    "domain": "security",
+    "name": "Amazon Detective",
+    "summary": "Investigate relationships in security findings",
+    "example": "Investigate a suspicious API activity finding",
+    "reference": "https://docs.aws.amazon.com/detective/",
+    "flow": [
+      "Finding",
+      "Behavior graph",
+      "Investigation"
+    ],
+    "diagram": "amazon-detective"
+  },
+  {
+    "name": "AWS Directory Service",
+    "domain": "security",
+    "summary": "Use managed or integrated Microsoft Active Directory capabilities with compatible AWS workloads",
+    "example": "An enterprise joins compatible Windows workloads on AWS to a managed Microsoft Active Directory deployment.",
+    "flow": [
+      "Employee identity",
+      "Directory service",
+      "Users and groups",
+      "Directory-aware application"
+    ],
+    "reference": "https://docs.aws.amazon.com/directoryservice/latest/admin-guide/what_is.html",
+    "id": "aws-directory-service",
+    "diagram": "aws-directory-service"
+  }
+]

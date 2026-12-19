@@ -1,0 +1,3500 @@
+[
+  {
+    "id": "amazon-ec2",
+    "name": "Amazon EC2",
+    "category": "Compute",
+    "domain": "technology",
+    "summary": "Virtual machines with customer-controlled operating systems",
+    "example": "Run a legacy application requiring OS access",
+    "pricing": "Instance hours, storage and transfer",
+    "gcp": "Compute Engine",
+    "flow": [
+      "User",
+      "EC2 instance",
+      "Guest OS",
+      "Application"
+    ],
+    "reference": "https://docs.aws.amazon.com/ec2/",
+    "diagram": "amazon-ec2",
+    "related": [
+      "aws-lambda",
+      "aws-elastic-beanstalk",
+      "amazon-ecs",
+      "amazon-eks",
+      "aws-fargate"
+    ],
+    "avoid": "Choose a different service when the requirement is run event-triggered functions with managed infrastructure.",
+    "features": [
+      "Virtual machines with customer-controlled operating systems",
+      "Run a legacy application requiring OS access"
+    ]
+  },
+  {
+    "id": "aws-lambda",
+    "name": "AWS Lambda",
+    "category": "Compute",
+    "domain": "technology",
+    "summary": "Run event-triggered functions with managed infrastructure",
+    "example": "Resize an image after an upload",
+    "pricing": "Requests and execution duration",
+    "gcp": "Cloud Run functions",
+    "flow": [
+      "Event",
+      "Function",
+      "Code",
+      "Result"
+    ],
+    "reference": "https://docs.aws.amazon.com/lambda/",
+    "diagram": "aws-lambda",
+    "related": [
+      "amazon-ec2",
+      "aws-elastic-beanstalk",
+      "amazon-ecs",
+      "amazon-eks",
+      "aws-fargate"
+    ],
+    "avoid": "Choose a different service when the requirement is virtual machines with customer-controlled operating systems.",
+    "features": [
+      "Run event-triggered functions with managed infrastructure",
+      "Resize an image after an upload"
+    ]
+  },
+  {
+    "id": "aws-elastic-beanstalk",
+    "name": "AWS Elastic Beanstalk",
+    "category": "Compute",
+    "domain": "technology",
+    "summary": "Deploy applications while AWS provisions supporting resources",
+    "example": "Deploy a web application without manually assembling infrastructure",
+    "pricing": "Underlying resources",
+    "gcp": "App Engine",
+    "flow": [
+      "Developer",
+      "Application package",
+      "Beanstalk environment",
+      "EC2 and load balancer"
+    ],
+    "reference": "https://docs.aws.amazon.com/elasticbeanstalk/",
+    "diagram": "aws-elastic-beanstalk",
+    "related": [
+      "amazon-ec2",
+      "aws-lambda",
+      "amazon-ecs",
+      "amazon-eks",
+      "aws-fargate"
+    ],
+    "avoid": "Choose a different service when the requirement is virtual machines with customer-controlled operating systems.",
+    "features": [
+      "Deploy applications while AWS provisions supporting resources",
+      "Deploy a web application without manually assembling infrastructure"
+    ]
+  },
+  {
+    "id": "amazon-ecs",
+    "name": "Amazon ECS",
+    "category": "Compute",
+    "domain": "technology",
+    "summary": "Orchestrate containers using AWS-native scheduling",
+    "example": "Run Docker microservices without Kubernetes",
+    "pricing": "Underlying compute and applicable features",
+    "gcp": "Cloud Run (partial)",
+    "flow": [
+      "Container image",
+      "ECS scheduler",
+      "Tasks",
+      "Service"
+    ],
+    "reference": "https://docs.aws.amazon.com/ecs/",
+    "diagram": "amazon-ecs",
+    "related": [
+      "amazon-ec2",
+      "aws-lambda",
+      "aws-elastic-beanstalk",
+      "amazon-eks",
+      "aws-fargate"
+    ],
+    "avoid": "Choose a different service when the requirement is virtual machines with customer-controlled operating systems.",
+    "features": [
+      "Orchestrate containers using AWS-native scheduling",
+      "Run Docker microservices without Kubernetes"
+    ]
+  },
+  {
+    "id": "amazon-eks",
+    "name": "Amazon EKS",
+    "category": "Compute",
+    "domain": "technology",
+    "summary": "Run managed Kubernetes clusters",
+    "example": "Migrate a Kubernetes-based application",
+    "pricing": "Cluster and underlying compute",
+    "gcp": "Google Kubernetes Engine",
+    "flow": [
+      "Container image",
+      "Kubernetes control plane",
+      "Worker nodes",
+      "Pods"
+    ],
+    "reference": "https://docs.aws.amazon.com/eks/",
+    "diagram": "amazon-eks",
+    "related": [
+      "amazon-ec2",
+      "aws-lambda",
+      "aws-elastic-beanstalk",
+      "amazon-ecs",
+      "aws-fargate"
+    ],
+    "avoid": "Choose a different service when the requirement is virtual machines with customer-controlled operating systems.",
+    "features": [
+      "Run managed Kubernetes clusters",
+      "Migrate a Kubernetes-based application"
+    ]
+  },
+  {
+    "id": "aws-fargate",
+    "name": "AWS Fargate",
+    "category": "Compute",
+    "domain": "technology",
+    "summary": "Run containers without managing worker servers",
+    "example": "Run ECS tasks without provisioning EC2 hosts",
+    "pricing": "Allocated CPU and memory duration",
+    "gcp": "Cloud Run",
+    "flow": [
+      "Container task",
+      "Fargate",
+      "Managed compute"
+    ],
+    "reference": "https://docs.aws.amazon.com/fargate/",
+    "diagram": "aws-fargate",
+    "related": [
+      "amazon-ec2",
+      "aws-lambda",
+      "aws-elastic-beanstalk",
+      "amazon-ecs",
+      "amazon-eks"
+    ],
+    "avoid": "Choose a different service when the requirement is virtual machines with customer-controlled operating systems.",
+    "features": [
+      "Run containers without managing worker servers",
+      "Run ECS tasks without provisioning EC2 hosts"
+    ]
+  },
+  {
+    "id": "amazon-lightsail",
+    "name": "Amazon Lightsail",
+    "category": "Compute",
+    "domain": "technology",
+    "summary": "Simplified virtual servers with bundled resources",
+    "example": "Launch a small WordPress site",
+    "pricing": "Monthly bundles and usage",
+    "gcp": "Compute Engine (partial)",
+    "flow": [
+      "User",
+      "Lightsail instance",
+      "Website"
+    ],
+    "reference": "https://docs.aws.amazon.com/lightsail/",
+    "diagram": "amazon-lightsail",
+    "related": [
+      "amazon-ec2",
+      "aws-lambda",
+      "aws-elastic-beanstalk",
+      "amazon-ecs",
+      "amazon-eks"
+    ],
+    "avoid": "Choose a different service when the requirement is virtual machines with customer-controlled operating systems.",
+    "features": [
+      "Simplified virtual servers with bundled resources",
+      "Launch a small WordPress site"
+    ]
+  },
+  {
+    "id": "aws-batch",
+    "name": "AWS Batch",
+    "category": "Compute",
+    "domain": "technology",
+    "summary": "Schedule and execute batch computing jobs",
+    "example": "Process thousands of independent simulation jobs",
+    "pricing": "Underlying compute resources",
+    "gcp": "Batch",
+    "flow": [
+      "Job queue",
+      "Batch scheduler",
+      "Compute environment",
+      "Results"
+    ],
+    "reference": "https://docs.aws.amazon.com/batch/",
+    "diagram": "aws-batch",
+    "related": [
+      "amazon-ec2",
+      "aws-lambda",
+      "aws-elastic-beanstalk",
+      "amazon-ecs",
+      "amazon-eks"
+    ],
+    "avoid": "Choose a different service when the requirement is virtual machines with customer-controlled operating systems.",
+    "features": [
+      "Schedule and execute batch computing jobs",
+      "Process thousands of independent simulation jobs"
+    ]
+  },
+  {
+    "id": "ec2-auto-scaling",
+    "name": "EC2 Auto Scaling",
+    "category": "Compute",
+    "domain": "technology",
+    "summary": "Adjust EC2 instance count to match demand",
+    "example": "Add web servers during a sale",
+    "pricing": "Underlying EC2 resources",
+    "gcp": "Managed instance groups",
+    "flow": [
+      "Demand",
+      "Scaling policy",
+      "EC2 group"
+    ],
+    "reference": "https://docs.aws.amazon.com/autoscaling/",
+    "diagram": "ec2-auto-scaling",
+    "related": [
+      "amazon-ec2",
+      "aws-lambda",
+      "aws-elastic-beanstalk",
+      "amazon-ecs",
+      "amazon-eks"
+    ],
+    "avoid": "Choose a different service when the requirement is virtual machines with customer-controlled operating systems.",
+    "features": [
+      "Adjust EC2 instance count to match demand",
+      "Add web servers during a sale"
+    ]
+  },
+  {
+    "id": "elastic-load-balancing",
+    "name": "Elastic Load Balancing",
+    "category": "Compute",
+    "domain": "technology",
+    "summary": "Distribute incoming traffic among healthy targets",
+    "example": "Spread web requests across several instances",
+    "pricing": "Load balancer usage and capacity",
+    "gcp": "Cloud Load Balancing",
+    "flow": [
+      "Clients",
+      "Load balancer",
+      "Healthy targets"
+    ],
+    "reference": "https://docs.aws.amazon.com/elasticloadbalancing/",
+    "diagram": "elastic-load-balancing",
+    "related": [
+      "amazon-ec2",
+      "aws-lambda",
+      "aws-elastic-beanstalk",
+      "amazon-ecs",
+      "amazon-eks"
+    ],
+    "avoid": "Choose a different service when the requirement is virtual machines with customer-controlled operating systems.",
+    "features": [
+      "Distribute incoming traffic among healthy targets",
+      "Spread web requests across several instances"
+    ]
+  },
+  {
+    "id": "amazon-s3",
+    "name": "Amazon S3",
+    "category": "Storage",
+    "domain": "technology",
+    "summary": "Store objects in buckets using keys",
+    "example": "Keep images and backups accessible through an API",
+    "pricing": "Storage, requests, retrieval and transfer",
+    "gcp": "Cloud Storage",
+    "flow": [
+      "Files",
+      "S3 bucket",
+      "Objects and keys"
+    ],
+    "reference": "https://docs.aws.amazon.com/s3/",
+    "diagram": "amazon-s3",
+    "related": [
+      "s3-storage-classes",
+      "amazon-ebs",
+      "amazon-efs",
+      "amazon-fsx",
+      "aws-storage-gateway"
+    ],
+    "avoid": "Choose a different service when the requirement is match object storage tiers to access and retrieval requirements.",
+    "features": [
+      "Store objects in buckets using keys",
+      "Keep images and backups accessible through an API"
+    ]
+  },
+  {
+    "id": "s3-storage-classes",
+    "name": "S3 Storage Classes",
+    "category": "Storage",
+    "domain": "technology",
+    "summary": "Match object storage tiers to access and retrieval requirements",
+    "example": "Archive rarely accessed compliance records",
+    "pricing": "Storage tier, requests and retrieval",
+    "gcp": "Cloud Storage classes",
+    "flow": [
+      "Objects",
+      "Access frequency",
+      "Storage class",
+      "Retrieval"
+    ],
+    "reference": "https://docs.aws.amazon.com/s3/",
+    "diagram": "s3-storage-classes",
+    "related": [
+      "amazon-s3",
+      "amazon-ebs",
+      "amazon-efs",
+      "amazon-fsx",
+      "aws-storage-gateway"
+    ],
+    "avoid": "Choose a different service when the requirement is store objects in buckets using keys.",
+    "features": [
+      "Match object storage tiers to access and retrieval requirements",
+      "Archive rarely accessed compliance records"
+    ]
+  },
+  {
+    "id": "amazon-ebs",
+    "name": "Amazon EBS",
+    "category": "Storage",
+    "domain": "technology",
+    "summary": "Persistent block storage for EC2",
+    "example": "Provide a boot disk for a virtual machine",
+    "pricing": "Provisioned storage and performance",
+    "gcp": "Persistent Disk",
+    "flow": [
+      "EC2 instance",
+      "Block volume",
+      "Disk blocks"
+    ],
+    "reference": "https://docs.aws.amazon.com/ebs/",
+    "diagram": "amazon-ebs",
+    "related": [
+      "amazon-s3",
+      "s3-storage-classes",
+      "amazon-efs",
+      "amazon-fsx",
+      "aws-storage-gateway"
+    ],
+    "avoid": "Choose a different service when the requirement is store objects in buckets using keys.",
+    "features": [
+      "Persistent block storage for EC2",
+      "Provide a boot disk for a virtual machine"
+    ]
+  },
+  {
+    "id": "amazon-efs",
+    "name": "Amazon EFS",
+    "category": "Storage",
+    "domain": "technology",
+    "summary": "Managed elastic NFS file system",
+    "example": "Share files between multiple Linux instances",
+    "pricing": "Storage and throughput",
+    "gcp": "Filestore",
+    "flow": [
+      "EC2 instances",
+      "NFS mount",
+      "Shared file system"
+    ],
+    "reference": "https://docs.aws.amazon.com/efs/",
+    "diagram": "amazon-efs",
+    "related": [
+      "amazon-s3",
+      "s3-storage-classes",
+      "amazon-ebs",
+      "amazon-fsx",
+      "aws-storage-gateway"
+    ],
+    "avoid": "Choose a different service when the requirement is store objects in buckets using keys.",
+    "features": [
+      "Managed elastic NFS file system",
+      "Share files between multiple Linux instances"
+    ]
+  },
+  {
+    "id": "amazon-fsx",
+    "name": "Amazon FSx",
+    "category": "Storage",
+    "domain": "technology",
+    "summary": "Managed file systems for specialized workloads",
+    "example": "Provide Windows SMB file shares",
+    "pricing": "Storage, throughput and backups",
+    "gcp": "Google Cloud NetApp Volumes",
+    "flow": [
+      "Clients",
+      "File protocol",
+      "Managed file system"
+    ],
+    "reference": "https://docs.aws.amazon.com/fsx/",
+    "diagram": "amazon-fsx",
+    "related": [
+      "amazon-s3",
+      "s3-storage-classes",
+      "amazon-ebs",
+      "amazon-efs",
+      "aws-storage-gateway"
+    ],
+    "avoid": "Choose a different service when the requirement is store objects in buckets using keys.",
+    "features": [
+      "Managed file systems for specialized workloads",
+      "Provide Windows SMB file shares"
+    ]
+  },
+  {
+    "id": "aws-storage-gateway",
+    "name": "AWS Storage Gateway",
+    "category": "Storage",
+    "domain": "technology",
+    "summary": "Connect on-premises applications to cloud-backed storage",
+    "example": "Extend local backup workflows to AWS",
+    "pricing": "Storage and applicable requests and transfer",
+    "gcp": "None direct",
+    "flow": [
+      "On-premises app",
+      "Gateway",
+      "Cloud storage"
+    ],
+    "reference": "https://docs.aws.amazon.com/storagegateway/",
+    "diagram": "aws-storage-gateway",
+    "related": [
+      "amazon-s3",
+      "s3-storage-classes",
+      "amazon-ebs",
+      "amazon-efs",
+      "amazon-fsx"
+    ],
+    "avoid": "Choose a different service when the requirement is store objects in buckets using keys.",
+    "features": [
+      "Connect on-premises applications to cloud-backed storage",
+      "Extend local backup workflows to AWS"
+    ]
+  },
+  {
+    "id": "aws-backup",
+    "name": "AWS Backup",
+    "category": "Storage",
+    "domain": "technology",
+    "summary": "Centralize backup policies across supported resources",
+    "example": "Schedule backups across multiple AWS accounts",
+    "pricing": "Backup storage and restoration",
+    "gcp": "Backup and DR Service",
+    "flow": [
+      "Resources",
+      "Backup plan",
+      "Backup vault",
+      "Recovery"
+    ],
+    "reference": "https://docs.aws.amazon.com/aws-backup/",
+    "diagram": "aws-backup",
+    "related": [
+      "amazon-s3",
+      "s3-storage-classes",
+      "amazon-ebs",
+      "amazon-efs",
+      "amazon-fsx"
+    ],
+    "avoid": "Choose a different service when the requirement is store objects in buckets using keys.",
+    "features": [
+      "Centralize backup policies across supported resources",
+      "Schedule backups across multiple AWS accounts"
+    ]
+  },
+  {
+    "id": "amazon-rds",
+    "name": "Amazon RDS",
+    "category": "Databases",
+    "domain": "technology",
+    "summary": "Managed relational database engines",
+    "example": "Run an SQL application with automated backups",
+    "pricing": "Database capacity, storage and transfer",
+    "gcp": "Cloud SQL",
+    "flow": [
+      "Application",
+      "SQL endpoint",
+      "Managed database"
+    ],
+    "reference": "https://docs.aws.amazon.com/rds/",
+    "diagram": "amazon-rds",
+    "related": [
+      "amazon-aurora",
+      "amazon-dynamodb",
+      "amazon-redshift",
+      "amazon-elasticache",
+      "amazon-documentdb"
+    ],
+    "avoid": "Choose a different service when the requirement is aws-built relational engine compatible with mysql or postgresql.",
+    "features": [
+      "Managed relational database engines",
+      "Run an SQL application with automated backups"
+    ]
+  },
+  {
+    "id": "amazon-aurora",
+    "name": "Amazon Aurora",
+    "category": "Databases",
+    "domain": "technology",
+    "summary": "AWS-built relational engine compatible with MySQL or PostgreSQL",
+    "example": "Run a relational application requiring scalable managed storage",
+    "pricing": "Compute, storage and I/O depending on configuration",
+    "gcp": "AlloyDB (partial)",
+    "flow": [
+      "Application",
+      "Aurora instances",
+      "Distributed storage"
+    ],
+    "reference": "https://docs.aws.amazon.com/rds/",
+    "diagram": "amazon-aurora",
+    "related": [
+      "amazon-rds",
+      "amazon-dynamodb",
+      "amazon-redshift",
+      "amazon-elasticache",
+      "amazon-documentdb"
+    ],
+    "avoid": "Choose a different service when the requirement is managed relational database engines.",
+    "features": [
+      "AWS-built relational engine compatible with MySQL or PostgreSQL",
+      "Run a relational application requiring scalable managed storage"
+    ]
+  },
+  {
+    "id": "amazon-dynamodb",
+    "name": "Amazon DynamoDB",
+    "category": "Databases",
+    "domain": "technology",
+    "summary": "Managed key-value and document NoSQL database",
+    "example": "Store shopping carts with predictable key-based access",
+    "pricing": "Read/write capacity or requests and storage",
+    "gcp": "Firestore (partial)",
+    "flow": [
+      "Application",
+      "Table",
+      "Items and attributes"
+    ],
+    "reference": "https://docs.aws.amazon.com/dynamodb/",
+    "diagram": "amazon-dynamodb",
+    "related": [
+      "amazon-rds",
+      "amazon-aurora",
+      "amazon-redshift",
+      "amazon-elasticache",
+      "amazon-documentdb"
+    ],
+    "avoid": "Choose a different service when the requirement is managed relational database engines.",
+    "features": [
+      "Managed key-value and document NoSQL database",
+      "Store shopping carts with predictable key-based access"
+    ]
+  },
+  {
+    "id": "amazon-redshift",
+    "name": "Amazon Redshift",
+    "category": "Databases",
+    "domain": "technology",
+    "summary": "Managed analytical data warehouse",
+    "example": "Aggregate years of sales data for reporting",
+    "pricing": "Compute and storage or serverless usage",
+    "gcp": "BigQuery",
+    "flow": [
+      "Data sources",
+      "Warehouse",
+      "SQL analytics"
+    ],
+    "reference": "https://docs.aws.amazon.com/redshift/",
+    "diagram": "amazon-redshift",
+    "related": [
+      "amazon-rds",
+      "amazon-aurora",
+      "amazon-dynamodb",
+      "amazon-elasticache",
+      "amazon-documentdb"
+    ],
+    "avoid": "Choose a different service when the requirement is managed relational database engines.",
+    "features": [
+      "Managed analytical data warehouse",
+      "Aggregate years of sales data for reporting"
+    ]
+  },
+  {
+    "id": "amazon-elasticache",
+    "name": "Amazon ElastiCache",
+    "category": "Databases",
+    "domain": "technology",
+    "summary": "Managed in-memory caching",
+    "example": "Reduce repeated database reads for popular products",
+    "pricing": "Cache capacity and usage",
+    "gcp": "Memorystore",
+    "flow": [
+      "Application",
+      "Cache",
+      "Database"
+    ],
+    "reference": "https://docs.aws.amazon.com/elasticache/",
+    "diagram": "amazon-elasticache",
+    "related": [
+      "amazon-rds",
+      "amazon-aurora",
+      "amazon-dynamodb",
+      "amazon-redshift",
+      "amazon-documentdb"
+    ],
+    "avoid": "Choose a different service when the requirement is managed relational database engines.",
+    "features": [
+      "Managed in-memory caching",
+      "Reduce repeated database reads for popular products"
+    ]
+  },
+  {
+    "id": "amazon-documentdb",
+    "name": "Amazon DocumentDB",
+    "category": "Databases",
+    "domain": "technology",
+    "summary": "Managed document database with MongoDB compatibility",
+    "example": "Store JSON-like documents through MongoDB-compatible APIs",
+    "pricing": "Compute, storage and I/O",
+    "gcp": "Firestore (partial)",
+    "flow": [
+      "Application",
+      "Document database",
+      "Documents"
+    ],
+    "reference": "https://docs.aws.amazon.com/documentdb/",
+    "diagram": "amazon-documentdb",
+    "related": [
+      "amazon-rds",
+      "amazon-aurora",
+      "amazon-dynamodb",
+      "amazon-redshift",
+      "amazon-elasticache"
+    ],
+    "avoid": "Choose a different service when the requirement is managed relational database engines.",
+    "features": [
+      "Managed document database with MongoDB compatibility",
+      "Store JSON-like documents through MongoDB-compatible APIs"
+    ]
+  },
+  {
+    "id": "amazon-neptune",
+    "name": "Amazon Neptune",
+    "category": "Databases",
+    "domain": "technology",
+    "summary": "Managed graph database",
+    "example": "Find relationships between accounts in a fraud investigation",
+    "pricing": "Compute, storage and I/O",
+    "gcp": "None direct",
+    "flow": [
+      "Application",
+      "Graph database",
+      "Nodes and edges"
+    ],
+    "reference": "https://docs.aws.amazon.com/neptune/",
+    "diagram": "amazon-neptune",
+    "related": [
+      "amazon-rds",
+      "amazon-aurora",
+      "amazon-dynamodb",
+      "amazon-redshift",
+      "amazon-elasticache"
+    ],
+    "avoid": "Choose a different service when the requirement is managed relational database engines.",
+    "features": [
+      "Managed graph database",
+      "Find relationships between accounts in a fraud investigation"
+    ]
+  },
+  {
+    "id": "amazon-vpc",
+    "name": "Amazon VPC",
+    "category": "Networking",
+    "domain": "technology",
+    "summary": "Logically isolated virtual network in AWS",
+    "example": "Separate public web servers from private databases",
+    "pricing": "VPC features and network usage",
+    "gcp": "Virtual Private Cloud",
+    "flow": [
+      "Region",
+      "VPC",
+      "Public subnet",
+      "Private subnet"
+    ],
+    "reference": "https://docs.aws.amazon.com/vpc/",
+    "diagram": "amazon-vpc",
+    "related": [
+      "amazon-route-53",
+      "amazon-cloudfront",
+      "aws-direct-connect",
+      "aws-site-to-site-vpn",
+      "amazon-api-gateway"
+    ],
+    "avoid": "Choose a different service when the requirement is dns and domain registration with routing policies.",
+    "features": [
+      "Logically isolated virtual network in AWS",
+      "Separate public web servers from private databases"
+    ]
+  },
+  {
+    "id": "amazon-route-53",
+    "name": "Amazon Route 53",
+    "category": "Networking",
+    "domain": "technology",
+    "summary": "DNS and domain registration with routing policies",
+    "example": "Resolve a domain to a healthy application endpoint",
+    "pricing": "Hosted zones, queries and domain registration",
+    "gcp": "Cloud DNS",
+    "flow": [
+      "Domain",
+      "DNS resolver",
+      "Application endpoint"
+    ],
+    "reference": "https://docs.aws.amazon.com/route53/",
+    "diagram": "amazon-route-53",
+    "related": [
+      "amazon-vpc",
+      "amazon-cloudfront",
+      "aws-direct-connect",
+      "aws-site-to-site-vpn",
+      "amazon-api-gateway"
+    ],
+    "avoid": "Choose a different service when the requirement is logically isolated virtual network in aws.",
+    "features": [
+      "DNS and domain registration with routing policies",
+      "Resolve a domain to a healthy application endpoint"
+    ]
+  },
+  {
+    "id": "amazon-cloudfront",
+    "name": "Amazon CloudFront",
+    "category": "Networking",
+    "domain": "technology",
+    "summary": "Content delivery network with edge caching",
+    "example": "Deliver static assets worldwide with reduced latency",
+    "pricing": "Requests and data transfer",
+    "gcp": "Cloud CDN",
+    "flow": [
+      "Viewer",
+      "Edge cache",
+      "Origin"
+    ],
+    "reference": "https://docs.aws.amazon.com/cloudfront/",
+    "diagram": "amazon-cloudfront",
+    "related": [
+      "amazon-vpc",
+      "amazon-route-53",
+      "aws-direct-connect",
+      "aws-site-to-site-vpn",
+      "amazon-api-gateway"
+    ],
+    "avoid": "Choose a different service when the requirement is logically isolated virtual network in aws.",
+    "features": [
+      "Content delivery network with edge caching",
+      "Deliver static assets worldwide with reduced latency"
+    ]
+  },
+  {
+    "id": "aws-direct-connect",
+    "name": "AWS Direct Connect",
+    "category": "Networking",
+    "domain": "technology",
+    "summary": "Dedicated network connection to AWS",
+    "example": "Establish private connectivity from a data center",
+    "pricing": "Port capacity and data transfer",
+    "gcp": "Cloud Interconnect",
+    "flow": [
+      "Data center",
+      "Dedicated connection",
+      "AWS network"
+    ],
+    "reference": "https://docs.aws.amazon.com/directconnect/",
+    "diagram": "aws-direct-connect",
+    "related": [
+      "amazon-vpc",
+      "amazon-route-53",
+      "amazon-cloudfront",
+      "aws-site-to-site-vpn",
+      "amazon-api-gateway"
+    ],
+    "avoid": "Choose a different service when the requirement is logically isolated virtual network in aws.",
+    "features": [
+      "Dedicated network connection to AWS",
+      "Establish private connectivity from a data center"
+    ]
+  },
+  {
+    "id": "aws-site-to-site-vpn",
+    "name": "AWS Site-to-Site VPN",
+    "category": "Networking",
+    "domain": "technology",
+    "summary": "Encrypted IPsec tunnels between networks",
+    "example": "Connect an office network to a VPC over the internet",
+    "pricing": "VPN connection time and data transfer",
+    "gcp": "Cloud VPN",
+    "flow": [
+      "Office",
+      "IPsec tunnels",
+      "VPC"
+    ],
+    "reference": "https://docs.aws.amazon.com/vpn/",
+    "diagram": "aws-site-to-site-vpn",
+    "related": [
+      "amazon-vpc",
+      "amazon-route-53",
+      "amazon-cloudfront",
+      "aws-direct-connect",
+      "amazon-api-gateway"
+    ],
+    "avoid": "Choose a different service when the requirement is logically isolated virtual network in aws.",
+    "features": [
+      "Encrypted IPsec tunnels between networks",
+      "Connect an office network to a VPC over the internet"
+    ]
+  },
+  {
+    "id": "amazon-api-gateway",
+    "name": "Amazon API Gateway",
+    "category": "Networking",
+    "domain": "technology",
+    "summary": "Create and manage API endpoints",
+    "example": "Expose a REST endpoint backed by Lambda",
+    "pricing": "API requests and transfer",
+    "gcp": "API Gateway",
+    "flow": [
+      "Client",
+      "API endpoint",
+      "Backend integration"
+    ],
+    "reference": "https://docs.aws.amazon.com/apigateway/",
+    "diagram": "amazon-api-gateway",
+    "related": [
+      "amazon-vpc",
+      "amazon-route-53",
+      "amazon-cloudfront",
+      "aws-direct-connect",
+      "aws-site-to-site-vpn"
+    ],
+    "avoid": "Choose a different service when the requirement is logically isolated virtual network in aws.",
+    "features": [
+      "Create and manage API endpoints",
+      "Expose a REST endpoint backed by Lambda"
+    ]
+  },
+  {
+    "id": "aws-transit-gateway",
+    "name": "AWS Transit Gateway",
+    "category": "Networking",
+    "domain": "technology",
+    "summary": "Central hub for connecting VPCs and networks",
+    "example": "Connect many VPCs through one routing hub",
+    "pricing": "Attachments and processed data",
+    "gcp": "Network Connectivity Center",
+    "flow": [
+      "VPC A",
+      "Transit hub",
+      "VPC B"
+    ],
+    "reference": "https://docs.aws.amazon.com/vpc/",
+    "diagram": "aws-transit-gateway",
+    "related": [
+      "amazon-vpc",
+      "amazon-route-53",
+      "amazon-cloudfront",
+      "aws-direct-connect",
+      "aws-site-to-site-vpn"
+    ],
+    "avoid": "Choose a different service when the requirement is logically isolated virtual network in aws.",
+    "features": [
+      "Central hub for connecting VPCs and networks",
+      "Connect many VPCs through one routing hub"
+    ]
+  },
+  {
+    "id": "aws-global-accelerator",
+    "name": "AWS Global Accelerator",
+    "category": "Networking",
+    "domain": "technology",
+    "summary": "Route traffic over the AWS global network via static IP addresses",
+    "example": "Improve network performance for global TCP applications",
+    "pricing": "Accelerator hours and data transfer premium",
+    "gcp": "Global load balancing (partial)",
+    "flow": [
+      "Client",
+      "Anycast IP",
+      "AWS network",
+      "Endpoint"
+    ],
+    "reference": "https://docs.aws.amazon.com/globalaccelerator/",
+    "diagram": "aws-global-accelerator",
+    "related": [
+      "amazon-vpc",
+      "amazon-route-53",
+      "amazon-cloudfront",
+      "aws-direct-connect",
+      "aws-site-to-site-vpn"
+    ],
+    "avoid": "Choose a different service when the requirement is logically isolated virtual network in aws.",
+    "features": [
+      "Route traffic over the AWS global network via static IP addresses",
+      "Improve network performance for global TCP applications"
+    ]
+  },
+  {
+    "id": "internet-gateway",
+    "name": "Internet Gateway",
+    "category": "Networking",
+    "domain": "technology",
+    "summary": "Connect a VPC to the public internet",
+    "example": "Allow public IP instances to reach the internet",
+    "pricing": "Data transfer where applicable",
+    "gcp": "VPC internet gateway routes",
+    "flow": [
+      "Internet",
+      "Internet gateway",
+      "Public subnet"
+    ],
+    "reference": "https://docs.aws.amazon.com/vpc/",
+    "diagram": "internet-gateway",
+    "related": [
+      "amazon-vpc",
+      "amazon-route-53",
+      "amazon-cloudfront",
+      "aws-direct-connect",
+      "aws-site-to-site-vpn"
+    ],
+    "avoid": "Choose a different service when the requirement is logically isolated virtual network in aws.",
+    "features": [
+      "Connect a VPC to the public internet",
+      "Allow public IP instances to reach the internet"
+    ]
+  },
+  {
+    "id": "nat-gateway",
+    "name": "NAT Gateway",
+    "category": "Networking",
+    "domain": "technology",
+    "summary": "Enable outbound internet connections from private IPv4 subnets",
+    "example": "Download updates without exposing private servers to unsolicited inbound traffic",
+    "pricing": "Gateway hours and data processed",
+    "gcp": "Cloud NAT",
+    "flow": [
+      "Private subnet",
+      "NAT gateway",
+      "Internet gateway",
+      "Internet"
+    ],
+    "reference": "https://docs.aws.amazon.com/vpc/",
+    "diagram": "nat-gateway",
+    "related": [
+      "amazon-vpc",
+      "amazon-route-53",
+      "amazon-cloudfront",
+      "aws-direct-connect",
+      "aws-site-to-site-vpn"
+    ],
+    "avoid": "Choose a different service when the requirement is logically isolated virtual network in aws.",
+    "features": [
+      "Enable outbound internet connections from private IPv4 subnets",
+      "Download updates without exposing private servers to unsolicited inbound traffic"
+    ]
+  },
+  {
+    "id": "security-groups",
+    "name": "Security Groups",
+    "category": "Networking",
+    "domain": "technology",
+    "summary": "Stateful traffic rules at resource interfaces",
+    "example": "Permit HTTPS to a web server",
+    "pricing": "No separate rule charge",
+    "gcp": "VPC firewall rules (partial)",
+    "flow": [
+      "Request",
+      "Security group",
+      "Instance"
+    ],
+    "reference": "https://docs.aws.amazon.com/vpc/",
+    "diagram": "security-groups",
+    "related": [
+      "amazon-vpc",
+      "amazon-route-53",
+      "amazon-cloudfront",
+      "aws-direct-connect",
+      "aws-site-to-site-vpn"
+    ],
+    "avoid": "Choose a different service when the requirement is logically isolated virtual network in aws.",
+    "features": [
+      "Stateful traffic rules at resource interfaces",
+      "Permit HTTPS to a web server"
+    ]
+  },
+  {
+    "id": "network-acls",
+    "name": "Network ACLs",
+    "category": "Networking",
+    "domain": "technology",
+    "summary": "Stateless subnet traffic rules with allow and deny",
+    "example": "Apply subnet-level inbound and outbound filtering",
+    "pricing": "No separate rule charge",
+    "gcp": "VPC firewall policies (partial)",
+    "flow": [
+      "Traffic",
+      "Subnet ACL",
+      "Subnet"
+    ],
+    "reference": "https://docs.aws.amazon.com/vpc/",
+    "diagram": "network-acls",
+    "related": [
+      "amazon-vpc",
+      "amazon-route-53",
+      "amazon-cloudfront",
+      "aws-direct-connect",
+      "aws-site-to-site-vpn"
+    ],
+    "avoid": "Choose a different service when the requirement is logically isolated virtual network in aws.",
+    "features": [
+      "Stateless subnet traffic rules with allow and deny",
+      "Apply subnet-level inbound and outbound filtering"
+    ]
+  },
+  {
+    "id": "aws-iam",
+    "name": "AWS IAM",
+    "category": "Security",
+    "domain": "security",
+    "summary": "Control access to AWS resources with identities and policies",
+    "example": "Grant an application only S3 read permissions",
+    "pricing": "No additional IAM charge",
+    "gcp": "Cloud IAM",
+    "flow": [
+      "User or role",
+      "Policy",
+      "AWS resource"
+    ],
+    "reference": "https://docs.aws.amazon.com/iam/",
+    "diagram": "aws-iam",
+    "related": [
+      "aws-iam-identity-center",
+      "aws-kms",
+      "aws-secrets-manager",
+      "aws-shield",
+      "aws-waf"
+    ],
+    "avoid": "Choose a different service when the requirement is centralize workforce access to aws accounts.",
+    "features": [
+      "Control access to AWS resources with identities and policies",
+      "Grant an application only S3 read permissions"
+    ]
+  },
+  {
+    "id": "aws-iam-identity-center",
+    "name": "AWS IAM Identity Center",
+    "category": "Security",
+    "domain": "security",
+    "summary": "Centralize workforce access to AWS accounts",
+    "example": "Give employees single sign-on across accounts",
+    "pricing": "No additional service charge",
+    "gcp": "Cloud Identity",
+    "flow": [
+      "Employee",
+      "Identity Center",
+      "Account roles"
+    ],
+    "reference": "https://docs.aws.amazon.com/singlesignon/",
+    "diagram": "aws-iam-identity-center",
+    "related": [
+      "aws-iam",
+      "aws-kms",
+      "aws-secrets-manager",
+      "aws-shield",
+      "aws-waf"
+    ],
+    "avoid": "Choose a different service when the requirement is control access to aws resources with identities and policies.",
+    "features": [
+      "Centralize workforce access to AWS accounts",
+      "Give employees single sign-on across accounts"
+    ]
+  },
+  {
+    "id": "aws-kms",
+    "name": "AWS KMS",
+    "category": "Security",
+    "domain": "security",
+    "summary": "Create and manage cryptographic keys",
+    "example": "Encrypt application data with managed keys",
+    "pricing": "Key storage and API requests",
+    "gcp": "Cloud KMS",
+    "flow": [
+      "Application",
+      "KMS key",
+      "Encrypted data"
+    ],
+    "reference": "https://docs.aws.amazon.com/kms/",
+    "diagram": "aws-kms",
+    "related": [
+      "aws-iam",
+      "aws-iam-identity-center",
+      "aws-secrets-manager",
+      "aws-shield",
+      "aws-waf"
+    ],
+    "avoid": "Choose a different service when the requirement is control access to aws resources with identities and policies.",
+    "features": [
+      "Create and manage cryptographic keys",
+      "Encrypt application data with managed keys"
+    ]
+  },
+  {
+    "id": "aws-secrets-manager",
+    "name": "AWS Secrets Manager",
+    "category": "Security",
+    "domain": "security",
+    "summary": "Store and rotate application secrets",
+    "example": "Rotate database credentials automatically",
+    "pricing": "Secrets and API requests",
+    "gcp": "Secret Manager",
+    "flow": [
+      "Application",
+      "Secrets Manager",
+      "Database credentials"
+    ],
+    "reference": "https://docs.aws.amazon.com/secretsmanager/",
+    "diagram": "aws-secrets-manager",
+    "related": [
+      "aws-iam",
+      "aws-iam-identity-center",
+      "aws-kms",
+      "aws-shield",
+      "aws-waf"
+    ],
+    "avoid": "Choose a different service when the requirement is control access to aws resources with identities and policies.",
+    "features": [
+      "Store and rotate application secrets",
+      "Rotate database credentials automatically"
+    ]
+  },
+  {
+    "id": "aws-shield",
+    "name": "AWS Shield",
+    "category": "Security",
+    "domain": "security",
+    "summary": "Protect against distributed denial-of-service attacks",
+    "example": "Mitigate volumetric attacks against public endpoints",
+    "pricing": "Standard included; Advanced subscription and usage",
+    "gcp": "Cloud Armor (partial)",
+    "flow": [
+      "Attack traffic",
+      "Shield",
+      "Protected endpoint"
+    ],
+    "reference": "https://docs.aws.amazon.com/waf/",
+    "diagram": "aws-shield",
+    "related": [
+      "aws-iam",
+      "aws-iam-identity-center",
+      "aws-kms",
+      "aws-secrets-manager",
+      "aws-waf"
+    ],
+    "avoid": "Choose a different service when the requirement is control access to aws resources with identities and policies.",
+    "features": [
+      "Protect against distributed denial-of-service attacks",
+      "Mitigate volumetric attacks against public endpoints"
+    ]
+  },
+  {
+    "id": "aws-waf",
+    "name": "AWS WAF",
+    "category": "Security",
+    "domain": "security",
+    "summary": "Filter HTTP requests using web access rules",
+    "example": "Block SQL injection patterns at a web application",
+    "pricing": "Web ACLs, rules and requests",
+    "gcp": "Cloud Armor",
+    "flow": [
+      "HTTP request",
+      "Web ACL",
+      "Web application"
+    ],
+    "reference": "https://docs.aws.amazon.com/waf/",
+    "diagram": "aws-waf",
+    "related": [
+      "aws-iam",
+      "aws-iam-identity-center",
+      "aws-kms",
+      "aws-secrets-manager",
+      "aws-shield"
+    ],
+    "avoid": "Choose a different service when the requirement is control access to aws resources with identities and policies.",
+    "features": [
+      "Filter HTTP requests using web access rules",
+      "Block SQL injection patterns at a web application"
+    ]
+  },
+  {
+    "id": "amazon-guardduty",
+    "name": "Amazon GuardDuty",
+    "category": "Security",
+    "domain": "security",
+    "summary": "Detect suspicious activity and potential threats",
+    "example": "Identify unusual API behavior indicating compromised credentials",
+    "pricing": "Analyzed data and enabled protection features",
+    "gcp": "Security Command Center (partial)",
+    "flow": [
+      "Activity signals",
+      "Threat detection",
+      "Findings"
+    ],
+    "reference": "https://docs.aws.amazon.com/guardduty/",
+    "diagram": "amazon-guardduty",
+    "related": [
+      "aws-iam",
+      "aws-iam-identity-center",
+      "aws-kms",
+      "aws-secrets-manager",
+      "aws-shield"
+    ],
+    "avoid": "Choose a different service when the requirement is control access to aws resources with identities and policies.",
+    "features": [
+      "Detect suspicious activity and potential threats",
+      "Identify unusual API behavior indicating compromised credentials"
+    ]
+  },
+  {
+    "id": "amazon-inspector",
+    "name": "Amazon Inspector",
+    "category": "Security",
+    "domain": "security",
+    "summary": "Find software vulnerabilities in supported workloads",
+    "example": "Scan EC2 and container images for known CVEs",
+    "pricing": "Scanned resources and scanning usage",
+    "gcp": "Artifact Analysis (partial)",
+    "flow": [
+      "Workload",
+      "Software scan",
+      "Vulnerability findings"
+    ],
+    "reference": "https://docs.aws.amazon.com/inspector/",
+    "diagram": "amazon-inspector",
+    "related": [
+      "aws-iam",
+      "aws-iam-identity-center",
+      "aws-kms",
+      "aws-secrets-manager",
+      "aws-shield"
+    ],
+    "avoid": "Choose a different service when the requirement is control access to aws resources with identities and policies.",
+    "features": [
+      "Find software vulnerabilities in supported workloads",
+      "Scan EC2 and container images for known CVEs"
+    ]
+  },
+  {
+    "id": "amazon-macie",
+    "name": "Amazon Macie",
+    "category": "Security",
+    "domain": "security",
+    "summary": "Discover sensitive data in S3",
+    "example": "Locate personal information in stored objects",
+    "pricing": "Evaluated buckets and data inspected",
+    "gcp": "Sensitive Data Protection",
+    "flow": [
+      "S3 objects",
+      "Data discovery",
+      "Sensitive data findings"
+    ],
+    "reference": "https://docs.aws.amazon.com/macie/",
+    "diagram": "amazon-macie",
+    "related": [
+      "aws-iam",
+      "aws-iam-identity-center",
+      "aws-kms",
+      "aws-secrets-manager",
+      "aws-shield"
+    ],
+    "avoid": "Choose a different service when the requirement is control access to aws resources with identities and policies.",
+    "features": [
+      "Discover sensitive data in S3",
+      "Locate personal information in stored objects"
+    ]
+  },
+  {
+    "id": "aws-security-hub",
+    "name": "AWS Security Hub",
+    "category": "Security",
+    "domain": "security",
+    "summary": "Aggregate security findings and assess security posture",
+    "example": "Review security findings across accounts centrally",
+    "pricing": "Enabled security features and usage",
+    "gcp": "Security Command Center",
+    "flow": [
+      "Security tools",
+      "Security Hub",
+      "Prioritized findings"
+    ],
+    "reference": "https://docs.aws.amazon.com/securityhub/",
+    "diagram": "aws-security-hub",
+    "related": [
+      "aws-iam",
+      "aws-iam-identity-center",
+      "aws-kms",
+      "aws-secrets-manager",
+      "aws-shield"
+    ],
+    "avoid": "Choose a different service when the requirement is control access to aws resources with identities and policies.",
+    "features": [
+      "Aggregate security findings and assess security posture",
+      "Review security findings across accounts centrally"
+    ]
+  },
+  {
+    "id": "aws-artifact",
+    "name": "AWS Artifact",
+    "category": "Security",
+    "domain": "security",
+    "summary": "Access AWS compliance documents and agreements",
+    "example": "Download an AWS audit report",
+    "pricing": "No charge for portal use",
+    "gcp": "Compliance Reports Manager",
+    "flow": [
+      "Auditor",
+      "Artifact",
+      "Compliance report"
+    ],
+    "reference": "https://docs.aws.amazon.com/artifact/",
+    "diagram": "aws-artifact",
+    "related": [
+      "aws-iam",
+      "aws-iam-identity-center",
+      "aws-kms",
+      "aws-secrets-manager",
+      "aws-shield"
+    ],
+    "avoid": "Choose a different service when the requirement is control access to aws resources with identities and policies.",
+    "features": [
+      "Access AWS compliance documents and agreements",
+      "Download an AWS audit report"
+    ]
+  },
+  {
+    "id": "amazon-cognito",
+    "name": "Amazon Cognito",
+    "category": "Security",
+    "domain": "security",
+    "summary": "Provide authentication and identity for applications",
+    "example": "Enable customer sign-up for a mobile application",
+    "pricing": "Active users and selected features",
+    "gcp": "Identity Platform",
+    "flow": [
+      "App user",
+      "User pool",
+      "Application token"
+    ],
+    "reference": "https://docs.aws.amazon.com/cognito/",
+    "diagram": "amazon-cognito",
+    "related": [
+      "aws-iam",
+      "aws-iam-identity-center",
+      "aws-kms",
+      "aws-secrets-manager",
+      "aws-shield"
+    ],
+    "avoid": "Choose a different service when the requirement is control access to aws resources with identities and policies.",
+    "features": [
+      "Provide authentication and identity for applications",
+      "Enable customer sign-up for a mobile application"
+    ]
+  },
+  {
+    "id": "aws-certificate-manager",
+    "name": "AWS Certificate Manager",
+    "category": "Security",
+    "domain": "security",
+    "summary": "Provision and manage TLS certificates",
+    "example": "Enable HTTPS for a load balancer",
+    "pricing": "Certificate type and associated resources",
+    "gcp": "Certificate Manager",
+    "flow": [
+      "Domain validation",
+      "Certificate",
+      "TLS endpoint"
+    ],
+    "reference": "https://docs.aws.amazon.com/acm/",
+    "diagram": "aws-certificate-manager",
+    "related": [
+      "aws-iam",
+      "aws-iam-identity-center",
+      "aws-kms",
+      "aws-secrets-manager",
+      "aws-shield"
+    ],
+    "avoid": "Choose a different service when the requirement is control access to aws resources with identities and policies.",
+    "features": [
+      "Provision and manage TLS certificates",
+      "Enable HTTPS for a load balancer"
+    ]
+  },
+  {
+    "id": "aws-audit-manager",
+    "name": "AWS Audit Manager",
+    "category": "Security",
+    "domain": "security",
+    "summary": "Collect evidence for audit assessments",
+    "example": "Organize AWS resource evidence against an audit framework",
+    "pricing": "Resource assessments",
+    "gcp": "Audit Manager (partial)",
+    "flow": [
+      "Controls",
+      "Collected evidence",
+      "Assessment"
+    ],
+    "reference": "https://docs.aws.amazon.com/audit-manager/",
+    "diagram": "aws-audit-manager",
+    "related": [
+      "aws-iam",
+      "aws-iam-identity-center",
+      "aws-kms",
+      "aws-secrets-manager",
+      "aws-shield"
+    ],
+    "avoid": "Choose a different service when the requirement is control access to aws resources with identities and policies.",
+    "features": [
+      "Collect evidence for audit assessments",
+      "Organize AWS resource evidence against an audit framework"
+    ]
+  },
+  {
+    "id": "amazon-cloudwatch",
+    "name": "Amazon CloudWatch",
+    "category": "Management",
+    "domain": "technology",
+    "summary": "Monitor metrics, logs and alarms",
+    "example": "Alert when server CPU remains high",
+    "pricing": "Metrics, logs, alarms and features",
+    "gcp": "Cloud Monitoring and Logging",
+    "flow": [
+      "Resources",
+      "Metrics and logs",
+      "Alarm"
+    ],
+    "reference": "https://docs.aws.amazon.com/cloudwatch/",
+    "diagram": "amazon-cloudwatch",
+    "related": [
+      "aws-cloudtrail",
+      "aws-config",
+      "aws-trusted-advisor",
+      "aws-organizations",
+      "aws-control-tower"
+    ],
+    "avoid": "Choose a different service when the requirement is record aws account activity and api events.",
+    "features": [
+      "Monitor metrics, logs and alarms",
+      "Alert when server CPU remains high"
+    ]
+  },
+  {
+    "id": "aws-cloudtrail",
+    "name": "AWS CloudTrail",
+    "category": "Management",
+    "domain": "security",
+    "summary": "Record AWS account activity and API events",
+    "example": "Identify who deleted an AWS resource",
+    "pricing": "Event delivery, storage and analysis options",
+    "gcp": "Cloud Audit Logs",
+    "flow": [
+      "API call",
+      "Event record",
+      "Audit trail"
+    ],
+    "reference": "https://docs.aws.amazon.com/cloudtrail/",
+    "diagram": "aws-cloudtrail",
+    "related": [
+      "amazon-cloudwatch",
+      "aws-config",
+      "aws-trusted-advisor",
+      "aws-organizations",
+      "aws-control-tower"
+    ],
+    "avoid": "Choose a different service when the requirement is monitor metrics, logs and alarms.",
+    "features": [
+      "Record AWS account activity and API events",
+      "Identify who deleted an AWS resource"
+    ]
+  },
+  {
+    "id": "aws-config",
+    "name": "AWS Config",
+    "category": "Management",
+    "domain": "security",
+    "summary": "Record resource configurations and evaluate rules",
+    "example": "Detect resources that violate configuration policies",
+    "pricing": "Configuration items and rule evaluations",
+    "gcp": "Cloud Asset Inventory (partial)",
+    "flow": [
+      "Resource configuration",
+      "Config rule",
+      "Compliance status"
+    ],
+    "reference": "https://docs.aws.amazon.com/config/",
+    "diagram": "aws-config",
+    "related": [
+      "amazon-cloudwatch",
+      "aws-cloudtrail",
+      "aws-trusted-advisor",
+      "aws-organizations",
+      "aws-control-tower"
+    ],
+    "avoid": "Choose a different service when the requirement is monitor metrics, logs and alarms.",
+    "features": [
+      "Record resource configurations and evaluate rules",
+      "Detect resources that violate configuration policies"
+    ]
+  },
+  {
+    "id": "aws-trusted-advisor",
+    "name": "AWS Trusted Advisor",
+    "category": "Management",
+    "domain": "security",
+    "summary": "Provide recommendations across operational categories",
+    "example": "Find cost optimization and security opportunities",
+    "pricing": "Checks depend on support and offerings",
+    "gcp": "Recommender",
+    "flow": [
+      "Account resources",
+      "Checks",
+      "Recommendations"
+    ],
+    "reference": "https://docs.aws.amazon.com/trustedadvisor/",
+    "diagram": "aws-trusted-advisor",
+    "related": [
+      "amazon-cloudwatch",
+      "aws-cloudtrail",
+      "aws-config",
+      "aws-organizations",
+      "aws-control-tower"
+    ],
+    "avoid": "Choose a different service when the requirement is monitor metrics, logs and alarms.",
+    "features": [
+      "Provide recommendations across operational categories",
+      "Find cost optimization and security opportunities"
+    ]
+  },
+  {
+    "id": "aws-organizations",
+    "name": "AWS Organizations",
+    "category": "Management",
+    "domain": "technology",
+    "summary": "Manage multiple AWS accounts centrally",
+    "example": "Apply service control policies across accounts",
+    "pricing": "No additional Organizations charge",
+    "gcp": "Resource hierarchy",
+    "flow": [
+      "Management account",
+      "Organizational unit",
+      "Member accounts"
+    ],
+    "reference": "https://docs.aws.amazon.com/organizations/",
+    "diagram": "aws-organizations",
+    "related": [
+      "amazon-cloudwatch",
+      "aws-cloudtrail",
+      "aws-config",
+      "aws-trusted-advisor",
+      "aws-control-tower"
+    ],
+    "avoid": "Choose a different service when the requirement is monitor metrics, logs and alarms.",
+    "features": [
+      "Manage multiple AWS accounts centrally",
+      "Apply service control policies across accounts"
+    ]
+  },
+  {
+    "id": "aws-control-tower",
+    "name": "AWS Control Tower",
+    "category": "Management",
+    "domain": "technology",
+    "summary": "Establish and govern a multi-account landing zone",
+    "example": "Provision accounts with consistent controls",
+    "pricing": "Underlying AWS services",
+    "gcp": "Landing zone (partial)",
+    "flow": [
+      "Landing zone",
+      "Account factory",
+      "Governed accounts"
+    ],
+    "reference": "https://docs.aws.amazon.com/controltower/",
+    "diagram": "aws-control-tower",
+    "related": [
+      "amazon-cloudwatch",
+      "aws-cloudtrail",
+      "aws-config",
+      "aws-trusted-advisor",
+      "aws-organizations"
+    ],
+    "avoid": "Choose a different service when the requirement is monitor metrics, logs and alarms.",
+    "features": [
+      "Establish and govern a multi-account landing zone",
+      "Provision accounts with consistent controls"
+    ]
+  },
+  {
+    "id": "aws-cloudformation",
+    "name": "AWS CloudFormation",
+    "category": "Management",
+    "domain": "technology",
+    "summary": "Provision infrastructure from templates",
+    "example": "Create repeatable AWS environments",
+    "pricing": "Underlying resources and applicable extensions",
+    "gcp": "Infrastructure Manager",
+    "flow": [
+      "Template",
+      "CloudFormation stack",
+      "Resources"
+    ],
+    "reference": "https://docs.aws.amazon.com/cloudformation/",
+    "diagram": "aws-cloudformation",
+    "related": [
+      "amazon-cloudwatch",
+      "aws-cloudtrail",
+      "aws-config",
+      "aws-trusted-advisor",
+      "aws-organizations"
+    ],
+    "avoid": "Choose a different service when the requirement is monitor metrics, logs and alarms.",
+    "features": [
+      "Provision infrastructure from templates",
+      "Create repeatable AWS environments"
+    ]
+  },
+  {
+    "id": "aws-systems-manager",
+    "name": "AWS Systems Manager",
+    "category": "Management",
+    "domain": "technology",
+    "summary": "Operate and manage fleets of supported nodes",
+    "example": "Patch EC2 instances centrally",
+    "pricing": "Features and usage",
+    "gcp": "VM Manager (partial)",
+    "flow": [
+      "Managed nodes",
+      "Automation",
+      "Patch status"
+    ],
+    "reference": "https://docs.aws.amazon.com/systems-manager/",
+    "diagram": "aws-systems-manager",
+    "related": [
+      "amazon-cloudwatch",
+      "aws-cloudtrail",
+      "aws-config",
+      "aws-trusted-advisor",
+      "aws-organizations"
+    ],
+    "avoid": "Choose a different service when the requirement is monitor metrics, logs and alarms.",
+    "features": [
+      "Operate and manage fleets of supported nodes",
+      "Patch EC2 instances centrally"
+    ]
+  },
+  {
+    "id": "aws-health-dashboard",
+    "name": "AWS Health Dashboard",
+    "category": "Management",
+    "domain": "technology",
+    "summary": "Report AWS service events affecting resources",
+    "example": "Investigate a planned AWS maintenance event",
+    "pricing": "Access depends on feature and plan",
+    "gcp": "Personalized Service Health",
+    "flow": [
+      "AWS event",
+      "Health dashboard",
+      "Affected resources"
+    ],
+    "reference": "https://docs.aws.amazon.com/health/",
+    "diagram": "aws-health-dashboard",
+    "related": [
+      "amazon-cloudwatch",
+      "aws-cloudtrail",
+      "aws-config",
+      "aws-trusted-advisor",
+      "aws-organizations"
+    ],
+    "avoid": "Choose a different service when the requirement is monitor metrics, logs and alarms.",
+    "features": [
+      "Report AWS service events affecting resources",
+      "Investigate a planned AWS maintenance event"
+    ]
+  },
+  {
+    "id": "aws-service-catalog",
+    "name": "AWS Service Catalog",
+    "category": "Management",
+    "domain": "technology",
+    "summary": "Provide approved infrastructure products",
+    "example": "Allow teams to launch standardized resources",
+    "pricing": "Underlying resources and service usage",
+    "gcp": "Private Catalog (partial)",
+    "flow": [
+      "Administrator",
+      "Product portfolio",
+      "Provisioned product"
+    ],
+    "reference": "https://docs.aws.amazon.com/servicecatalog/",
+    "diagram": "aws-service-catalog",
+    "related": [
+      "amazon-cloudwatch",
+      "aws-cloudtrail",
+      "aws-config",
+      "aws-trusted-advisor",
+      "aws-organizations"
+    ],
+    "avoid": "Choose a different service when the requirement is monitor metrics, logs and alarms.",
+    "features": [
+      "Provide approved infrastructure products",
+      "Allow teams to launch standardized resources"
+    ]
+  },
+  {
+    "id": "amazon-sqs",
+    "name": "Amazon SQS",
+    "category": "Messaging",
+    "domain": "technology",
+    "summary": "Buffer messages for asynchronous processing",
+    "example": "Decouple order placement from fulfillment",
+    "pricing": "API requests and transfer",
+    "gcp": "Cloud Tasks (partial)",
+    "flow": [
+      "Producer",
+      "Queue",
+      "Consumer"
+    ],
+    "reference": "https://docs.aws.amazon.com/sqs/",
+    "diagram": "amazon-sqs",
+    "related": [
+      "amazon-sns",
+      "amazon-eventbridge",
+      "aws-step-functions",
+      "amazon-simple-email-service"
+    ],
+    "avoid": "Choose a different service when the requirement is publish messages to multiple subscribers.",
+    "features": [
+      "Buffer messages for asynchronous processing",
+      "Decouple order placement from fulfillment"
+    ]
+  },
+  {
+    "id": "amazon-sns",
+    "name": "Amazon SNS",
+    "category": "Messaging",
+    "domain": "technology",
+    "summary": "Publish messages to multiple subscribers",
+    "example": "Notify several systems about an order",
+    "pricing": "Requests and deliveries",
+    "gcp": "Pub/Sub (partial)",
+    "flow": [
+      "Publisher",
+      "Topic",
+      "Subscribers"
+    ],
+    "reference": "https://docs.aws.amazon.com/sns/",
+    "diagram": "amazon-sns",
+    "related": [
+      "amazon-sqs",
+      "amazon-eventbridge",
+      "aws-step-functions",
+      "amazon-simple-email-service"
+    ],
+    "avoid": "Choose a different service when the requirement is buffer messages for asynchronous processing.",
+    "features": [
+      "Publish messages to multiple subscribers",
+      "Notify several systems about an order"
+    ]
+  },
+  {
+    "id": "amazon-eventbridge",
+    "name": "Amazon EventBridge",
+    "category": "Messaging",
+    "domain": "technology",
+    "summary": "Route events to targets using rules",
+    "example": "Send matching application events to a workflow",
+    "pricing": "Events and optional features",
+    "gcp": "Eventarc",
+    "flow": [
+      "Event source",
+      "Event bus",
+      "Rules",
+      "Targets"
+    ],
+    "reference": "https://docs.aws.amazon.com/eventbridge/",
+    "diagram": "amazon-eventbridge",
+    "related": [
+      "amazon-sqs",
+      "amazon-sns",
+      "aws-step-functions",
+      "amazon-simple-email-service"
+    ],
+    "avoid": "Choose a different service when the requirement is buffer messages for asynchronous processing.",
+    "features": [
+      "Route events to targets using rules",
+      "Send matching application events to a workflow"
+    ]
+  },
+  {
+    "id": "aws-step-functions",
+    "name": "AWS Step Functions",
+    "category": "Messaging",
+    "domain": "technology",
+    "summary": "Coordinate tasks in state-machine workflows",
+    "example": "Orchestrate a multi-step document processing pipeline",
+    "pricing": "State transitions or execution usage",
+    "gcp": "Workflows",
+    "flow": [
+      "Input",
+      "State machine",
+      "Tasks",
+      "Result"
+    ],
+    "reference": "https://docs.aws.amazon.com/step-functions/",
+    "diagram": "aws-step-functions",
+    "related": [
+      "amazon-sqs",
+      "amazon-sns",
+      "amazon-eventbridge",
+      "amazon-simple-email-service"
+    ],
+    "avoid": "Choose a different service when the requirement is buffer messages for asynchronous processing.",
+    "features": [
+      "Coordinate tasks in state-machine workflows",
+      "Orchestrate a multi-step document processing pipeline"
+    ]
+  },
+  {
+    "id": "amazon-athena",
+    "name": "Amazon Athena",
+    "category": "Analytics & AI",
+    "domain": "technology",
+    "summary": "Query S3 data with SQL without managing servers",
+    "example": "Analyze access logs stored in S3",
+    "pricing": "Data scanned or provisioned capacity",
+    "gcp": "BigQuery external tables",
+    "flow": [
+      "S3 data",
+      "SQL query",
+      "Results"
+    ],
+    "reference": "https://docs.aws.amazon.com/athena/",
+    "diagram": "amazon-athena",
+    "related": [
+      "aws-glue",
+      "amazon-kinesis",
+      "amazon-quicksight",
+      "amazon-emr",
+      "amazon-sagemaker-ai"
+    ],
+    "avoid": "Choose a different service when the requirement is discover and integrate data with managed etl.",
+    "features": [
+      "Query S3 data with SQL without managing servers",
+      "Analyze access logs stored in S3"
+    ]
+  },
+  {
+    "id": "aws-glue",
+    "name": "AWS Glue",
+    "category": "Analytics & AI",
+    "domain": "technology",
+    "summary": "Discover and integrate data with managed ETL",
+    "example": "Transform raw records before analytics",
+    "pricing": "Data processing capacity and catalog usage",
+    "gcp": "Dataflow and Dataplex (partial)",
+    "flow": [
+      "Raw data",
+      "ETL job",
+      "Curated data"
+    ],
+    "reference": "https://docs.aws.amazon.com/glue/",
+    "diagram": "aws-glue",
+    "related": [
+      "amazon-athena",
+      "amazon-kinesis",
+      "amazon-quicksight",
+      "amazon-emr",
+      "amazon-sagemaker-ai"
+    ],
+    "avoid": "Choose a different service when the requirement is query s3 data with sql without managing servers.",
+    "features": [
+      "Discover and integrate data with managed ETL",
+      "Transform raw records before analytics"
+    ]
+  },
+  {
+    "id": "amazon-kinesis",
+    "name": "Amazon Kinesis",
+    "category": "Analytics & AI",
+    "domain": "technology",
+    "summary": "Collect and process streaming data",
+    "example": "Ingest real-time clickstream events",
+    "pricing": "Stream capacity and usage",
+    "gcp": "Pub/Sub (partial)",
+    "flow": [
+      "Producers",
+      "Data stream",
+      "Consumers"
+    ],
+    "reference": "https://docs.aws.amazon.com/streams/",
+    "diagram": "amazon-kinesis",
+    "related": [
+      "amazon-athena",
+      "aws-glue",
+      "amazon-quicksight",
+      "amazon-emr",
+      "amazon-sagemaker-ai"
+    ],
+    "avoid": "Choose a different service when the requirement is query s3 data with sql without managing servers.",
+    "features": [
+      "Collect and process streaming data",
+      "Ingest real-time clickstream events"
+    ]
+  },
+  {
+    "id": "amazon-quicksight",
+    "name": "Amazon QuickSight",
+    "category": "Analytics & AI",
+    "domain": "technology",
+    "summary": "Create business intelligence dashboards",
+    "example": "Visualize revenue trends for executives",
+    "pricing": "Users and capacity",
+    "gcp": "Looker",
+    "flow": [
+      "Data sources",
+      "Dataset",
+      "Dashboard"
+    ],
+    "reference": "https://docs.aws.amazon.com/quicksight/",
+    "diagram": "amazon-quicksight",
+    "related": [
+      "amazon-athena",
+      "aws-glue",
+      "amazon-kinesis",
+      "amazon-emr",
+      "amazon-sagemaker-ai"
+    ],
+    "avoid": "Choose a different service when the requirement is query s3 data with sql without managing servers.",
+    "features": [
+      "Create business intelligence dashboards",
+      "Visualize revenue trends for executives"
+    ]
+  },
+  {
+    "id": "amazon-emr",
+    "name": "Amazon EMR",
+    "category": "Analytics & AI",
+    "domain": "technology",
+    "summary": "Run big-data frameworks such as Spark",
+    "example": "Process large datasets using distributed frameworks",
+    "pricing": "Compute and service usage",
+    "gcp": "Dataproc",
+    "flow": [
+      "Dataset",
+      "Distributed cluster",
+      "Results"
+    ],
+    "reference": "https://docs.aws.amazon.com/emr/",
+    "diagram": "amazon-emr",
+    "related": [
+      "amazon-athena",
+      "aws-glue",
+      "amazon-kinesis",
+      "amazon-quicksight",
+      "amazon-sagemaker-ai"
+    ],
+    "avoid": "Choose a different service when the requirement is query s3 data with sql without managing servers.",
+    "features": [
+      "Run big-data frameworks such as Spark",
+      "Process large datasets using distributed frameworks"
+    ]
+  },
+  {
+    "id": "amazon-sagemaker-ai",
+    "name": "Amazon SageMaker AI",
+    "category": "Analytics & AI",
+    "domain": "technology",
+    "summary": "Build, train and deploy machine learning models",
+    "example": "Train a custom prediction model",
+    "pricing": "Compute, storage and features",
+    "gcp": "Vertex AI",
+    "flow": [
+      "Training data",
+      "Training job",
+      "Model endpoint"
+    ],
+    "reference": "https://docs.aws.amazon.com/sagemaker/",
+    "diagram": "amazon-sagemaker-ai",
+    "related": [
+      "amazon-athena",
+      "aws-glue",
+      "amazon-kinesis",
+      "amazon-quicksight",
+      "amazon-emr"
+    ],
+    "avoid": "Choose a different service when the requirement is query s3 data with sql without managing servers.",
+    "features": [
+      "Build, train and deploy machine learning models",
+      "Train a custom prediction model"
+    ]
+  },
+  {
+    "id": "amazon-bedrock",
+    "name": "Amazon Bedrock",
+    "category": "Analytics & AI",
+    "domain": "technology",
+    "summary": "Use managed foundation models for generative AI",
+    "example": "Generate summaries from a foundation model",
+    "pricing": "Model inference and provisioned capacity",
+    "gcp": "Vertex AI generative AI",
+    "flow": [
+      "Prompt",
+      "Foundation model",
+      "Generated output"
+    ],
+    "reference": "https://docs.aws.amazon.com/bedrock/",
+    "diagram": "amazon-bedrock",
+    "related": [
+      "amazon-athena",
+      "aws-glue",
+      "amazon-kinesis",
+      "amazon-quicksight",
+      "amazon-emr"
+    ],
+    "avoid": "Choose a different service when the requirement is query s3 data with sql without managing servers.",
+    "features": [
+      "Use managed foundation models for generative AI",
+      "Generate summaries from a foundation model"
+    ]
+  },
+  {
+    "id": "amazon-rekognition",
+    "name": "Amazon Rekognition",
+    "category": "Analytics & AI",
+    "domain": "technology",
+    "summary": "Analyze images and video",
+    "example": "Detect objects in uploaded photographs",
+    "pricing": "Images and video analyzed",
+    "gcp": "Vision AI",
+    "flow": [
+      "Image",
+      "Recognition model",
+      "Labels"
+    ],
+    "reference": "https://docs.aws.amazon.com/rekognition/",
+    "diagram": "amazon-rekognition",
+    "related": [
+      "amazon-athena",
+      "aws-glue",
+      "amazon-kinesis",
+      "amazon-quicksight",
+      "amazon-emr"
+    ],
+    "avoid": "Choose a different service when the requirement is query s3 data with sql without managing servers.",
+    "features": [
+      "Analyze images and video",
+      "Detect objects in uploaded photographs"
+    ]
+  },
+  {
+    "id": "amazon-comprehend",
+    "name": "Amazon Comprehend",
+    "category": "Analytics & AI",
+    "domain": "technology",
+    "summary": "Extract meaning and sentiment from text",
+    "example": "Analyze customer feedback sentiment",
+    "pricing": "Text processed and model usage",
+    "gcp": "Natural Language AI",
+    "flow": [
+      "Text",
+      "NLP analysis",
+      "Entities and sentiment"
+    ],
+    "reference": "https://docs.aws.amazon.com/comprehend/",
+    "diagram": "amazon-comprehend",
+    "related": [
+      "amazon-athena",
+      "aws-glue",
+      "amazon-kinesis",
+      "amazon-quicksight",
+      "amazon-emr"
+    ],
+    "avoid": "Choose a different service when the requirement is query s3 data with sql without managing servers.",
+    "features": [
+      "Extract meaning and sentiment from text",
+      "Analyze customer feedback sentiment"
+    ]
+  },
+  {
+    "id": "amazon-polly",
+    "name": "Amazon Polly",
+    "category": "Analytics & AI",
+    "domain": "technology",
+    "summary": "Convert text into synthesized speech",
+    "example": "Read articles aloud",
+    "pricing": "Characters processed",
+    "gcp": "Text-to-Speech",
+    "flow": [
+      "Text",
+      "Speech synthesis",
+      "Audio"
+    ],
+    "reference": "https://docs.aws.amazon.com/polly/",
+    "diagram": "amazon-polly",
+    "related": [
+      "amazon-athena",
+      "aws-glue",
+      "amazon-kinesis",
+      "amazon-quicksight",
+      "amazon-emr"
+    ],
+    "avoid": "Choose a different service when the requirement is query s3 data with sql without managing servers.",
+    "features": [
+      "Convert text into synthesized speech",
+      "Read articles aloud"
+    ]
+  },
+  {
+    "id": "amazon-transcribe",
+    "name": "Amazon Transcribe",
+    "category": "Analytics & AI",
+    "domain": "technology",
+    "summary": "Convert speech into text",
+    "example": "Generate call transcripts",
+    "pricing": "Audio duration",
+    "gcp": "Speech-to-Text",
+    "flow": [
+      "Audio",
+      "Speech recognition",
+      "Transcript"
+    ],
+    "reference": "https://docs.aws.amazon.com/transcribe/",
+    "diagram": "amazon-transcribe",
+    "related": [
+      "amazon-athena",
+      "aws-glue",
+      "amazon-kinesis",
+      "amazon-quicksight",
+      "amazon-emr"
+    ],
+    "avoid": "Choose a different service when the requirement is query s3 data with sql without managing servers.",
+    "features": [
+      "Convert speech into text",
+      "Generate call transcripts"
+    ]
+  },
+  {
+    "id": "amazon-translate",
+    "name": "Amazon Translate",
+    "category": "Analytics & AI",
+    "domain": "technology",
+    "summary": "Translate text between languages",
+    "example": "Localize product descriptions",
+    "pricing": "Characters processed",
+    "gcp": "Cloud Translation",
+    "flow": [
+      "Source text",
+      "Translation",
+      "Target text"
+    ],
+    "reference": "https://docs.aws.amazon.com/translate/",
+    "diagram": "amazon-translate",
+    "related": [
+      "amazon-athena",
+      "aws-glue",
+      "amazon-kinesis",
+      "amazon-quicksight",
+      "amazon-emr"
+    ],
+    "avoid": "Choose a different service when the requirement is query s3 data with sql without managing servers.",
+    "features": [
+      "Translate text between languages",
+      "Localize product descriptions"
+    ]
+  },
+  {
+    "id": "amazon-textract",
+    "name": "Amazon Textract",
+    "category": "Analytics & AI",
+    "domain": "technology",
+    "summary": "Extract text and structured fields from documents",
+    "example": "Read invoice tables from scans",
+    "pricing": "Pages processed and analysis type",
+    "gcp": "Document AI",
+    "flow": [
+      "Scanned document",
+      "Extraction",
+      "Fields and tables"
+    ],
+    "reference": "https://docs.aws.amazon.com/textract/",
+    "diagram": "amazon-textract",
+    "related": [
+      "amazon-athena",
+      "aws-glue",
+      "amazon-kinesis",
+      "amazon-quicksight",
+      "amazon-emr"
+    ],
+    "avoid": "Choose a different service when the requirement is query s3 data with sql without managing servers.",
+    "features": [
+      "Extract text and structured fields from documents",
+      "Read invoice tables from scans"
+    ]
+  },
+  {
+    "id": "amazon-lex",
+    "name": "Amazon Lex",
+    "category": "Analytics & AI",
+    "domain": "technology",
+    "summary": "Build conversational interfaces",
+    "example": "Create a chatbot for account enquiries",
+    "pricing": "Text and speech requests",
+    "gcp": "Dialogflow",
+    "flow": [
+      "User utterance",
+      "Intent detection",
+      "Fulfillment"
+    ],
+    "reference": "https://docs.aws.amazon.com/lex/",
+    "diagram": "amazon-lex",
+    "related": [
+      "amazon-athena",
+      "aws-glue",
+      "amazon-kinesis",
+      "amazon-quicksight",
+      "amazon-emr"
+    ],
+    "avoid": "Choose a different service when the requirement is query s3 data with sql without managing servers.",
+    "features": [
+      "Build conversational interfaces",
+      "Create a chatbot for account enquiries"
+    ]
+  },
+  {
+    "id": "aws-migration-hub",
+    "name": "AWS Migration Hub",
+    "category": "Migration",
+    "domain": "technology",
+    "summary": "Track migrations across supported tools",
+    "example": "Monitor migration progress in one place",
+    "pricing": "Underlying migration tools",
+    "gcp": "Migration Center (partial)",
+    "flow": [
+      "Discovery",
+      "Migrations",
+      "Progress dashboard"
+    ],
+    "reference": "https://docs.aws.amazon.com/migrationhub/",
+    "diagram": "aws-migration-hub",
+    "related": [
+      "aws-application-migration-service",
+      "aws-database-migration-service",
+      "aws-datasync",
+      "aws-transfer-family",
+      "aws-application-discovery-service"
+    ],
+    "avoid": "Choose a different service when the requirement is replicate servers for lift-and-shift migration.",
+    "features": [
+      "Track migrations across supported tools",
+      "Monitor migration progress in one place"
+    ]
+  },
+  {
+    "id": "aws-application-migration-service",
+    "name": "AWS Application Migration Service",
+    "category": "Migration",
+    "domain": "technology",
+    "summary": "Replicate servers for lift-and-shift migration",
+    "example": "Move an existing physical server to EC2",
+    "pricing": "Replication resources and service usage",
+    "gcp": "Migrate to Virtual Machines",
+    "flow": [
+      "Source server",
+      "Replication",
+      "EC2 launch"
+    ],
+    "reference": "https://docs.aws.amazon.com/mgn/",
+    "diagram": "aws-application-migration-service",
+    "related": [
+      "aws-migration-hub",
+      "aws-database-migration-service",
+      "aws-datasync",
+      "aws-transfer-family",
+      "aws-application-discovery-service"
+    ],
+    "avoid": "Choose a different service when the requirement is track migrations across supported tools.",
+    "features": [
+      "Replicate servers for lift-and-shift migration",
+      "Move an existing physical server to EC2"
+    ]
+  },
+  {
+    "id": "aws-database-migration-service",
+    "name": "AWS Database Migration Service",
+    "category": "Migration",
+    "domain": "technology",
+    "summary": "Migrate and replicate database data",
+    "example": "Move a database to AWS with limited downtime",
+    "pricing": "Replication capacity and storage",
+    "gcp": "Database Migration Service",
+    "flow": [
+      "Source database",
+      "Replication",
+      "Target database"
+    ],
+    "reference": "https://docs.aws.amazon.com/dms/",
+    "diagram": "aws-database-migration-service",
+    "related": [
+      "aws-migration-hub",
+      "aws-application-migration-service",
+      "aws-datasync",
+      "aws-transfer-family",
+      "aws-application-discovery-service"
+    ],
+    "avoid": "Choose a different service when the requirement is track migrations across supported tools.",
+    "features": [
+      "Migrate and replicate database data",
+      "Move a database to AWS with limited downtime"
+    ]
+  },
+  {
+    "id": "aws-datasync",
+    "name": "AWS DataSync",
+    "category": "Migration",
+    "domain": "technology",
+    "summary": "Automate data transfers between storage locations",
+    "example": "Copy an on-premises file share into S3",
+    "pricing": "Data transferred and features",
+    "gcp": "Storage Transfer Service",
+    "flow": [
+      "Source storage",
+      "DataSync agent",
+      "Destination"
+    ],
+    "reference": "https://docs.aws.amazon.com/datasync/",
+    "diagram": "aws-datasync",
+    "related": [
+      "aws-migration-hub",
+      "aws-application-migration-service",
+      "aws-database-migration-service",
+      "aws-transfer-family",
+      "aws-application-discovery-service"
+    ],
+    "avoid": "Choose a different service when the requirement is track migrations across supported tools.",
+    "features": [
+      "Automate data transfers between storage locations",
+      "Copy an on-premises file share into S3"
+    ]
+  },
+  {
+    "id": "aws-transfer-family",
+    "name": "AWS Transfer Family",
+    "category": "Migration",
+    "domain": "technology",
+    "summary": "Managed file transfer endpoints for supported protocols",
+    "example": "Accept SFTP files into S3",
+    "pricing": "Endpoint hours and transferred data",
+    "gcp": "None direct",
+    "flow": [
+      "SFTP client",
+      "Transfer endpoint",
+      "S3 or EFS"
+    ],
+    "reference": "https://docs.aws.amazon.com/transfer/",
+    "diagram": "aws-transfer-family",
+    "related": [
+      "aws-migration-hub",
+      "aws-application-migration-service",
+      "aws-database-migration-service",
+      "aws-datasync",
+      "aws-application-discovery-service"
+    ],
+    "avoid": "Choose a different service when the requirement is track migrations across supported tools.",
+    "features": [
+      "Managed file transfer endpoints for supported protocols",
+      "Accept SFTP files into S3"
+    ]
+  },
+  {
+    "id": "aws-budgets",
+    "name": "AWS Budgets",
+    "category": "Billing",
+    "domain": "billing",
+    "summary": "Track cost and usage against thresholds",
+    "example": "Alert when forecast spending exceeds a budget",
+    "pricing": "Budget features and reports",
+    "gcp": "Cloud Billing budgets",
+    "flow": [
+      "Budget threshold",
+      "Actual or forecast spend",
+      "Alert"
+    ],
+    "reference": "https://docs.aws.amazon.com/cost-management/",
+    "diagram": "aws-budgets",
+    "related": [
+      "aws-cost-explorer",
+      "aws-pricing-calculator",
+      "aws-cost-and-usage-reports"
+    ],
+    "avoid": "Choose a different service when the requirement is analyze historical and forecast aws spending.",
+    "features": [
+      "Track cost and usage against thresholds",
+      "Alert when forecast spending exceeds a budget"
+    ]
+  },
+  {
+    "id": "aws-cost-explorer",
+    "name": "AWS Cost Explorer",
+    "category": "Billing",
+    "domain": "billing",
+    "summary": "Analyze historical and forecast AWS spending",
+    "example": "Identify which service increased last month's bill",
+    "pricing": "Console and API features",
+    "gcp": "Cloud Billing reports",
+    "flow": [
+      "Cost data",
+      "Filters",
+      "Trend chart"
+    ],
+    "reference": "https://docs.aws.amazon.com/cost-management/",
+    "diagram": "aws-cost-explorer",
+    "related": [
+      "aws-budgets",
+      "aws-pricing-calculator",
+      "aws-cost-and-usage-reports"
+    ],
+    "avoid": "Choose a different service when the requirement is track cost and usage against thresholds.",
+    "features": [
+      "Analyze historical and forecast AWS spending",
+      "Identify which service increased last month's bill"
+    ]
+  },
+  {
+    "id": "aws-pricing-calculator",
+    "name": "AWS Pricing Calculator",
+    "category": "Billing",
+    "domain": "billing",
+    "summary": "Estimate planned AWS resource costs",
+    "example": "Estimate a proposed architecture before deployment",
+    "pricing": "Free estimation tool",
+    "gcp": "Google Cloud Pricing Calculator",
+    "flow": [
+      "Planned resources",
+      "Usage assumptions",
+      "Estimate"
+    ],
+    "reference": "https://docs.aws.amazon.com/pricing-calculator/",
+    "diagram": "aws-pricing-calculator",
+    "related": [
+      "aws-budgets",
+      "aws-cost-explorer",
+      "aws-cost-and-usage-reports"
+    ],
+    "avoid": "Choose a different service when the requirement is track cost and usage against thresholds.",
+    "features": [
+      "Estimate planned AWS resource costs",
+      "Estimate a proposed architecture before deployment"
+    ]
+  },
+  {
+    "id": "aws-cost-and-usage-reports",
+    "name": "AWS Cost and Usage Reports",
+    "category": "Billing",
+    "domain": "billing",
+    "summary": "Export detailed billing and usage records",
+    "example": "Analyze itemized cloud charges in a data lake",
+    "pricing": "Underlying storage and analysis",
+    "gcp": "Cloud Billing export",
+    "flow": [
+      "Billing data",
+      "Report export",
+      "S3"
+    ],
+    "reference": "https://docs.aws.amazon.com/cur/",
+    "diagram": "aws-cost-and-usage-reports",
+    "related": [
+      "aws-budgets",
+      "aws-cost-explorer",
+      "aws-pricing-calculator"
+    ],
+    "avoid": "Choose a different service when the requirement is track cost and usage against thresholds.",
+    "features": [
+      "Export detailed billing and usage records",
+      "Analyze itemized cloud charges in a data lake"
+    ]
+  },
+  {
+    "id": "aws-outposts",
+    "name": "AWS Outposts",
+    "category": "Compute",
+    "domain": "technology",
+    "summary": "Extend AWS infrastructure to customer premises",
+    "example": "Run workloads locally when low latency to on-premises systems is required",
+    "pricing": "Configured capacity and service terms",
+    "gcp": "Google Distributed Cloud",
+    "flow": [
+      "Local facility",
+      "Outposts rack",
+      "AWS Region"
+    ],
+    "reference": "https://docs.aws.amazon.com/outposts/",
+    "diagram": "aws-outposts",
+    "related": [
+      "amazon-ec2",
+      "aws-lambda",
+      "aws-elastic-beanstalk",
+      "amazon-ecs",
+      "amazon-eks"
+    ],
+    "avoid": "Choose a different service when the requirement is virtual machines with customer-controlled operating systems.",
+    "features": [
+      "Extend AWS infrastructure to customer premises",
+      "Run workloads locally when low latency to on-premises systems is required"
+    ]
+  },
+  {
+    "id": "amazon-ecr",
+    "name": "Amazon ECR",
+    "category": "Compute",
+    "domain": "technology",
+    "summary": "Managed container image registry",
+    "example": "Store versioned Docker images for deployment",
+    "pricing": "Image storage and transfer",
+    "gcp": "Artifact Registry",
+    "flow": [
+      "Build pipeline",
+      "Image registry",
+      "Container service"
+    ],
+    "reference": "https://docs.aws.amazon.com/ecr/",
+    "diagram": "amazon-ecr",
+    "related": [
+      "amazon-ec2",
+      "aws-lambda",
+      "aws-elastic-beanstalk",
+      "amazon-ecs",
+      "amazon-eks"
+    ],
+    "avoid": "Choose a different service when the requirement is virtual machines with customer-controlled operating systems.",
+    "features": [
+      "Managed container image registry",
+      "Store versioned Docker images for deployment"
+    ]
+  },
+  {
+    "id": "amazon-opensearch-service",
+    "name": "Amazon OpenSearch Service",
+    "category": "Analytics & AI",
+    "domain": "technology",
+    "summary": "Search and analyze indexed data",
+    "example": "Perform full-text search across application logs",
+    "pricing": "Compute, storage and serverless capacity",
+    "gcp": "None direct",
+    "flow": [
+      "Log sources",
+      "Search index",
+      "Query results"
+    ],
+    "reference": "https://docs.aws.amazon.com/opensearch-service/",
+    "diagram": "amazon-opensearch-service",
+    "related": [
+      "amazon-athena",
+      "aws-glue",
+      "amazon-kinesis",
+      "amazon-quicksight",
+      "amazon-emr"
+    ],
+    "avoid": "Choose a different service when the requirement is query s3 data with sql without managing servers.",
+    "features": [
+      "Search and analyze indexed data",
+      "Perform full-text search across application logs"
+    ]
+  },
+  {
+    "id": "aws-compute-optimizer",
+    "name": "AWS Compute Optimizer",
+    "category": "Management",
+    "domain": "technology",
+    "summary": "Recommend resource sizing based on utilization",
+    "example": "Identify oversized EC2 instances",
+    "pricing": "Features and analyzed resource usage",
+    "gcp": "Recommender",
+    "flow": [
+      "Usage metrics",
+      "Recommendations",
+      "Rightsized resources"
+    ],
+    "reference": "https://docs.aws.amazon.com/compute-optimizer/",
+    "diagram": "aws-compute-optimizer",
+    "related": [
+      "amazon-cloudwatch",
+      "aws-cloudtrail",
+      "aws-config",
+      "aws-trusted-advisor",
+      "aws-organizations"
+    ],
+    "avoid": "Choose a different service when the requirement is monitor metrics, logs and alarms.",
+    "features": [
+      "Recommend resource sizing based on utilization",
+      "Identify oversized EC2 instances"
+    ]
+  },
+  {
+    "id": "aws-license-manager",
+    "name": "AWS License Manager",
+    "category": "Management",
+    "domain": "technology",
+    "summary": "Track software licensing rules and usage",
+    "example": "Manage eligible bring-your-own-license deployments",
+    "pricing": "Underlying resources",
+    "gcp": "None direct",
+    "flow": [
+      "License rules",
+      "Resources",
+      "Usage tracking"
+    ],
+    "reference": "https://docs.aws.amazon.com/license-manager/",
+    "diagram": "aws-license-manager",
+    "related": [
+      "amazon-cloudwatch",
+      "aws-cloudtrail",
+      "aws-config",
+      "aws-trusted-advisor",
+      "aws-organizations"
+    ],
+    "avoid": "Choose a different service when the requirement is monitor metrics, logs and alarms.",
+    "features": [
+      "Track software licensing rules and usage",
+      "Manage eligible bring-your-own-license deployments"
+    ]
+  },
+  {
+    "id": "aws-well-architected-tool",
+    "name": "AWS Well-Architected Tool",
+    "category": "Management",
+    "domain": "technology",
+    "summary": "Assess workloads against architecture best practices",
+    "example": "Review a workload against the six pillars",
+    "pricing": "No additional tool charge",
+    "gcp": "Architecture Framework (partial)",
+    "flow": [
+      "Workload",
+      "Review questions",
+      "Improvement plan"
+    ],
+    "reference": "https://docs.aws.amazon.com/wellarchitected/",
+    "diagram": "aws-well-architected-tool",
+    "related": [
+      "amazon-cloudwatch",
+      "aws-cloudtrail",
+      "aws-config",
+      "aws-trusted-advisor",
+      "aws-organizations"
+    ],
+    "avoid": "Choose a different service when the requirement is monitor metrics, logs and alarms.",
+    "features": [
+      "Assess workloads against architecture best practices",
+      "Review a workload against the six pillars"
+    ]
+  },
+  {
+    "id": "aws-service-quotas",
+    "name": "AWS Service Quotas",
+    "category": "Management",
+    "domain": "technology",
+    "summary": "View and request increases to supported service limits",
+    "example": "Request additional EC2 capacity quota",
+    "pricing": "No additional service charge",
+    "gcp": "Cloud quotas",
+    "flow": [
+      "Account",
+      "Quota",
+      "Increase request"
+    ],
+    "reference": "https://docs.aws.amazon.com/servicequotas/",
+    "diagram": "aws-service-quotas",
+    "related": [
+      "amazon-cloudwatch",
+      "aws-cloudtrail",
+      "aws-config",
+      "aws-trusted-advisor",
+      "aws-organizations"
+    ],
+    "avoid": "Choose a different service when the requirement is monitor metrics, logs and alarms.",
+    "features": [
+      "View and request increases to supported service limits",
+      "Request additional EC2 capacity quota"
+    ]
+  },
+  {
+    "id": "aws-management-console",
+    "name": "AWS Management Console",
+    "category": "Management",
+    "domain": "technology",
+    "summary": "Browser interface for operating AWS services",
+    "example": "Inspect and configure cloud resources visually",
+    "pricing": "Underlying resource charges",
+    "gcp": "Google Cloud console",
+    "flow": [
+      "Browser",
+      "Console",
+      "AWS resources"
+    ],
+    "reference": "https://docs.aws.amazon.com/console/",
+    "diagram": "aws-management-console",
+    "related": [
+      "amazon-cloudwatch",
+      "aws-cloudtrail",
+      "aws-config",
+      "aws-trusted-advisor",
+      "aws-organizations"
+    ],
+    "avoid": "Choose a different service when the requirement is monitor metrics, logs and alarms.",
+    "features": [
+      "Browser interface for operating AWS services",
+      "Inspect and configure cloud resources visually"
+    ]
+  },
+  {
+    "id": "aws-cli",
+    "name": "AWS CLI",
+    "category": "Management",
+    "domain": "technology",
+    "summary": "Command-line access to AWS service APIs",
+    "example": "Script repeatable resource operations",
+    "pricing": "Underlying resource charges",
+    "gcp": "gcloud CLI",
+    "flow": [
+      "Terminal",
+      "API request",
+      "AWS service"
+    ],
+    "reference": "https://docs.aws.amazon.com/cli/",
+    "diagram": "aws-cli",
+    "related": [
+      "amazon-cloudwatch",
+      "aws-cloudtrail",
+      "aws-config",
+      "aws-trusted-advisor",
+      "aws-organizations"
+    ],
+    "avoid": "Choose a different service when the requirement is monitor metrics, logs and alarms.",
+    "features": [
+      "Command-line access to AWS service APIs",
+      "Script repeatable resource operations"
+    ]
+  },
+  {
+    "id": "aws-codebuild",
+    "name": "AWS CodeBuild",
+    "category": "Management",
+    "domain": "technology",
+    "summary": "Run managed build and test jobs",
+    "example": "Compile and test code automatically",
+    "pricing": "Build compute duration",
+    "gcp": "Cloud Build",
+    "flow": [
+      "Source code",
+      "Build environment",
+      "Artifacts"
+    ],
+    "reference": "https://docs.aws.amazon.com/codebuild/",
+    "diagram": "aws-codebuild",
+    "related": [
+      "amazon-cloudwatch",
+      "aws-cloudtrail",
+      "aws-config",
+      "aws-trusted-advisor",
+      "aws-organizations"
+    ],
+    "avoid": "Choose a different service when the requirement is monitor metrics, logs and alarms.",
+    "features": [
+      "Run managed build and test jobs",
+      "Compile and test code automatically"
+    ]
+  },
+  {
+    "id": "aws-codepipeline",
+    "name": "AWS CodePipeline",
+    "category": "Management",
+    "domain": "technology",
+    "summary": "Automate software release stages",
+    "example": "Coordinate build and deployment after code changes",
+    "pricing": "Pipeline execution and type",
+    "gcp": "Cloud Deploy (partial)",
+    "flow": [
+      "Source",
+      "Build stage",
+      "Deployment"
+    ],
+    "reference": "https://docs.aws.amazon.com/codepipeline/",
+    "diagram": "aws-codepipeline",
+    "related": [
+      "amazon-cloudwatch",
+      "aws-cloudtrail",
+      "aws-config",
+      "aws-trusted-advisor",
+      "aws-organizations"
+    ],
+    "avoid": "Choose a different service when the requirement is monitor metrics, logs and alarms.",
+    "features": [
+      "Automate software release stages",
+      "Coordinate build and deployment after code changes"
+    ]
+  },
+  {
+    "id": "aws-x-ray",
+    "name": "AWS X-Ray",
+    "category": "Management",
+    "domain": "technology",
+    "summary": "Trace requests across distributed applications",
+    "example": "Identify latency across microservices",
+    "pricing": "Traces recorded and retrieved",
+    "gcp": "Cloud Trace",
+    "flow": [
+      "Request",
+      "Service segments",
+      "Trace map"
+    ],
+    "reference": "https://docs.aws.amazon.com/xray/",
+    "diagram": "aws-x-ray",
+    "related": [
+      "amazon-cloudwatch",
+      "aws-cloudtrail",
+      "aws-config",
+      "aws-trusted-advisor",
+      "aws-organizations"
+    ],
+    "avoid": "Choose a different service when the requirement is monitor metrics, logs and alarms.",
+    "features": [
+      "Trace requests across distributed applications",
+      "Identify latency across microservices"
+    ]
+  },
+  {
+    "id": "aws-privatelink",
+    "name": "AWS PrivateLink",
+    "category": "Networking",
+    "domain": "technology",
+    "summary": "Access supported services privately through VPC endpoints",
+    "example": "Connect privately to a service in another VPC",
+    "pricing": "Endpoint hours and processed data",
+    "gcp": "Private Service Connect",
+    "flow": [
+      "Consumer VPC",
+      "Endpoint",
+      "Provider service"
+    ],
+    "reference": "https://docs.aws.amazon.com/vpc/",
+    "diagram": "aws-privatelink",
+    "related": [
+      "amazon-vpc",
+      "amazon-route-53",
+      "amazon-cloudfront",
+      "aws-direct-connect",
+      "aws-site-to-site-vpn"
+    ],
+    "avoid": "Choose a different service when the requirement is logically isolated virtual network in aws.",
+    "features": [
+      "Access supported services privately through VPC endpoints",
+      "Connect privately to a service in another VPC"
+    ]
+  },
+  {
+    "id": "aws-cloudhsm",
+    "name": "AWS CloudHSM",
+    "category": "Security",
+    "domain": "security",
+    "summary": "Operate dedicated hardware security modules",
+    "example": "Meet a requirement for customer-controlled HSM keys",
+    "pricing": "HSM instance hours",
+    "gcp": "Cloud HSM (partial)",
+    "flow": [
+      "Application",
+      "HSM cluster",
+      "Keys"
+    ],
+    "reference": "https://docs.aws.amazon.com/cloudhsm/",
+    "diagram": "aws-cloudhsm",
+    "related": [
+      "aws-iam",
+      "aws-iam-identity-center",
+      "aws-kms",
+      "aws-secrets-manager",
+      "aws-shield"
+    ],
+    "avoid": "Choose a different service when the requirement is control access to aws resources with identities and policies.",
+    "features": [
+      "Operate dedicated hardware security modules",
+      "Meet a requirement for customer-controlled HSM keys"
+    ]
+  },
+  {
+    "id": "aws-firewall-manager",
+    "name": "AWS Firewall Manager",
+    "category": "Security",
+    "domain": "security",
+    "summary": "Administer security policies centrally across accounts",
+    "example": "Apply WAF rules across organization resources",
+    "pricing": "Policy and underlying service charges",
+    "gcp": "Hierarchical firewall policies (partial)",
+    "flow": [
+      "Administrator",
+      "Security policy",
+      "Member accounts"
+    ],
+    "reference": "https://docs.aws.amazon.com/fms/",
+    "diagram": "aws-firewall-manager",
+    "related": [
+      "aws-iam",
+      "aws-iam-identity-center",
+      "aws-kms",
+      "aws-secrets-manager",
+      "aws-shield"
+    ],
+    "avoid": "Choose a different service when the requirement is control access to aws resources with identities and policies.",
+    "features": [
+      "Administer security policies centrally across accounts",
+      "Apply WAF rules across organization resources"
+    ]
+  },
+  {
+    "id": "aws-resource-access-manager",
+    "name": "AWS Resource Access Manager",
+    "category": "Security",
+    "domain": "security",
+    "summary": "Share supported AWS resources across accounts",
+    "example": "Share a subnet with another account",
+    "pricing": "Underlying resources",
+    "gcp": "Shared VPC (partial)",
+    "flow": [
+      "Resource owner",
+      "Resource share",
+      "Participant"
+    ],
+    "reference": "https://docs.aws.amazon.com/ram/",
+    "diagram": "aws-resource-access-manager",
+    "related": [
+      "aws-iam",
+      "aws-iam-identity-center",
+      "aws-kms",
+      "aws-secrets-manager",
+      "aws-shield"
+    ],
+    "avoid": "Choose a different service when the requirement is control access to aws resources with identities and policies.",
+    "features": [
+      "Share supported AWS resources across accounts",
+      "Share a subnet with another account"
+    ]
+  },
+  {
+    "id": "amazon-detective",
+    "name": "Amazon Detective",
+    "category": "Security",
+    "domain": "security",
+    "summary": "Investigate relationships in security findings",
+    "example": "Investigate a suspicious API activity finding",
+    "pricing": "Data ingested",
+    "gcp": "Security Command Center (partial)",
+    "flow": [
+      "Finding",
+      "Behavior graph",
+      "Investigation"
+    ],
+    "reference": "https://docs.aws.amazon.com/detective/",
+    "diagram": "amazon-detective",
+    "related": [
+      "aws-iam",
+      "aws-iam-identity-center",
+      "aws-kms",
+      "aws-secrets-manager",
+      "aws-shield"
+    ],
+    "avoid": "Choose a different service when the requirement is control access to aws resources with identities and policies.",
+    "features": [
+      "Investigate relationships in security findings",
+      "Investigate a suspicious API activity finding"
+    ]
+  },
+  {
+    "id": "aws-application-discovery-service",
+    "name": "AWS Application Discovery Service",
+    "category": "Migration",
+    "domain": "technology",
+    "summary": "Collect information about on-premises workloads",
+    "example": "Inventory servers before migration planning",
+    "pricing": "Features and associated resources",
+    "gcp": "Migration Center",
+    "flow": [
+      "Servers",
+      "Discovery data",
+      "Migration inventory"
+    ],
+    "reference": "https://docs.aws.amazon.com/application-discovery/",
+    "diagram": "aws-application-discovery-service",
+    "related": [
+      "aws-migration-hub",
+      "aws-application-migration-service",
+      "aws-database-migration-service",
+      "aws-datasync",
+      "aws-transfer-family"
+    ],
+    "avoid": "Choose a different service when the requirement is track migrations across supported tools.",
+    "features": [
+      "Collect information about on-premises workloads",
+      "Inventory servers before migration planning"
+    ]
+  },
+  {
+    "id": "aws-elastic-disaster-recovery",
+    "name": "AWS Elastic Disaster Recovery",
+    "category": "Migration",
+    "domain": "technology",
+    "summary": "Replicate supported workloads for recovery on AWS",
+    "example": "Recover servers after an on-premises outage",
+    "pricing": "Replicated servers and staging resources",
+    "gcp": "Backup and DR Service (partial)",
+    "flow": [
+      "Source server",
+      "Replication",
+      "Recovery instance"
+    ],
+    "reference": "https://docs.aws.amazon.com/drs/",
+    "diagram": "aws-elastic-disaster-recovery",
+    "related": [
+      "aws-migration-hub",
+      "aws-application-migration-service",
+      "aws-database-migration-service",
+      "aws-datasync",
+      "aws-transfer-family"
+    ],
+    "avoid": "Choose a different service when the requirement is track migrations across supported tools.",
+    "features": [
+      "Replicate supported workloads for recovery on AWS",
+      "Recover servers after an on-premises outage"
+    ]
+  },
+  {
+    "id": "amazon-simple-email-service",
+    "name": "Amazon Simple Email Service",
+    "category": "Messaging",
+    "domain": "technology",
+    "summary": "Send and receive email programmatically",
+    "example": "Send transactional email from an application",
+    "pricing": "Messages and data",
+    "gcp": "None direct",
+    "flow": [
+      "Application",
+      "Email service",
+      "Recipient"
+    ],
+    "reference": "https://docs.aws.amazon.com/ses/",
+    "diagram": "amazon-simple-email-service",
+    "related": [
+      "amazon-sqs",
+      "amazon-sns",
+      "amazon-eventbridge",
+      "aws-step-functions"
+    ],
+    "avoid": "Choose a different service when the requirement is buffer messages for asynchronous processing.",
+    "features": [
+      "Send and receive email programmatically",
+      "Send transactional email from an application"
+    ]
+  },
+  {
+    "id": "amazon-connect",
+    "name": "Amazon Connect",
+    "category": "Analytics & AI",
+    "domain": "technology",
+    "summary": "Cloud contact center service",
+    "example": "Operate a customer support call center",
+    "pricing": "Contact usage and features",
+    "gcp": "Contact Center AI (partial)",
+    "flow": [
+      "Caller",
+      "Contact flow",
+      "Agent"
+    ],
+    "reference": "https://docs.aws.amazon.com/connect/",
+    "diagram": "amazon-connect",
+    "related": [
+      "amazon-athena",
+      "aws-glue",
+      "amazon-kinesis",
+      "amazon-quicksight",
+      "amazon-emr"
+    ],
+    "avoid": "Choose a different service when the requirement is query s3 data with sql without managing servers.",
+    "features": [
+      "Cloud contact center service",
+      "Operate a customer support call center"
+    ]
+  },
+  {
+    "id": "aws-iot-core",
+    "name": "AWS IoT Core",
+    "category": "Analytics & AI",
+    "domain": "technology",
+    "summary": "Connect devices securely to cloud applications",
+    "example": "Collect telemetry from connected sensors",
+    "pricing": "Connections, messages and rules",
+    "gcp": "None direct",
+    "flow": [
+      "Device",
+      "IoT broker",
+      "Cloud application"
+    ],
+    "reference": "https://docs.aws.amazon.com/iot/",
+    "diagram": "aws-iot-core",
+    "related": [
+      "amazon-athena",
+      "aws-glue",
+      "amazon-kinesis",
+      "amazon-quicksight",
+      "amazon-emr"
+    ],
+    "avoid": "Choose a different service when the requirement is query s3 data with sql without managing servers.",
+    "features": [
+      "Connect devices securely to cloud applications",
+      "Collect telemetry from connected sensors"
+    ]
+  },
+  {
+    "id": "aws-amplify",
+    "name": "AWS Amplify",
+    "category": "Analytics & AI",
+    "domain": "technology",
+    "summary": "Build and deploy web and mobile applications",
+    "example": "Deploy a frontend from a source repository",
+    "pricing": "Build, hosting and backend resources",
+    "gcp": "Firebase Hosting (partial)",
+    "flow": [
+      "Repository",
+      "Build",
+      "Hosted app"
+    ],
+    "reference": "https://docs.aws.amazon.com/amplify/",
+    "diagram": "aws-amplify",
+    "related": [
+      "amazon-athena",
+      "aws-glue",
+      "amazon-kinesis",
+      "amazon-quicksight",
+      "amazon-emr"
+    ],
+    "avoid": "Choose a different service when the requirement is query s3 data with sql without managing servers.",
+    "features": [
+      "Build and deploy web and mobile applications",
+      "Deploy a frontend from a source repository"
+    ]
+  },
+  {
+    "id": "amazon-workspaces",
+    "name": "Amazon WorkSpaces",
+    "category": "Analytics & AI",
+    "domain": "technology",
+    "summary": "Managed virtual desktops",
+    "example": "Provide remote employees with cloud desktops",
+    "pricing": "Desktop capacity and usage",
+    "gcp": "None direct",
+    "flow": [
+      "Employee",
+      "Virtual desktop",
+      "Applications"
+    ],
+    "reference": "https://docs.aws.amazon.com/workspaces/",
+    "diagram": "amazon-workspaces",
+    "related": [
+      "amazon-athena",
+      "aws-glue",
+      "amazon-kinesis",
+      "amazon-quicksight",
+      "amazon-emr"
+    ],
+    "avoid": "Choose a different service when the requirement is query s3 data with sql without managing servers.",
+    "features": [
+      "Managed virtual desktops",
+      "Provide remote employees with cloud desktops"
+    ]
+  },
+  {
+    "name": "AWS Marketplace",
+    "domain": "billing",
+    "summary": "Discover and procure third-party software, data and services for use on AWS",
+    "example": "A security team purchases a vendor firewall appliance from Marketplace and launches the supported image in its AWS account.",
+    "flow": [
+      "Business requirement",
+      "Marketplace listing",
+      "Subscribe or purchase",
+      "Deploy product"
+    ],
+    "reference": "https://docs.aws.amazon.com/marketplace/latest/buyerguide/what-is-marketplace.html",
+    "id": "aws-marketplace",
+    "diagram": "aws-marketplace",
+    "category": "Billing",
+    "pricing": "Product-specific license and usage terms, plus applicable underlying infrastructure",
+    "gcp": "",
+    "related": [
+      "aws-cost-explorer",
+      "aws-pricing-calculator",
+      "aws-license-manager"
+    ],
+    "avoid": "Marketplace purchases may have separate product charges in addition to the AWS infrastructure consumed by the product.",
+    "features": [
+      "Discover and procure third-party software, data and services for use on AWS",
+      "Find a listing, review its license and pricing terms, subscribe or purchase using the available procurement workflow, then deploy or access the product in its supported format."
+    ]
+  },
+  {
+    "name": "Amazon AppStream 2.0",
+    "domain": "technology",
+    "summary": "Stream managed desktop applications to end users",
+    "example": "A university streams a specialized desktop design application to students using supported devices, without installing it on every student's machine.",
+    "flow": [
+      "End user",
+      "Streaming session",
+      "Application image",
+      "Remote application"
+    ],
+    "reference": "https://docs.aws.amazon.com/appstream2/latest/developerguide/what-is-features.html",
+    "id": "amazon-appstream-2-0",
+    "diagram": "amazon-appstream-2-0",
+    "category": "End User Computing",
+    "pricing": "Streaming capacity and applicable user or session charges",
+    "gcp": "",
+    "related": [
+      "amazon-workspaces",
+      "aws-amplify"
+    ],
+    "avoid": "Application streaming differs from provisioning a persistent virtual desktop and from hosting a website.",
+    "features": [
+      "Stream managed desktop applications to end users",
+      "Administrators prepare application images and configure streaming capacity and user access. Users launch remote applications and receive the rendered interface on their devices. The service documentation now uses the name Amazon WorkSpaces Applications."
+    ]
+  },
+  {
+    "name": "Amazon WorkSpaces Secure Browser",
+    "domain": "technology",
+    "summary": "Provide isolated remote browsing sessions for authorized users",
+    "example": "An existing customer provides contractors with remote browser access to internal web applications and configures controls for file transfer and clipboard use.",
+    "flow": [
+      "Contractor browser",
+      "Identity provider",
+      "Isolated browser session",
+      "Private web application"
+    ],
+    "reference": "https://docs.aws.amazon.com/workspaces-web/latest/adminguide/",
+    "id": "amazon-workspaces-secure-browser",
+    "diagram": "amazon-workspaces-secure-browser",
+    "category": "End User Computing",
+    "pricing": "See current service terms for existing customer usage",
+    "gcp": "",
+    "related": [
+      "amazon-workspaces",
+      "amazon-appstream-2-0",
+      "aws-client-vpn"
+    ],
+    "avoid": "Isolated browser access differs from a full virtual desktop or a network-level VPN. Check current availability and alternatives before implementation.",
+    "features": [
+      "Provide isolated remote browsing sessions for authorized users",
+      "Existing customers configure a web portal, identity access and browser policies. The browser runs on AWS and streams its rendered interface to the user. AWS documentation states that the service closed to new customers on October 29, 2026."
+    ]
+  },
+  {
+    "name": "Amazon Q",
+    "domain": "technology",
+    "summary": "Generative AI assistants for supported business and development workflows",
+    "example": "A developer asks Q Developer to explain AWS code and suggest a way to resolve an application development issue, then reviews the result.",
+    "flow": [
+      "User prompt",
+      "Amazon Q",
+      "Relevant context",
+      "Assistant response"
+    ],
+    "reference": "https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/what-is.html",
+    "id": "amazon-q",
+    "diagram": "amazon-q",
+    "category": "AI/ML",
+    "pricing": "Applicable product plans or usage charges",
+    "gcp": "",
+    "related": [
+      "amazon-bedrock",
+      "amazon-sagemaker-ai",
+      "amazon-lex"
+    ],
+    "avoid": "An assistant provides suggestions and can perform supported tasks, but generated content still requires appropriate verification and access controls.",
+    "features": [
+      "Generative AI assistants for supported business and development workflows",
+      "Use the relevant Amazon Q assistant for the task. For example, Amazon Q Developer helps developers understand, build and operate applications through supported conversational and development integrations."
+    ]
+  },
+  {
+    "name": "AWS Auto Scaling",
+    "domain": "technology",
+    "summary": "Adjust capacity of supported scalable AWS resources according to configured policies",
+    "example": "An application needs to adjust compute or database read capacity as request volume changes. The team configures suitable scaling targets for each supported resource.",
+    "flow": [
+      "Demand metrics",
+      "Scaling policy",
+      "Adjust capacity",
+      "Monitor utilization"
+    ],
+    "reference": "https://docs.aws.amazon.com/autoscaling/",
+    "id": "aws-auto-scaling",
+    "diagram": "aws-auto-scaling",
+    "category": "Management",
+    "pricing": "Underlying resources and monitoring charges as applicable",
+    "gcp": "",
+    "related": [
+      "ec2-auto-scaling",
+      "elastic-load-balancing",
+      "amazon-cloudwatch"
+    ],
+    "avoid": "EC2 Auto Scaling specifically manages EC2 groups; a load balancer distributes requests and does not directly set desired group capacity.",
+    "features": [
+      "Adjust capacity of supported scalable AWS resources according to configured policies",
+      "Identify scalable resources and configure suitable service-specific scaling policies or supported scaling plans. Demand signals and targets determine when capacity should change."
+    ]
+  },
+  {
+    "name": "Migration Evaluator",
+    "domain": "technology",
+    "summary": "Assess existing infrastructure and inform a cloud migration business case",
+    "example": "A company considering moving its data center compares expected cloud costs with its existing server estate before committing to a migration.",
+    "flow": [
+      "Existing infrastructure",
+      "Inventory and utilization",
+      "Cost model",
+      "Migration business case"
+    ],
+    "reference": "https://docs.aws.amazon.com/prescriptive-guidance/latest/migration-tools/business-case-migration-evaluator.html",
+    "id": "migration-evaluator",
+    "diagram": "migration-evaluator",
+    "category": "Migration",
+    "pricing": "Consult the current AWS offering and engagement terms",
+    "gcp": "",
+    "related": [
+      "aws-application-discovery-service",
+      "aws-migration-hub",
+      "aws-application-migration-service"
+    ],
+    "avoid": "A cost assessment supports planning; it does not replicate servers, convert schemas or carry out the migration.",
+    "features": [
+      "Assess existing infrastructure and inform a cloud migration business case",
+      "Collect or import infrastructure and utilization information, then model migration scenarios and estimated AWS costs to help stakeholders evaluate the business case."
+    ]
+  },
+  {
+    "name": "AWS Schema Conversion Tool",
+    "domain": "technology",
+    "summary": "Convert supported database schemas between different database engines",
+    "example": "A migration team evaluates converting a source relational database schema to Aurora PostgreSQL and reviews objects that cannot be converted automatically.",
+    "flow": [
+      "Source database schema",
+      "SCT assessment",
+      "Convert schema",
+      "Target database"
+    ],
+    "reference": "https://docs.aws.amazon.com/SchemaConversionTool/latest/userguide/CHAP_Welcome.html",
+    "id": "aws-schema-conversion-tool",
+    "diagram": "aws-schema-conversion-tool",
+    "category": "Migration",
+    "pricing": "Review tool terms and any underlying database or migration resource costs",
+    "gcp": "",
+    "related": [
+      "aws-database-migration-service",
+      "amazon-aurora",
+      "amazon-rds"
+    ],
+    "avoid": "Schema conversion is not the same as copying database rows or continuously replicating changes; DMS and other migration tools can address data movement.",
+    "features": [
+      "Convert supported database schemas between different database engines",
+      "Connect to supported source and target database engines, assess the schema and convert compatible objects. Review items needing manual changes before migrating and validating data."
+    ]
+  },
+  {
+    "name": "AWS Client VPN",
+    "domain": "technology",
+    "summary": "Provide authorized remote users with encrypted access to connected networks",
+    "example": "A remote employee uses a VPN client to access a private application running in an AWS VPC.",
+    "flow": [
+      "Remote employee",
+      "VPN client",
+      "Client VPN endpoint",
+      "Private VPC resource"
+    ],
+    "reference": "https://docs.aws.amazon.com/vpn/latest/clientvpn-admin/what-is.html",
+    "id": "aws-client-vpn",
+    "diagram": "aws-client-vpn",
+    "category": "Networking",
+    "pricing": "Endpoint association and connection usage charges as applicable",
+    "gcp": "",
+    "related": [
+      "aws-site-to-site-vpn",
+      "aws-direct-connect",
+      "amazon-vpc"
+    ],
+    "avoid": "Client VPN connects individual remote clients; Site-to-Site VPN connects networks using gateway tunnels.",
+    "features": [
+      "Provide authorized remote users with encrypted access to connected networks",
+      "Create a Client VPN endpoint, configure authentication, authorization and routes, and provide users with supported client settings. Connected users can reach permitted network destinations."
+    ]
+  },
+  {
+    "name": "AWS Directory Service",
+    "domain": "security",
+    "summary": "Use managed or integrated Microsoft Active Directory capabilities with compatible AWS workloads",
+    "example": "An enterprise joins compatible Windows workloads on AWS to a managed Microsoft Active Directory deployment.",
+    "flow": [
+      "Employee identity",
+      "Directory service",
+      "Users and groups",
+      "Directory-aware application"
+    ],
+    "reference": "https://docs.aws.amazon.com/directoryservice/latest/admin-guide/what_is.html",
+    "id": "aws-directory-service",
+    "diagram": "aws-directory-service",
+    "category": "Security",
+    "pricing": "Directory type, capacity and applicable usage",
+    "gcp": "",
+    "related": [
+      "aws-iam",
+      "aws-iam-identity-center",
+      "amazon-workspaces"
+    ],
+    "avoid": "Directory Service addresses directory integration; IAM policies control access to AWS APIs and resources.",
+    "features": [
+      "Use managed or integrated Microsoft Active Directory capabilities with compatible AWS workloads",
+      "Select an appropriate directory option, configure networking and access, then integrate applications that need directory-based users and groups or connect to an existing directory."
+    ]
+  },
+  {
+    "name": "Amazon S3 Glacier",
+    "domain": "technology",
+    "summary": "Archive rarely accessed objects using S3 Glacier storage classes",
+    "example": "A company keeps long-term compliance archives in S3 Glacier Deep Archive because retrieval can wait, while keeping frequently requested reports in a more suitable class.",
+    "flow": [
+      "Historical records",
+      "S3 archive class",
+      "Restore when required",
+      "Retrieved object"
+    ],
+    "reference": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/glacier-storage-classes.html",
+    "id": "amazon-s3-glacier",
+    "diagram": "amazon-s3-glacier",
+    "category": "Storage",
+    "pricing": "Storage class, retrieval, requests, minimum duration and applicable transfer",
+    "gcp": "",
+    "related": [
+      "amazon-s3",
+      "s3-storage-classes",
+      "aws-backup"
+    ],
+    "avoid": "Glacier Instant Retrieval supports low-latency access; other Glacier classes trade retrieval time and charges for archival storage economics. The legacy vault-based Glacier service is separate.",
+    "features": [
+      "Archive rarely accessed objects using S3 Glacier storage classes",
+      "Select Glacier Instant Retrieval, Flexible Retrieval or Deep Archive according to retrieval requirements. Objects in the latter two generally need a restore request before direct access."
+    ]
+  }
+]

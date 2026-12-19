@@ -1,0 +1,2545 @@
+[
+  {
+    "id": "cloud-computing",
+    "domain": "cloud-concepts",
+    "name": "Cloud computing",
+    "summary": "Access IT resources on demand over a network",
+    "example": "Provision computing without purchasing physical servers",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Cloud computing",
+      "Business outcome"
+    ],
+    "diagram": "cloud-computing"
+  },
+  {
+    "id": "elasticity",
+    "domain": "cloud-concepts",
+    "name": "Elasticity",
+    "summary": "Adjust capacity automatically as demand rises and falls",
+    "example": "Release unused resources after a traffic spike",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Elasticity",
+      "Business outcome"
+    ],
+    "diagram": "elasticity"
+  },
+  {
+    "id": "horizontal-scaling",
+    "domain": "cloud-concepts",
+    "name": "Horizontal scaling",
+    "summary": "Increase capacity by adding more resources",
+    "example": "Add servers behind a load balancer",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Horizontal scaling",
+      "Business outcome"
+    ],
+    "diagram": "horizontal-scaling"
+  },
+  {
+    "id": "vertical-scaling",
+    "domain": "cloud-concepts",
+    "name": "Vertical scaling",
+    "summary": "Increase capacity of an individual resource",
+    "example": "Resize a virtual machine to more memory",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Vertical scaling",
+      "Business outcome"
+    ],
+    "diagram": "vertical-scaling"
+  },
+  {
+    "id": "high-availability",
+    "domain": "cloud-concepts",
+    "name": "High availability",
+    "summary": "Reduce downtime through redundant deployment",
+    "example": "Use multiple Availability Zones to survive an outage",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "High availability",
+      "Business outcome"
+    ],
+    "diagram": "high-availability"
+  },
+  {
+    "id": "fault-tolerance",
+    "domain": "cloud-concepts",
+    "name": "Fault tolerance",
+    "summary": "Continue functioning despite component failure",
+    "example": "Use redundant components to prevent interruption",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Fault tolerance",
+      "Business outcome"
+    ],
+    "diagram": "fault-tolerance"
+  },
+  {
+    "id": "disaster-recovery",
+    "domain": "cloud-concepts",
+    "name": "Disaster recovery",
+    "summary": "Restore workloads following a disruptive event",
+    "example": "Recover from backups in another Region",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Disaster recovery",
+      "Business outcome"
+    ],
+    "diagram": "disaster-recovery"
+  },
+  {
+    "id": "agility",
+    "domain": "cloud-concepts",
+    "name": "Agility",
+    "summary": "Deliver and experiment quickly through rapid provisioning",
+    "example": "Create a test environment in minutes",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Agility",
+      "Business outcome"
+    ],
+    "diagram": "agility"
+  },
+  {
+    "id": "economies-of-scale",
+    "domain": "cloud-concepts",
+    "name": "Economies of scale",
+    "summary": "Shared provider purchasing power can reduce unit costs",
+    "example": "Benefit from provider-wide infrastructure efficiency",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Economies of scale",
+      "Business outcome"
+    ],
+    "diagram": "economies-of-scale"
+  },
+  {
+    "id": "capex",
+    "domain": "cloud-concepts",
+    "name": "CapEx",
+    "summary": "Upfront investment in long-lived assets",
+    "example": "Purchase physical servers for a data center",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "CapEx",
+      "Business outcome"
+    ],
+    "diagram": "capex"
+  },
+  {
+    "id": "opex",
+    "domain": "cloud-concepts",
+    "name": "OpEx",
+    "summary": "Ongoing operating expenditure",
+    "example": "Pay recurring cloud consumption charges",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "OpEx",
+      "Business outcome"
+    ],
+    "diagram": "opex"
+  },
+  {
+    "id": "iaas",
+    "domain": "cloud-concepts",
+    "name": "IaaS",
+    "summary": "Rent infrastructure while controlling operating systems and applications",
+    "example": "Run a customized virtual machine",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "IaaS",
+      "Business outcome"
+    ],
+    "diagram": "iaas"
+  },
+  {
+    "id": "paas",
+    "domain": "cloud-concepts",
+    "name": "PaaS",
+    "summary": "Use a managed application platform",
+    "example": "Deploy code without assembling underlying infrastructure",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "PaaS",
+      "Business outcome"
+    ],
+    "diagram": "paas"
+  },
+  {
+    "id": "saas",
+    "domain": "cloud-concepts",
+    "name": "SaaS",
+    "summary": "Use a complete provider-managed application",
+    "example": "Access hosted email through a browser",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "SaaS",
+      "Business outcome"
+    ],
+    "diagram": "saas"
+  },
+  {
+    "id": "public-cloud",
+    "domain": "cloud-concepts",
+    "name": "Public cloud",
+    "summary": "Use infrastructure offered to multiple customers by a cloud provider",
+    "example": "Deploy an application in AWS",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Public cloud",
+      "Business outcome"
+    ],
+    "diagram": "public-cloud"
+  },
+  {
+    "id": "private-cloud",
+    "domain": "cloud-concepts",
+    "name": "Private cloud",
+    "summary": "Cloud infrastructure dedicated to one organization",
+    "example": "Operate a private cloud for internal workloads",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Private cloud",
+      "Business outcome"
+    ],
+    "diagram": "private-cloud"
+  },
+  {
+    "id": "hybrid-cloud",
+    "domain": "cloud-concepts",
+    "name": "Hybrid cloud",
+    "summary": "Combine cloud and on-premises environments",
+    "example": "Keep a local application connected to cloud storage",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Hybrid cloud",
+      "Business outcome"
+    ],
+    "diagram": "hybrid-cloud"
+  },
+  {
+    "id": "operational-excellence",
+    "domain": "cloud-concepts",
+    "name": "Operational excellence",
+    "summary": "Improve operations through monitoring and continuous improvement",
+    "example": "Automate repeatable deployment procedures",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Operational excellence",
+      "Business outcome"
+    ],
+    "diagram": "operational-excellence"
+  },
+  {
+    "id": "security-pillar",
+    "domain": "cloud-concepts",
+    "name": "Security pillar",
+    "summary": "Protect information systems and assets",
+    "example": "Apply identity controls and data protection",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Security pillar",
+      "Business outcome"
+    ],
+    "diagram": "security-pillar"
+  },
+  {
+    "id": "reliability-pillar",
+    "domain": "cloud-concepts",
+    "name": "Reliability pillar",
+    "summary": "Recover and consistently perform expected functions",
+    "example": "Test recovery from failed components",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Reliability pillar",
+      "Business outcome"
+    ],
+    "diagram": "reliability-pillar"
+  },
+  {
+    "id": "performance-efficiency",
+    "domain": "cloud-concepts",
+    "name": "Performance efficiency",
+    "summary": "Use computing resources efficiently for requirements",
+    "example": "Select an appropriate processor and instance type",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Performance efficiency",
+      "Business outcome"
+    ],
+    "diagram": "performance-efficiency"
+  },
+  {
+    "id": "cost-optimization",
+    "domain": "cloud-concepts",
+    "name": "Cost optimization",
+    "summary": "Deliver business value while minimizing unnecessary expense",
+    "example": "Remove idle resources",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Cost optimization",
+      "Business outcome"
+    ],
+    "diagram": "cost-optimization"
+  },
+  {
+    "id": "sustainability",
+    "domain": "cloud-concepts",
+    "name": "Sustainability",
+    "summary": "Minimize environmental impact of workloads",
+    "example": "Improve resource utilization and reduce waste",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Sustainability",
+      "Business outcome"
+    ],
+    "diagram": "sustainability"
+  },
+  {
+    "id": "aws-cloud-adoption-framework",
+    "domain": "cloud-concepts",
+    "name": "AWS Cloud Adoption Framework",
+    "summary": "Coordinate organizational cloud transformation across six perspectives",
+    "example": "Align business, people, governance, platform, security and operations",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "AWS Cloud Adoption Framework",
+      "Business outcome"
+    ],
+    "diagram": "aws-cloud-adoption-framework"
+  },
+  {
+    "id": "rehost",
+    "domain": "cloud-concepts",
+    "name": "Rehost",
+    "summary": "Move a workload with minimal changes",
+    "example": "Lift and shift a server to EC2",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Rehost",
+      "Business outcome"
+    ],
+    "diagram": "rehost"
+  },
+  {
+    "id": "replatform",
+    "domain": "cloud-concepts",
+    "name": "Replatform",
+    "summary": "Make limited optimizations during migration",
+    "example": "Move a self-hosted database to a managed database",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Replatform",
+      "Business outcome"
+    ],
+    "diagram": "replatform"
+  },
+  {
+    "id": "refactor",
+    "domain": "cloud-concepts",
+    "name": "Refactor",
+    "summary": "Redesign an application to exploit cloud capabilities",
+    "example": "Replace a monolithic architecture with serverless components",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Refactor",
+      "Business outcome"
+    ],
+    "diagram": "refactor"
+  },
+  {
+    "id": "retain",
+    "domain": "cloud-concepts",
+    "name": "Retain",
+    "summary": "Keep a workload in its current environment",
+    "example": "Leave a specialized system on premises for now",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Retain",
+      "Business outcome"
+    ],
+    "diagram": "retain"
+  },
+  {
+    "id": "retire",
+    "domain": "cloud-concepts",
+    "name": "Retire",
+    "summary": "Decommission an unnecessary workload",
+    "example": "Remove an unused legacy application",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Retire",
+      "Business outcome"
+    ],
+    "diagram": "retire"
+  },
+  {
+    "id": "repurchase",
+    "domain": "cloud-concepts",
+    "name": "Repurchase",
+    "summary": "Replace an application with a different product",
+    "example": "Move a local CRM to a SaaS offering",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Repurchase",
+      "Business outcome"
+    ],
+    "diagram": "repurchase"
+  },
+  {
+    "id": "relocate",
+    "domain": "cloud-concepts",
+    "name": "Relocate",
+    "summary": "Move infrastructure without redesigning applications",
+    "example": "Transfer a virtualization environment as a whole",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Relocate",
+      "Business outcome"
+    ],
+    "diagram": "relocate"
+  },
+  {
+    "id": "shared-responsibility-model",
+    "domain": "security",
+    "name": "Shared responsibility model",
+    "summary": "AWS secures cloud infrastructure while customers secure their workloads according to service type",
+    "example": "Distinguish physical data center security from customer access control",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Shared responsibility model",
+      "Business outcome"
+    ],
+    "diagram": "shared-responsibility-model"
+  },
+  {
+    "id": "least-privilege",
+    "domain": "security",
+    "name": "Least privilege",
+    "summary": "Grant only permissions needed for a task",
+    "example": "Allow a role to read one bucket",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Least privilege",
+      "Business outcome"
+    ],
+    "diagram": "least-privilege"
+  },
+  {
+    "id": "mfa",
+    "domain": "security",
+    "name": "MFA",
+    "summary": "Require an additional authentication factor",
+    "example": "Protect account sign-in with a security key",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "MFA",
+      "Business outcome"
+    ],
+    "diagram": "mfa"
+  },
+  {
+    "id": "root-user",
+    "domain": "security",
+    "name": "Root user",
+    "summary": "Highly privileged identity created with the account",
+    "example": "Reserve root access for tasks requiring root credentials",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Root user",
+      "Business outcome"
+    ],
+    "diagram": "root-user"
+  },
+  {
+    "id": "iam-user",
+    "domain": "security",
+    "name": "IAM user",
+    "summary": "Identity with a unique account principal",
+    "example": "Identify an individual IAM principal",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "IAM user",
+      "Business outcome"
+    ],
+    "diagram": "iam-user"
+  },
+  {
+    "id": "iam-group",
+    "domain": "security",
+    "name": "IAM group",
+    "summary": "Collection of IAM users for shared permissions",
+    "example": "Assign common permissions to a set of users",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "IAM group",
+      "Business outcome"
+    ],
+    "diagram": "iam-group"
+  },
+  {
+    "id": "iam-role",
+    "domain": "security",
+    "name": "IAM role",
+    "summary": "Assumable identity with temporary credentials",
+    "example": "Allow an EC2 application to access S3",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "IAM role",
+      "Business outcome"
+    ],
+    "diagram": "iam-role"
+  },
+  {
+    "id": "iam-policy",
+    "domain": "security",
+    "name": "IAM policy",
+    "summary": "Document defining permissions",
+    "example": "Specify permitted AWS actions and resources",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "IAM policy",
+      "Business outcome"
+    ],
+    "diagram": "iam-policy"
+  },
+  {
+    "id": "encryption-at-rest",
+    "domain": "security",
+    "name": "Encryption at rest",
+    "summary": "Protect stored data with encryption",
+    "example": "Encrypt database storage volumes",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Encryption at rest",
+      "Business outcome"
+    ],
+    "diagram": "encryption-at-rest"
+  },
+  {
+    "id": "encryption-in-transit",
+    "domain": "security",
+    "name": "Encryption in transit",
+    "summary": "Protect data moving over a network",
+    "example": "Use TLS for a web connection",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Encryption in transit",
+      "Business outcome"
+    ],
+    "diagram": "encryption-in-transit"
+  },
+  {
+    "id": "governance",
+    "domain": "security",
+    "name": "Governance",
+    "summary": "Establish controls for consistent resource management",
+    "example": "Enforce account-wide policies",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Governance",
+      "Business outcome"
+    ],
+    "diagram": "governance"
+  },
+  {
+    "id": "compliance",
+    "domain": "security",
+    "name": "Compliance",
+    "summary": "Meet applicable regulatory and contractual requirements",
+    "example": "Gather audit evidence for an assessment",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Compliance",
+      "Business outcome"
+    ],
+    "diagram": "compliance"
+  },
+  {
+    "id": "region",
+    "domain": "technology",
+    "name": "Region",
+    "summary": "Separate geographic area containing multiple Availability Zones",
+    "example": "Choose a location based on latency and data residency",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Region",
+      "Business outcome"
+    ],
+    "diagram": "region"
+  },
+  {
+    "id": "availability-zone",
+    "domain": "technology",
+    "name": "Availability Zone",
+    "summary": "Isolated infrastructure location within a Region",
+    "example": "Spread application instances across failure domains",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Availability Zone",
+      "Business outcome"
+    ],
+    "diagram": "availability-zone"
+  },
+  {
+    "id": "edge-location",
+    "domain": "technology",
+    "name": "Edge location",
+    "summary": "Network point near users for delivery and other edge services",
+    "example": "Cache web assets close to viewers",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Edge location",
+      "Business outcome"
+    ],
+    "diagram": "edge-location"
+  },
+  {
+    "id": "infrastructure-as-code",
+    "domain": "technology",
+    "name": "Infrastructure as code",
+    "summary": "Define infrastructure in versioned templates",
+    "example": "Deploy identical environments automatically",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Infrastructure as code",
+      "Business outcome"
+    ],
+    "diagram": "infrastructure-as-code"
+  },
+  {
+    "id": "serverless",
+    "domain": "technology",
+    "name": "Serverless",
+    "summary": "Use services with infrastructure management abstracted by the provider",
+    "example": "Execute functions without managing servers",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Serverless",
+      "Business outcome"
+    ],
+    "diagram": "serverless"
+  },
+  {
+    "id": "containers",
+    "domain": "technology",
+    "name": "Containers",
+    "summary": "Package application code and dependencies in portable units",
+    "example": "Run the same container image in different environments",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Containers",
+      "Business outcome"
+    ],
+    "diagram": "containers"
+  },
+  {
+    "id": "pay-as-you-go",
+    "domain": "billing",
+    "name": "Pay-as-you-go",
+    "summary": "Pay for consumption according to service pricing",
+    "example": "Avoid buying capacity before using it",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Pay-as-you-go",
+      "Business outcome"
+    ],
+    "diagram": "pay-as-you-go"
+  },
+  {
+    "id": "on-demand-instances",
+    "domain": "billing",
+    "name": "On-Demand Instances",
+    "summary": "Purchase EC2 capacity without a long-term usage commitment",
+    "example": "Run an unpredictable short-lived workload",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "On-Demand Instances",
+      "Business outcome"
+    ],
+    "diagram": "on-demand-instances"
+  },
+  {
+    "id": "reserved-instances",
+    "domain": "billing",
+    "name": "Reserved Instances",
+    "summary": "Receive EC2 pricing benefits for eligible committed usage",
+    "example": "Reduce cost of consistent instance usage",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Reserved Instances",
+      "Business outcome"
+    ],
+    "diagram": "reserved-instances"
+  },
+  {
+    "id": "savings-plans",
+    "domain": "billing",
+    "name": "Savings Plans",
+    "summary": "Commit to an hourly amount of eligible compute usage",
+    "example": "Reduce cost while allowing supported usage flexibility",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Savings Plans",
+      "Business outcome"
+    ],
+    "diagram": "savings-plans"
+  },
+  {
+    "id": "spot-instances",
+    "domain": "billing",
+    "name": "Spot Instances",
+    "summary": "Use spare EC2 capacity that can be interrupted",
+    "example": "Run fault-tolerant batch processing",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Spot Instances",
+      "Business outcome"
+    ],
+    "diagram": "spot-instances"
+  },
+  {
+    "id": "dedicated-hosts",
+    "domain": "billing",
+    "name": "Dedicated Hosts",
+    "summary": "Allocate physical servers dedicated to one customer",
+    "example": "Support eligible server-bound software licensing",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Dedicated Hosts",
+      "Business outcome"
+    ],
+    "diagram": "dedicated-hosts"
+  },
+  {
+    "id": "aws-free-tier",
+    "domain": "billing",
+    "name": "AWS Free Tier",
+    "summary": "Eligible free offers subject to account and offer terms",
+    "example": "Experiment within applicable free allowances",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "AWS Free Tier",
+      "Business outcome"
+    ],
+    "diagram": "aws-free-tier"
+  },
+  {
+    "id": "consolidated-billing",
+    "domain": "billing",
+    "name": "Consolidated billing",
+    "summary": "Combine billing across member accounts",
+    "example": "Receive one organizational bill",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Consolidated billing",
+      "Business outcome"
+    ],
+    "diagram": "consolidated-billing"
+  },
+  {
+    "id": "aws-support-plans",
+    "domain": "billing",
+    "name": "AWS Support plans",
+    "summary": "Choose technical support coverage according to business needs",
+    "example": "Obtain appropriate support for production workloads",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "AWS Support plans",
+      "Business outcome"
+    ],
+    "diagram": "aws-support-plans"
+  },
+  {
+    "id": "rightsizing",
+    "domain": "billing",
+    "name": "Rightsizing",
+    "summary": "Match resource capacity to actual requirements",
+    "example": "Replace an over-provisioned instance with a smaller one",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Rightsizing",
+      "Business outcome"
+    ],
+    "diagram": "rightsizing"
+  },
+  {
+    "id": "amazon-ec2",
+    "domain": "technology",
+    "name": "Amazon EC2",
+    "summary": "Virtual machines with customer-controlled operating systems",
+    "example": "Run a legacy application requiring OS access",
+    "reference": "https://docs.aws.amazon.com/ec2/",
+    "flow": [
+      "User",
+      "EC2 instance",
+      "Guest OS",
+      "Application"
+    ],
+    "diagram": "amazon-ec2"
+  },
+  {
+    "id": "aws-lambda",
+    "domain": "technology",
+    "name": "AWS Lambda",
+    "summary": "Run event-triggered functions with managed infrastructure",
+    "example": "Resize an image after an upload",
+    "reference": "https://docs.aws.amazon.com/lambda/",
+    "flow": [
+      "Event",
+      "Function",
+      "Code",
+      "Result"
+    ],
+    "diagram": "aws-lambda"
+  },
+  {
+    "id": "aws-elastic-beanstalk",
+    "domain": "technology",
+    "name": "AWS Elastic Beanstalk",
+    "summary": "Deploy applications while AWS provisions supporting resources",
+    "example": "Deploy a web application without manually assembling infrastructure",
+    "reference": "https://docs.aws.amazon.com/elasticbeanstalk/",
+    "flow": [
+      "Developer",
+      "Application package",
+      "Beanstalk environment",
+      "EC2 and load balancer"
+    ],
+    "diagram": "aws-elastic-beanstalk"
+  },
+  {
+    "id": "amazon-ecs",
+    "domain": "technology",
+    "name": "Amazon ECS",
+    "summary": "Orchestrate containers using AWS-native scheduling",
+    "example": "Run Docker microservices without Kubernetes",
+    "reference": "https://docs.aws.amazon.com/ecs/",
+    "flow": [
+      "Container image",
+      "ECS scheduler",
+      "Tasks",
+      "Service"
+    ],
+    "diagram": "amazon-ecs"
+  },
+  {
+    "id": "amazon-eks",
+    "domain": "technology",
+    "name": "Amazon EKS",
+    "summary": "Run managed Kubernetes clusters",
+    "example": "Migrate a Kubernetes-based application",
+    "reference": "https://docs.aws.amazon.com/eks/",
+    "flow": [
+      "Container image",
+      "Kubernetes control plane",
+      "Worker nodes",
+      "Pods"
+    ],
+    "diagram": "amazon-eks"
+  },
+  {
+    "id": "aws-fargate",
+    "domain": "technology",
+    "name": "AWS Fargate",
+    "summary": "Run containers without managing worker servers",
+    "example": "Run ECS tasks without provisioning EC2 hosts",
+    "reference": "https://docs.aws.amazon.com/fargate/",
+    "flow": [
+      "Container task",
+      "Fargate",
+      "Managed compute"
+    ],
+    "diagram": "aws-fargate"
+  },
+  {
+    "id": "amazon-lightsail",
+    "domain": "technology",
+    "name": "Amazon Lightsail",
+    "summary": "Simplified virtual servers with bundled resources",
+    "example": "Launch a small WordPress site",
+    "reference": "https://docs.aws.amazon.com/lightsail/",
+    "flow": [
+      "User",
+      "Lightsail instance",
+      "Website"
+    ],
+    "diagram": "amazon-lightsail"
+  },
+  {
+    "id": "aws-batch",
+    "domain": "technology",
+    "name": "AWS Batch",
+    "summary": "Schedule and execute batch computing jobs",
+    "example": "Process thousands of independent simulation jobs",
+    "reference": "https://docs.aws.amazon.com/batch/",
+    "flow": [
+      "Job queue",
+      "Batch scheduler",
+      "Compute environment",
+      "Results"
+    ],
+    "diagram": "aws-batch"
+  },
+  {
+    "id": "ec2-auto-scaling",
+    "domain": "technology",
+    "name": "EC2 Auto Scaling",
+    "summary": "Adjust EC2 instance count to match demand",
+    "example": "Add web servers during a sale",
+    "reference": "https://docs.aws.amazon.com/autoscaling/",
+    "flow": [
+      "Demand",
+      "Scaling policy",
+      "EC2 group"
+    ],
+    "diagram": "ec2-auto-scaling"
+  },
+  {
+    "id": "elastic-load-balancing",
+    "domain": "technology",
+    "name": "Elastic Load Balancing",
+    "summary": "Distribute incoming traffic among healthy targets",
+    "example": "Spread web requests across several instances",
+    "reference": "https://docs.aws.amazon.com/elasticloadbalancing/",
+    "flow": [
+      "Clients",
+      "Load balancer",
+      "Healthy targets"
+    ],
+    "diagram": "elastic-load-balancing"
+  },
+  {
+    "id": "amazon-s3",
+    "domain": "technology",
+    "name": "Amazon S3",
+    "summary": "Store objects in buckets using keys",
+    "example": "Keep images and backups accessible through an API",
+    "reference": "https://docs.aws.amazon.com/s3/",
+    "flow": [
+      "Files",
+      "S3 bucket",
+      "Objects and keys"
+    ],
+    "diagram": "amazon-s3"
+  },
+  {
+    "id": "s3-storage-classes",
+    "domain": "technology",
+    "name": "S3 Storage Classes",
+    "summary": "Match object storage tiers to access and retrieval requirements",
+    "example": "Archive rarely accessed compliance records",
+    "reference": "https://docs.aws.amazon.com/s3/",
+    "flow": [
+      "Objects",
+      "Access frequency",
+      "Storage class",
+      "Retrieval"
+    ],
+    "diagram": "s3-storage-classes"
+  },
+  {
+    "id": "amazon-ebs",
+    "domain": "technology",
+    "name": "Amazon EBS",
+    "summary": "Persistent block storage for EC2",
+    "example": "Provide a boot disk for a virtual machine",
+    "reference": "https://docs.aws.amazon.com/ebs/",
+    "flow": [
+      "EC2 instance",
+      "Block volume",
+      "Disk blocks"
+    ],
+    "diagram": "amazon-ebs"
+  },
+  {
+    "id": "amazon-efs",
+    "domain": "technology",
+    "name": "Amazon EFS",
+    "summary": "Managed elastic NFS file system",
+    "example": "Share files between multiple Linux instances",
+    "reference": "https://docs.aws.amazon.com/efs/",
+    "flow": [
+      "EC2 instances",
+      "NFS mount",
+      "Shared file system"
+    ],
+    "diagram": "amazon-efs"
+  },
+  {
+    "id": "amazon-fsx",
+    "domain": "technology",
+    "name": "Amazon FSx",
+    "summary": "Managed file systems for specialized workloads",
+    "example": "Provide Windows SMB file shares",
+    "reference": "https://docs.aws.amazon.com/fsx/",
+    "flow": [
+      "Clients",
+      "File protocol",
+      "Managed file system"
+    ],
+    "diagram": "amazon-fsx"
+  },
+  {
+    "id": "aws-storage-gateway",
+    "domain": "technology",
+    "name": "AWS Storage Gateway",
+    "summary": "Connect on-premises applications to cloud-backed storage",
+    "example": "Extend local backup workflows to AWS",
+    "reference": "https://docs.aws.amazon.com/storagegateway/",
+    "flow": [
+      "On-premises app",
+      "Gateway",
+      "Cloud storage"
+    ],
+    "diagram": "aws-storage-gateway"
+  },
+  {
+    "id": "aws-backup",
+    "domain": "technology",
+    "name": "AWS Backup",
+    "summary": "Centralize backup policies across supported resources",
+    "example": "Schedule backups across multiple AWS accounts",
+    "reference": "https://docs.aws.amazon.com/aws-backup/",
+    "flow": [
+      "Resources",
+      "Backup plan",
+      "Backup vault",
+      "Recovery"
+    ],
+    "diagram": "aws-backup"
+  },
+  {
+    "id": "amazon-rds",
+    "domain": "technology",
+    "name": "Amazon RDS",
+    "summary": "Managed relational database engines",
+    "example": "Run an SQL application with automated backups",
+    "reference": "https://docs.aws.amazon.com/rds/",
+    "flow": [
+      "Application",
+      "SQL endpoint",
+      "Managed database"
+    ],
+    "diagram": "amazon-rds"
+  },
+  {
+    "id": "amazon-aurora",
+    "domain": "technology",
+    "name": "Amazon Aurora",
+    "summary": "AWS-built relational engine compatible with MySQL or PostgreSQL",
+    "example": "Run a relational application requiring scalable managed storage",
+    "reference": "https://docs.aws.amazon.com/rds/",
+    "flow": [
+      "Application",
+      "Aurora instances",
+      "Distributed storage"
+    ],
+    "diagram": "amazon-aurora"
+  },
+  {
+    "id": "amazon-dynamodb",
+    "domain": "technology",
+    "name": "Amazon DynamoDB",
+    "summary": "Managed key-value and document NoSQL database",
+    "example": "Store shopping carts with predictable key-based access",
+    "reference": "https://docs.aws.amazon.com/dynamodb/",
+    "flow": [
+      "Application",
+      "Table",
+      "Items and attributes"
+    ],
+    "diagram": "amazon-dynamodb"
+  },
+  {
+    "id": "amazon-redshift",
+    "domain": "technology",
+    "name": "Amazon Redshift",
+    "summary": "Managed analytical data warehouse",
+    "example": "Aggregate years of sales data for reporting",
+    "reference": "https://docs.aws.amazon.com/redshift/",
+    "flow": [
+      "Data sources",
+      "Warehouse",
+      "SQL analytics"
+    ],
+    "diagram": "amazon-redshift"
+  },
+  {
+    "id": "amazon-elasticache",
+    "domain": "technology",
+    "name": "Amazon ElastiCache",
+    "summary": "Managed in-memory caching",
+    "example": "Reduce repeated database reads for popular products",
+    "reference": "https://docs.aws.amazon.com/elasticache/",
+    "flow": [
+      "Application",
+      "Cache",
+      "Database"
+    ],
+    "diagram": "amazon-elasticache"
+  },
+  {
+    "id": "amazon-documentdb",
+    "domain": "technology",
+    "name": "Amazon DocumentDB",
+    "summary": "Managed document database with MongoDB compatibility",
+    "example": "Store JSON-like documents through MongoDB-compatible APIs",
+    "reference": "https://docs.aws.amazon.com/documentdb/",
+    "flow": [
+      "Application",
+      "Document database",
+      "Documents"
+    ],
+    "diagram": "amazon-documentdb"
+  },
+  {
+    "id": "amazon-neptune",
+    "domain": "technology",
+    "name": "Amazon Neptune",
+    "summary": "Managed graph database",
+    "example": "Find relationships between accounts in a fraud investigation",
+    "reference": "https://docs.aws.amazon.com/neptune/",
+    "flow": [
+      "Application",
+      "Graph database",
+      "Nodes and edges"
+    ],
+    "diagram": "amazon-neptune"
+  },
+  {
+    "id": "amazon-vpc",
+    "domain": "technology",
+    "name": "Amazon VPC",
+    "summary": "Logically isolated virtual network in AWS",
+    "example": "Separate public web servers from private databases",
+    "reference": "https://docs.aws.amazon.com/vpc/",
+    "flow": [
+      "Region",
+      "VPC",
+      "Public subnet",
+      "Private subnet"
+    ],
+    "diagram": "amazon-vpc"
+  },
+  {
+    "id": "amazon-route-53",
+    "domain": "technology",
+    "name": "Amazon Route 53",
+    "summary": "DNS and domain registration with routing policies",
+    "example": "Resolve a domain to a healthy application endpoint",
+    "reference": "https://docs.aws.amazon.com/route53/",
+    "flow": [
+      "Domain",
+      "DNS resolver",
+      "Application endpoint"
+    ],
+    "diagram": "amazon-route-53"
+  },
+  {
+    "id": "amazon-cloudfront",
+    "domain": "technology",
+    "name": "Amazon CloudFront",
+    "summary": "Content delivery network with edge caching",
+    "example": "Deliver static assets worldwide with reduced latency",
+    "reference": "https://docs.aws.amazon.com/cloudfront/",
+    "flow": [
+      "Viewer",
+      "Edge cache",
+      "Origin"
+    ],
+    "diagram": "amazon-cloudfront"
+  },
+  {
+    "id": "aws-direct-connect",
+    "domain": "technology",
+    "name": "AWS Direct Connect",
+    "summary": "Dedicated network connection to AWS",
+    "example": "Establish private connectivity from a data center",
+    "reference": "https://docs.aws.amazon.com/directconnect/",
+    "flow": [
+      "Data center",
+      "Dedicated connection",
+      "AWS network"
+    ],
+    "diagram": "aws-direct-connect"
+  },
+  {
+    "id": "aws-site-to-site-vpn",
+    "domain": "technology",
+    "name": "AWS Site-to-Site VPN",
+    "summary": "Encrypted IPsec tunnels between networks",
+    "example": "Connect an office network to a VPC over the internet",
+    "reference": "https://docs.aws.amazon.com/vpn/",
+    "flow": [
+      "Office",
+      "IPsec tunnels",
+      "VPC"
+    ],
+    "diagram": "aws-site-to-site-vpn"
+  },
+  {
+    "id": "amazon-api-gateway",
+    "domain": "technology",
+    "name": "Amazon API Gateway",
+    "summary": "Create and manage API endpoints",
+    "example": "Expose a REST endpoint backed by Lambda",
+    "reference": "https://docs.aws.amazon.com/apigateway/",
+    "flow": [
+      "Client",
+      "API endpoint",
+      "Backend integration"
+    ],
+    "diagram": "amazon-api-gateway"
+  },
+  {
+    "id": "aws-transit-gateway",
+    "domain": "technology",
+    "name": "AWS Transit Gateway",
+    "summary": "Central hub for connecting VPCs and networks",
+    "example": "Connect many VPCs through one routing hub",
+    "reference": "https://docs.aws.amazon.com/vpc/",
+    "flow": [
+      "VPC A",
+      "Transit hub",
+      "VPC B"
+    ],
+    "diagram": "aws-transit-gateway"
+  },
+  {
+    "id": "aws-global-accelerator",
+    "domain": "technology",
+    "name": "AWS Global Accelerator",
+    "summary": "Route traffic over the AWS global network via static IP addresses",
+    "example": "Improve network performance for global TCP applications",
+    "reference": "https://docs.aws.amazon.com/globalaccelerator/",
+    "flow": [
+      "Client",
+      "Anycast IP",
+      "AWS network",
+      "Endpoint"
+    ],
+    "diagram": "aws-global-accelerator"
+  },
+  {
+    "id": "internet-gateway",
+    "domain": "technology",
+    "name": "Internet Gateway",
+    "summary": "Connect a VPC to the public internet",
+    "example": "Allow public IP instances to reach the internet",
+    "reference": "https://docs.aws.amazon.com/vpc/",
+    "flow": [
+      "Internet",
+      "Internet gateway",
+      "Public subnet"
+    ],
+    "diagram": "internet-gateway"
+  },
+  {
+    "id": "nat-gateway",
+    "domain": "technology",
+    "name": "NAT Gateway",
+    "summary": "Enable outbound internet connections from private IPv4 subnets",
+    "example": "Download updates without exposing private servers to unsolicited inbound traffic",
+    "reference": "https://docs.aws.amazon.com/vpc/",
+    "flow": [
+      "Private subnet",
+      "NAT gateway",
+      "Internet gateway",
+      "Internet"
+    ],
+    "diagram": "nat-gateway"
+  },
+  {
+    "id": "security-groups",
+    "domain": "technology",
+    "name": "Security Groups",
+    "summary": "Stateful traffic rules at resource interfaces",
+    "example": "Permit HTTPS to a web server",
+    "reference": "https://docs.aws.amazon.com/vpc/",
+    "flow": [
+      "Request",
+      "Security group",
+      "Instance"
+    ],
+    "diagram": "security-groups"
+  },
+  {
+    "id": "network-acls",
+    "domain": "technology",
+    "name": "Network ACLs",
+    "summary": "Stateless subnet traffic rules with allow and deny",
+    "example": "Apply subnet-level inbound and outbound filtering",
+    "reference": "https://docs.aws.amazon.com/vpc/",
+    "flow": [
+      "Traffic",
+      "Subnet ACL",
+      "Subnet"
+    ],
+    "diagram": "network-acls"
+  },
+  {
+    "id": "aws-iam",
+    "domain": "security",
+    "name": "AWS IAM",
+    "summary": "Control access to AWS resources with identities and policies",
+    "example": "Grant an application only S3 read permissions",
+    "reference": "https://docs.aws.amazon.com/iam/",
+    "flow": [
+      "User or role",
+      "Policy",
+      "AWS resource"
+    ],
+    "diagram": "aws-iam"
+  },
+  {
+    "id": "aws-iam-identity-center",
+    "domain": "security",
+    "name": "AWS IAM Identity Center",
+    "summary": "Centralize workforce access to AWS accounts",
+    "example": "Give employees single sign-on across accounts",
+    "reference": "https://docs.aws.amazon.com/singlesignon/",
+    "flow": [
+      "Employee",
+      "Identity Center",
+      "Account roles"
+    ],
+    "diagram": "aws-iam-identity-center"
+  },
+  {
+    "id": "aws-kms",
+    "domain": "security",
+    "name": "AWS KMS",
+    "summary": "Create and manage cryptographic keys",
+    "example": "Encrypt application data with managed keys",
+    "reference": "https://docs.aws.amazon.com/kms/",
+    "flow": [
+      "Application",
+      "KMS key",
+      "Encrypted data"
+    ],
+    "diagram": "aws-kms"
+  },
+  {
+    "id": "aws-secrets-manager",
+    "domain": "security",
+    "name": "AWS Secrets Manager",
+    "summary": "Store and rotate application secrets",
+    "example": "Rotate database credentials automatically",
+    "reference": "https://docs.aws.amazon.com/secretsmanager/",
+    "flow": [
+      "Application",
+      "Secrets Manager",
+      "Database credentials"
+    ],
+    "diagram": "aws-secrets-manager"
+  },
+  {
+    "id": "aws-shield",
+    "domain": "security",
+    "name": "AWS Shield",
+    "summary": "Protect against distributed denial-of-service attacks",
+    "example": "Mitigate volumetric attacks against public endpoints",
+    "reference": "https://docs.aws.amazon.com/waf/",
+    "flow": [
+      "Attack traffic",
+      "Shield",
+      "Protected endpoint"
+    ],
+    "diagram": "aws-shield"
+  },
+  {
+    "id": "aws-waf",
+    "domain": "security",
+    "name": "AWS WAF",
+    "summary": "Filter HTTP requests using web access rules",
+    "example": "Block SQL injection patterns at a web application",
+    "reference": "https://docs.aws.amazon.com/waf/",
+    "flow": [
+      "HTTP request",
+      "Web ACL",
+      "Web application"
+    ],
+    "diagram": "aws-waf"
+  },
+  {
+    "id": "amazon-guardduty",
+    "domain": "security",
+    "name": "Amazon GuardDuty",
+    "summary": "Detect suspicious activity and potential threats",
+    "example": "Identify unusual API behavior indicating compromised credentials",
+    "reference": "https://docs.aws.amazon.com/guardduty/",
+    "flow": [
+      "Activity signals",
+      "Threat detection",
+      "Findings"
+    ],
+    "diagram": "amazon-guardduty"
+  },
+  {
+    "id": "amazon-inspector",
+    "domain": "security",
+    "name": "Amazon Inspector",
+    "summary": "Find software vulnerabilities in supported workloads",
+    "example": "Scan EC2 and container images for known CVEs",
+    "reference": "https://docs.aws.amazon.com/inspector/",
+    "flow": [
+      "Workload",
+      "Software scan",
+      "Vulnerability findings"
+    ],
+    "diagram": "amazon-inspector"
+  },
+  {
+    "id": "amazon-macie",
+    "domain": "security",
+    "name": "Amazon Macie",
+    "summary": "Discover sensitive data in S3",
+    "example": "Locate personal information in stored objects",
+    "reference": "https://docs.aws.amazon.com/macie/",
+    "flow": [
+      "S3 objects",
+      "Data discovery",
+      "Sensitive data findings"
+    ],
+    "diagram": "amazon-macie"
+  },
+  {
+    "id": "aws-security-hub",
+    "domain": "security",
+    "name": "AWS Security Hub",
+    "summary": "Aggregate security findings and assess security posture",
+    "example": "Review security findings across accounts centrally",
+    "reference": "https://docs.aws.amazon.com/securityhub/",
+    "flow": [
+      "Security tools",
+      "Security Hub",
+      "Prioritized findings"
+    ],
+    "diagram": "aws-security-hub"
+  },
+  {
+    "id": "aws-artifact",
+    "domain": "security",
+    "name": "AWS Artifact",
+    "summary": "Access AWS compliance documents and agreements",
+    "example": "Download an AWS audit report",
+    "reference": "https://docs.aws.amazon.com/artifact/",
+    "flow": [
+      "Auditor",
+      "Artifact",
+      "Compliance report"
+    ],
+    "diagram": "aws-artifact"
+  },
+  {
+    "id": "amazon-cognito",
+    "domain": "security",
+    "name": "Amazon Cognito",
+    "summary": "Provide authentication and identity for applications",
+    "example": "Enable customer sign-up for a mobile application",
+    "reference": "https://docs.aws.amazon.com/cognito/",
+    "flow": [
+      "App user",
+      "User pool",
+      "Application token"
+    ],
+    "diagram": "amazon-cognito"
+  },
+  {
+    "id": "aws-certificate-manager",
+    "domain": "security",
+    "name": "AWS Certificate Manager",
+    "summary": "Provision and manage TLS certificates",
+    "example": "Enable HTTPS for a load balancer",
+    "reference": "https://docs.aws.amazon.com/acm/",
+    "flow": [
+      "Domain validation",
+      "Certificate",
+      "TLS endpoint"
+    ],
+    "diagram": "aws-certificate-manager"
+  },
+  {
+    "id": "aws-audit-manager",
+    "domain": "security",
+    "name": "AWS Audit Manager",
+    "summary": "Collect evidence for audit assessments",
+    "example": "Organize AWS resource evidence against an audit framework",
+    "reference": "https://docs.aws.amazon.com/audit-manager/",
+    "flow": [
+      "Controls",
+      "Collected evidence",
+      "Assessment"
+    ],
+    "diagram": "aws-audit-manager"
+  },
+  {
+    "id": "amazon-cloudwatch",
+    "domain": "technology",
+    "name": "Amazon CloudWatch",
+    "summary": "Monitor metrics, logs and alarms",
+    "example": "Alert when server CPU remains high",
+    "reference": "https://docs.aws.amazon.com/cloudwatch/",
+    "flow": [
+      "Resources",
+      "Metrics and logs",
+      "Alarm"
+    ],
+    "diagram": "amazon-cloudwatch"
+  },
+  {
+    "id": "aws-cloudtrail",
+    "domain": "security",
+    "name": "AWS CloudTrail",
+    "summary": "Record AWS account activity and API events",
+    "example": "Identify who deleted an AWS resource",
+    "reference": "https://docs.aws.amazon.com/cloudtrail/",
+    "flow": [
+      "API call",
+      "Event record",
+      "Audit trail"
+    ],
+    "diagram": "aws-cloudtrail"
+  },
+  {
+    "id": "aws-config",
+    "domain": "security",
+    "name": "AWS Config",
+    "summary": "Record resource configurations and evaluate rules",
+    "example": "Detect resources that violate configuration policies",
+    "reference": "https://docs.aws.amazon.com/config/",
+    "flow": [
+      "Resource configuration",
+      "Config rule",
+      "Compliance status"
+    ],
+    "diagram": "aws-config"
+  },
+  {
+    "id": "aws-trusted-advisor",
+    "domain": "security",
+    "name": "AWS Trusted Advisor",
+    "summary": "Provide recommendations across operational categories",
+    "example": "Find cost optimization and security opportunities",
+    "reference": "https://docs.aws.amazon.com/trustedadvisor/",
+    "flow": [
+      "Account resources",
+      "Checks",
+      "Recommendations"
+    ],
+    "diagram": "aws-trusted-advisor"
+  },
+  {
+    "id": "aws-organizations",
+    "domain": "technology",
+    "name": "AWS Organizations",
+    "summary": "Manage multiple AWS accounts centrally",
+    "example": "Apply service control policies across accounts",
+    "reference": "https://docs.aws.amazon.com/organizations/",
+    "flow": [
+      "Management account",
+      "Organizational unit",
+      "Member accounts"
+    ],
+    "diagram": "aws-organizations"
+  },
+  {
+    "id": "aws-control-tower",
+    "domain": "technology",
+    "name": "AWS Control Tower",
+    "summary": "Establish and govern a multi-account landing zone",
+    "example": "Provision accounts with consistent controls",
+    "reference": "https://docs.aws.amazon.com/controltower/",
+    "flow": [
+      "Landing zone",
+      "Account factory",
+      "Governed accounts"
+    ],
+    "diagram": "aws-control-tower"
+  },
+  {
+    "id": "aws-cloudformation",
+    "domain": "technology",
+    "name": "AWS CloudFormation",
+    "summary": "Provision infrastructure from templates",
+    "example": "Create repeatable AWS environments",
+    "reference": "https://docs.aws.amazon.com/cloudformation/",
+    "flow": [
+      "Template",
+      "CloudFormation stack",
+      "Resources"
+    ],
+    "diagram": "aws-cloudformation"
+  },
+  {
+    "id": "aws-systems-manager",
+    "domain": "technology",
+    "name": "AWS Systems Manager",
+    "summary": "Operate and manage fleets of supported nodes",
+    "example": "Patch EC2 instances centrally",
+    "reference": "https://docs.aws.amazon.com/systems-manager/",
+    "flow": [
+      "Managed nodes",
+      "Automation",
+      "Patch status"
+    ],
+    "diagram": "aws-systems-manager"
+  },
+  {
+    "id": "aws-health-dashboard",
+    "domain": "technology",
+    "name": "AWS Health Dashboard",
+    "summary": "Report AWS service events affecting resources",
+    "example": "Investigate a planned AWS maintenance event",
+    "reference": "https://docs.aws.amazon.com/health/",
+    "flow": [
+      "AWS event",
+      "Health dashboard",
+      "Affected resources"
+    ],
+    "diagram": "aws-health-dashboard"
+  },
+  {
+    "id": "aws-service-catalog",
+    "domain": "technology",
+    "name": "AWS Service Catalog",
+    "summary": "Provide approved infrastructure products",
+    "example": "Allow teams to launch standardized resources",
+    "reference": "https://docs.aws.amazon.com/servicecatalog/",
+    "flow": [
+      "Administrator",
+      "Product portfolio",
+      "Provisioned product"
+    ],
+    "diagram": "aws-service-catalog"
+  },
+  {
+    "id": "amazon-sqs",
+    "domain": "technology",
+    "name": "Amazon SQS",
+    "summary": "Buffer messages for asynchronous processing",
+    "example": "Decouple order placement from fulfillment",
+    "reference": "https://docs.aws.amazon.com/sqs/",
+    "flow": [
+      "Producer",
+      "Queue",
+      "Consumer"
+    ],
+    "diagram": "amazon-sqs"
+  },
+  {
+    "id": "amazon-sns",
+    "domain": "technology",
+    "name": "Amazon SNS",
+    "summary": "Publish messages to multiple subscribers",
+    "example": "Notify several systems about an order",
+    "reference": "https://docs.aws.amazon.com/sns/",
+    "flow": [
+      "Publisher",
+      "Topic",
+      "Subscribers"
+    ],
+    "diagram": "amazon-sns"
+  },
+  {
+    "id": "amazon-eventbridge",
+    "domain": "technology",
+    "name": "Amazon EventBridge",
+    "summary": "Route events to targets using rules",
+    "example": "Send matching application events to a workflow",
+    "reference": "https://docs.aws.amazon.com/eventbridge/",
+    "flow": [
+      "Event source",
+      "Event bus",
+      "Rules",
+      "Targets"
+    ],
+    "diagram": "amazon-eventbridge"
+  },
+  {
+    "id": "aws-step-functions",
+    "domain": "technology",
+    "name": "AWS Step Functions",
+    "summary": "Coordinate tasks in state-machine workflows",
+    "example": "Orchestrate a multi-step document processing pipeline",
+    "reference": "https://docs.aws.amazon.com/step-functions/",
+    "flow": [
+      "Input",
+      "State machine",
+      "Tasks",
+      "Result"
+    ],
+    "diagram": "aws-step-functions"
+  },
+  {
+    "id": "amazon-athena",
+    "domain": "technology",
+    "name": "Amazon Athena",
+    "summary": "Query S3 data with SQL without managing servers",
+    "example": "Analyze access logs stored in S3",
+    "reference": "https://docs.aws.amazon.com/athena/",
+    "flow": [
+      "S3 data",
+      "SQL query",
+      "Results"
+    ],
+    "diagram": "amazon-athena"
+  },
+  {
+    "id": "aws-glue",
+    "domain": "technology",
+    "name": "AWS Glue",
+    "summary": "Discover and integrate data with managed ETL",
+    "example": "Transform raw records before analytics",
+    "reference": "https://docs.aws.amazon.com/glue/",
+    "flow": [
+      "Raw data",
+      "ETL job",
+      "Curated data"
+    ],
+    "diagram": "aws-glue"
+  },
+  {
+    "id": "amazon-kinesis",
+    "domain": "technology",
+    "name": "Amazon Kinesis",
+    "summary": "Collect and process streaming data",
+    "example": "Ingest real-time clickstream events",
+    "reference": "https://docs.aws.amazon.com/streams/",
+    "flow": [
+      "Producers",
+      "Data stream",
+      "Consumers"
+    ],
+    "diagram": "amazon-kinesis"
+  },
+  {
+    "id": "amazon-quicksight",
+    "domain": "technology",
+    "name": "Amazon QuickSight",
+    "summary": "Create business intelligence dashboards",
+    "example": "Visualize revenue trends for executives",
+    "reference": "https://docs.aws.amazon.com/quicksight/",
+    "flow": [
+      "Data sources",
+      "Dataset",
+      "Dashboard"
+    ],
+    "diagram": "amazon-quicksight"
+  },
+  {
+    "id": "amazon-emr",
+    "domain": "technology",
+    "name": "Amazon EMR",
+    "summary": "Run big-data frameworks such as Spark",
+    "example": "Process large datasets using distributed frameworks",
+    "reference": "https://docs.aws.amazon.com/emr/",
+    "flow": [
+      "Dataset",
+      "Distributed cluster",
+      "Results"
+    ],
+    "diagram": "amazon-emr"
+  },
+  {
+    "id": "amazon-sagemaker-ai",
+    "domain": "technology",
+    "name": "Amazon SageMaker AI",
+    "summary": "Build, train and deploy machine learning models",
+    "example": "Train a custom prediction model",
+    "reference": "https://docs.aws.amazon.com/sagemaker/",
+    "flow": [
+      "Training data",
+      "Training job",
+      "Model endpoint"
+    ],
+    "diagram": "amazon-sagemaker-ai"
+  },
+  {
+    "id": "amazon-bedrock",
+    "domain": "technology",
+    "name": "Amazon Bedrock",
+    "summary": "Use managed foundation models for generative AI",
+    "example": "Generate summaries from a foundation model",
+    "reference": "https://docs.aws.amazon.com/bedrock/",
+    "flow": [
+      "Prompt",
+      "Foundation model",
+      "Generated output"
+    ],
+    "diagram": "amazon-bedrock"
+  },
+  {
+    "id": "amazon-rekognition",
+    "domain": "technology",
+    "name": "Amazon Rekognition",
+    "summary": "Analyze images and video",
+    "example": "Detect objects in uploaded photographs",
+    "reference": "https://docs.aws.amazon.com/rekognition/",
+    "flow": [
+      "Image",
+      "Recognition model",
+      "Labels"
+    ],
+    "diagram": "amazon-rekognition"
+  },
+  {
+    "id": "amazon-comprehend",
+    "domain": "technology",
+    "name": "Amazon Comprehend",
+    "summary": "Extract meaning and sentiment from text",
+    "example": "Analyze customer feedback sentiment",
+    "reference": "https://docs.aws.amazon.com/comprehend/",
+    "flow": [
+      "Text",
+      "NLP analysis",
+      "Entities and sentiment"
+    ],
+    "diagram": "amazon-comprehend"
+  },
+  {
+    "id": "amazon-polly",
+    "domain": "technology",
+    "name": "Amazon Polly",
+    "summary": "Convert text into synthesized speech",
+    "example": "Read articles aloud",
+    "reference": "https://docs.aws.amazon.com/polly/",
+    "flow": [
+      "Text",
+      "Speech synthesis",
+      "Audio"
+    ],
+    "diagram": "amazon-polly"
+  },
+  {
+    "id": "amazon-transcribe",
+    "domain": "technology",
+    "name": "Amazon Transcribe",
+    "summary": "Convert speech into text",
+    "example": "Generate call transcripts",
+    "reference": "https://docs.aws.amazon.com/transcribe/",
+    "flow": [
+      "Audio",
+      "Speech recognition",
+      "Transcript"
+    ],
+    "diagram": "amazon-transcribe"
+  },
+  {
+    "id": "amazon-translate",
+    "domain": "technology",
+    "name": "Amazon Translate",
+    "summary": "Translate text between languages",
+    "example": "Localize product descriptions",
+    "reference": "https://docs.aws.amazon.com/translate/",
+    "flow": [
+      "Source text",
+      "Translation",
+      "Target text"
+    ],
+    "diagram": "amazon-translate"
+  },
+  {
+    "id": "amazon-textract",
+    "domain": "technology",
+    "name": "Amazon Textract",
+    "summary": "Extract text and structured fields from documents",
+    "example": "Read invoice tables from scans",
+    "reference": "https://docs.aws.amazon.com/textract/",
+    "flow": [
+      "Scanned document",
+      "Extraction",
+      "Fields and tables"
+    ],
+    "diagram": "amazon-textract"
+  },
+  {
+    "id": "amazon-lex",
+    "domain": "technology",
+    "name": "Amazon Lex",
+    "summary": "Build conversational interfaces",
+    "example": "Create a chatbot for account enquiries",
+    "reference": "https://docs.aws.amazon.com/lex/",
+    "flow": [
+      "User utterance",
+      "Intent detection",
+      "Fulfillment"
+    ],
+    "diagram": "amazon-lex"
+  },
+  {
+    "id": "aws-migration-hub",
+    "domain": "technology",
+    "name": "AWS Migration Hub",
+    "summary": "Track migrations across supported tools",
+    "example": "Monitor migration progress in one place",
+    "reference": "https://docs.aws.amazon.com/migrationhub/",
+    "flow": [
+      "Discovery",
+      "Migrations",
+      "Progress dashboard"
+    ],
+    "diagram": "aws-migration-hub"
+  },
+  {
+    "id": "aws-application-migration-service",
+    "domain": "technology",
+    "name": "AWS Application Migration Service",
+    "summary": "Replicate servers for lift-and-shift migration",
+    "example": "Move an existing physical server to EC2",
+    "reference": "https://docs.aws.amazon.com/mgn/",
+    "flow": [
+      "Source server",
+      "Replication",
+      "EC2 launch"
+    ],
+    "diagram": "aws-application-migration-service"
+  },
+  {
+    "id": "aws-database-migration-service",
+    "domain": "technology",
+    "name": "AWS Database Migration Service",
+    "summary": "Migrate and replicate database data",
+    "example": "Move a database to AWS with limited downtime",
+    "reference": "https://docs.aws.amazon.com/dms/",
+    "flow": [
+      "Source database",
+      "Replication",
+      "Target database"
+    ],
+    "diagram": "aws-database-migration-service"
+  },
+  {
+    "id": "aws-datasync",
+    "domain": "technology",
+    "name": "AWS DataSync",
+    "summary": "Automate data transfers between storage locations",
+    "example": "Copy an on-premises file share into S3",
+    "reference": "https://docs.aws.amazon.com/datasync/",
+    "flow": [
+      "Source storage",
+      "DataSync agent",
+      "Destination"
+    ],
+    "diagram": "aws-datasync"
+  },
+  {
+    "id": "aws-transfer-family",
+    "domain": "technology",
+    "name": "AWS Transfer Family",
+    "summary": "Managed file transfer endpoints for supported protocols",
+    "example": "Accept SFTP files into S3",
+    "reference": "https://docs.aws.amazon.com/transfer/",
+    "flow": [
+      "SFTP client",
+      "Transfer endpoint",
+      "S3 or EFS"
+    ],
+    "diagram": "aws-transfer-family"
+  },
+  {
+    "id": "aws-budgets",
+    "domain": "billing",
+    "name": "AWS Budgets",
+    "summary": "Track cost and usage against thresholds",
+    "example": "Alert when forecast spending exceeds a budget",
+    "reference": "https://docs.aws.amazon.com/cost-management/",
+    "flow": [
+      "Budget threshold",
+      "Actual or forecast spend",
+      "Alert"
+    ],
+    "diagram": "aws-budgets"
+  },
+  {
+    "id": "aws-cost-explorer",
+    "domain": "billing",
+    "name": "AWS Cost Explorer",
+    "summary": "Analyze historical and forecast AWS spending",
+    "example": "Identify which service increased last month's bill",
+    "reference": "https://docs.aws.amazon.com/cost-management/",
+    "flow": [
+      "Cost data",
+      "Filters",
+      "Trend chart"
+    ],
+    "diagram": "aws-cost-explorer"
+  },
+  {
+    "id": "aws-pricing-calculator",
+    "domain": "billing",
+    "name": "AWS Pricing Calculator",
+    "summary": "Estimate planned AWS resource costs",
+    "example": "Estimate a proposed architecture before deployment",
+    "reference": "https://docs.aws.amazon.com/pricing-calculator/",
+    "flow": [
+      "Planned resources",
+      "Usage assumptions",
+      "Estimate"
+    ],
+    "diagram": "aws-pricing-calculator"
+  },
+  {
+    "id": "aws-cost-and-usage-reports",
+    "domain": "billing",
+    "name": "AWS Cost and Usage Reports",
+    "summary": "Export detailed billing and usage records",
+    "example": "Analyze itemized cloud charges in a data lake",
+    "reference": "https://docs.aws.amazon.com/cur/",
+    "flow": [
+      "Billing data",
+      "Report export",
+      "S3"
+    ],
+    "diagram": "aws-cost-and-usage-reports"
+  },
+  {
+    "id": "aws-outposts",
+    "domain": "technology",
+    "name": "AWS Outposts",
+    "summary": "Extend AWS infrastructure to customer premises",
+    "example": "Run workloads locally when low latency to on-premises systems is required",
+    "reference": "https://docs.aws.amazon.com/outposts/",
+    "flow": [
+      "Local facility",
+      "Outposts rack",
+      "AWS Region"
+    ],
+    "diagram": "aws-outposts"
+  },
+  {
+    "id": "amazon-ecr",
+    "domain": "technology",
+    "name": "Amazon ECR",
+    "summary": "Managed container image registry",
+    "example": "Store versioned Docker images for deployment",
+    "reference": "https://docs.aws.amazon.com/ecr/",
+    "flow": [
+      "Build pipeline",
+      "Image registry",
+      "Container service"
+    ],
+    "diagram": "amazon-ecr"
+  },
+  {
+    "id": "amazon-opensearch-service",
+    "domain": "technology",
+    "name": "Amazon OpenSearch Service",
+    "summary": "Search and analyze indexed data",
+    "example": "Perform full-text search across application logs",
+    "reference": "https://docs.aws.amazon.com/opensearch-service/",
+    "flow": [
+      "Log sources",
+      "Search index",
+      "Query results"
+    ],
+    "diagram": "amazon-opensearch-service"
+  },
+  {
+    "id": "aws-compute-optimizer",
+    "domain": "technology",
+    "name": "AWS Compute Optimizer",
+    "summary": "Recommend resource sizing based on utilization",
+    "example": "Identify oversized EC2 instances",
+    "reference": "https://docs.aws.amazon.com/compute-optimizer/",
+    "flow": [
+      "Usage metrics",
+      "Recommendations",
+      "Rightsized resources"
+    ],
+    "diagram": "aws-compute-optimizer"
+  },
+  {
+    "id": "aws-license-manager",
+    "domain": "technology",
+    "name": "AWS License Manager",
+    "summary": "Track software licensing rules and usage",
+    "example": "Manage eligible bring-your-own-license deployments",
+    "reference": "https://docs.aws.amazon.com/license-manager/",
+    "flow": [
+      "License rules",
+      "Resources",
+      "Usage tracking"
+    ],
+    "diagram": "aws-license-manager"
+  },
+  {
+    "id": "aws-well-architected-tool",
+    "domain": "technology",
+    "name": "AWS Well-Architected Tool",
+    "summary": "Assess workloads against architecture best practices",
+    "example": "Review a workload against the six pillars",
+    "reference": "https://docs.aws.amazon.com/wellarchitected/",
+    "flow": [
+      "Workload",
+      "Review questions",
+      "Improvement plan"
+    ],
+    "diagram": "aws-well-architected-tool"
+  },
+  {
+    "id": "aws-service-quotas",
+    "domain": "technology",
+    "name": "AWS Service Quotas",
+    "summary": "View and request increases to supported service limits",
+    "example": "Request additional EC2 capacity quota",
+    "reference": "https://docs.aws.amazon.com/servicequotas/",
+    "flow": [
+      "Account",
+      "Quota",
+      "Increase request"
+    ],
+    "diagram": "aws-service-quotas"
+  },
+  {
+    "id": "aws-management-console",
+    "domain": "technology",
+    "name": "AWS Management Console",
+    "summary": "Browser interface for operating AWS services",
+    "example": "Inspect and configure cloud resources visually",
+    "reference": "https://docs.aws.amazon.com/console/",
+    "flow": [
+      "Browser",
+      "Console",
+      "AWS resources"
+    ],
+    "diagram": "aws-management-console"
+  },
+  {
+    "id": "aws-cli",
+    "domain": "technology",
+    "name": "AWS CLI",
+    "summary": "Command-line access to AWS service APIs",
+    "example": "Script repeatable resource operations",
+    "reference": "https://docs.aws.amazon.com/cli/",
+    "flow": [
+      "Terminal",
+      "API request",
+      "AWS service"
+    ],
+    "diagram": "aws-cli"
+  },
+  {
+    "id": "aws-codebuild",
+    "domain": "technology",
+    "name": "AWS CodeBuild",
+    "summary": "Run managed build and test jobs",
+    "example": "Compile and test code automatically",
+    "reference": "https://docs.aws.amazon.com/codebuild/",
+    "flow": [
+      "Source code",
+      "Build environment",
+      "Artifacts"
+    ],
+    "diagram": "aws-codebuild"
+  },
+  {
+    "id": "aws-codepipeline",
+    "domain": "technology",
+    "name": "AWS CodePipeline",
+    "summary": "Automate software release stages",
+    "example": "Coordinate build and deployment after code changes",
+    "reference": "https://docs.aws.amazon.com/codepipeline/",
+    "flow": [
+      "Source",
+      "Build stage",
+      "Deployment"
+    ],
+    "diagram": "aws-codepipeline"
+  },
+  {
+    "id": "aws-x-ray",
+    "domain": "technology",
+    "name": "AWS X-Ray",
+    "summary": "Trace requests across distributed applications",
+    "example": "Identify latency across microservices",
+    "reference": "https://docs.aws.amazon.com/xray/",
+    "flow": [
+      "Request",
+      "Service segments",
+      "Trace map"
+    ],
+    "diagram": "aws-x-ray"
+  },
+  {
+    "id": "aws-privatelink",
+    "domain": "technology",
+    "name": "AWS PrivateLink",
+    "summary": "Access supported services privately through VPC endpoints",
+    "example": "Connect privately to a service in another VPC",
+    "reference": "https://docs.aws.amazon.com/vpc/",
+    "flow": [
+      "Consumer VPC",
+      "Endpoint",
+      "Provider service"
+    ],
+    "diagram": "aws-privatelink"
+  },
+  {
+    "id": "aws-cloudhsm",
+    "domain": "security",
+    "name": "AWS CloudHSM",
+    "summary": "Operate dedicated hardware security modules",
+    "example": "Meet a requirement for customer-controlled HSM keys",
+    "reference": "https://docs.aws.amazon.com/cloudhsm/",
+    "flow": [
+      "Application",
+      "HSM cluster",
+      "Keys"
+    ],
+    "diagram": "aws-cloudhsm"
+  },
+  {
+    "id": "aws-firewall-manager",
+    "domain": "security",
+    "name": "AWS Firewall Manager",
+    "summary": "Administer security policies centrally across accounts",
+    "example": "Apply WAF rules across organization resources",
+    "reference": "https://docs.aws.amazon.com/fms/",
+    "flow": [
+      "Administrator",
+      "Security policy",
+      "Member accounts"
+    ],
+    "diagram": "aws-firewall-manager"
+  },
+  {
+    "id": "aws-resource-access-manager",
+    "domain": "security",
+    "name": "AWS Resource Access Manager",
+    "summary": "Share supported AWS resources across accounts",
+    "example": "Share a subnet with another account",
+    "reference": "https://docs.aws.amazon.com/ram/",
+    "flow": [
+      "Resource owner",
+      "Resource share",
+      "Participant"
+    ],
+    "diagram": "aws-resource-access-manager"
+  },
+  {
+    "id": "amazon-detective",
+    "domain": "security",
+    "name": "Amazon Detective",
+    "summary": "Investigate relationships in security findings",
+    "example": "Investigate a suspicious API activity finding",
+    "reference": "https://docs.aws.amazon.com/detective/",
+    "flow": [
+      "Finding",
+      "Behavior graph",
+      "Investigation"
+    ],
+    "diagram": "amazon-detective"
+  },
+  {
+    "id": "aws-application-discovery-service",
+    "domain": "technology",
+    "name": "AWS Application Discovery Service",
+    "summary": "Collect information about on-premises workloads",
+    "example": "Inventory servers before migration planning",
+    "reference": "https://docs.aws.amazon.com/application-discovery/",
+    "flow": [
+      "Servers",
+      "Discovery data",
+      "Migration inventory"
+    ],
+    "diagram": "aws-application-discovery-service"
+  },
+  {
+    "id": "aws-elastic-disaster-recovery",
+    "domain": "technology",
+    "name": "AWS Elastic Disaster Recovery",
+    "summary": "Replicate supported workloads for recovery on AWS",
+    "example": "Recover servers after an on-premises outage",
+    "reference": "https://docs.aws.amazon.com/drs/",
+    "flow": [
+      "Source server",
+      "Replication",
+      "Recovery instance"
+    ],
+    "diagram": "aws-elastic-disaster-recovery"
+  },
+  {
+    "id": "amazon-simple-email-service",
+    "domain": "technology",
+    "name": "Amazon Simple Email Service",
+    "summary": "Send and receive email programmatically",
+    "example": "Send transactional email from an application",
+    "reference": "https://docs.aws.amazon.com/ses/",
+    "flow": [
+      "Application",
+      "Email service",
+      "Recipient"
+    ],
+    "diagram": "amazon-simple-email-service"
+  },
+  {
+    "id": "amazon-connect",
+    "domain": "technology",
+    "name": "Amazon Connect",
+    "summary": "Cloud contact center service",
+    "example": "Operate a customer support call center",
+    "reference": "https://docs.aws.amazon.com/connect/",
+    "flow": [
+      "Caller",
+      "Contact flow",
+      "Agent"
+    ],
+    "diagram": "amazon-connect"
+  },
+  {
+    "id": "aws-iot-core",
+    "domain": "technology",
+    "name": "AWS IoT Core",
+    "summary": "Connect devices securely to cloud applications",
+    "example": "Collect telemetry from connected sensors",
+    "reference": "https://docs.aws.amazon.com/iot/",
+    "flow": [
+      "Device",
+      "IoT broker",
+      "Cloud application"
+    ],
+    "diagram": "aws-iot-core"
+  },
+  {
+    "id": "aws-amplify",
+    "domain": "technology",
+    "name": "AWS Amplify",
+    "summary": "Build and deploy web and mobile applications",
+    "example": "Deploy a frontend from a source repository",
+    "reference": "https://docs.aws.amazon.com/amplify/",
+    "flow": [
+      "Repository",
+      "Build",
+      "Hosted app"
+    ],
+    "diagram": "aws-amplify"
+  },
+  {
+    "id": "amazon-workspaces",
+    "domain": "technology",
+    "name": "Amazon WorkSpaces",
+    "summary": "Managed virtual desktops",
+    "example": "Provide remote employees with cloud desktops",
+    "reference": "https://docs.aws.amazon.com/workspaces/",
+    "flow": [
+      "Employee",
+      "Virtual desktop",
+      "Applications"
+    ],
+    "diagram": "amazon-workspaces"
+  },
+  {
+    "name": "AWS Marketplace",
+    "domain": "billing",
+    "summary": "Discover and procure third-party software, data and services for use on AWS",
+    "example": "A security team purchases a vendor firewall appliance from Marketplace and launches the supported image in its AWS account.",
+    "flow": [
+      "Business requirement",
+      "Marketplace listing",
+      "Subscribe or purchase",
+      "Deploy product"
+    ],
+    "reference": "https://docs.aws.amazon.com/marketplace/latest/buyerguide/what-is-marketplace.html",
+    "id": "aws-marketplace",
+    "diagram": "aws-marketplace"
+  },
+  {
+    "name": "Amazon AppStream 2.0",
+    "domain": "technology",
+    "summary": "Stream managed desktop applications to end users",
+    "example": "A university streams a specialized desktop design application to students using supported devices, without installing it on every student's machine.",
+    "flow": [
+      "End user",
+      "Streaming session",
+      "Application image",
+      "Remote application"
+    ],
+    "reference": "https://docs.aws.amazon.com/appstream2/latest/developerguide/what-is-features.html",
+    "id": "amazon-appstream-2-0",
+    "diagram": "amazon-appstream-2-0"
+  },
+  {
+    "name": "Amazon WorkSpaces Secure Browser",
+    "domain": "technology",
+    "summary": "Provide isolated remote browsing sessions for authorized users",
+    "example": "An existing customer provides contractors with remote browser access to internal web applications and configures controls for file transfer and clipboard use.",
+    "flow": [
+      "Contractor browser",
+      "Identity provider",
+      "Isolated browser session",
+      "Private web application"
+    ],
+    "reference": "https://docs.aws.amazon.com/workspaces-web/latest/adminguide/",
+    "id": "amazon-workspaces-secure-browser",
+    "diagram": "amazon-workspaces-secure-browser"
+  },
+  {
+    "name": "Amazon Q",
+    "domain": "technology",
+    "summary": "Generative AI assistants for supported business and development workflows",
+    "example": "A developer asks Q Developer to explain AWS code and suggest a way to resolve an application development issue, then reviews the result.",
+    "flow": [
+      "User prompt",
+      "Amazon Q",
+      "Relevant context",
+      "Assistant response"
+    ],
+    "reference": "https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/what-is.html",
+    "id": "amazon-q",
+    "diagram": "amazon-q"
+  },
+  {
+    "name": "AWS Auto Scaling",
+    "domain": "technology",
+    "summary": "Adjust capacity of supported scalable AWS resources according to configured policies",
+    "example": "An application needs to adjust compute or database read capacity as request volume changes. The team configures suitable scaling targets for each supported resource.",
+    "flow": [
+      "Demand metrics",
+      "Scaling policy",
+      "Adjust capacity",
+      "Monitor utilization"
+    ],
+    "reference": "https://docs.aws.amazon.com/autoscaling/",
+    "id": "aws-auto-scaling",
+    "diagram": "aws-auto-scaling"
+  },
+  {
+    "name": "Migration Evaluator",
+    "domain": "technology",
+    "summary": "Assess existing infrastructure and inform a cloud migration business case",
+    "example": "A company considering moving its data center compares expected cloud costs with its existing server estate before committing to a migration.",
+    "flow": [
+      "Existing infrastructure",
+      "Inventory and utilization",
+      "Cost model",
+      "Migration business case"
+    ],
+    "reference": "https://docs.aws.amazon.com/prescriptive-guidance/latest/migration-tools/business-case-migration-evaluator.html",
+    "id": "migration-evaluator",
+    "diagram": "migration-evaluator"
+  },
+  {
+    "name": "AWS Schema Conversion Tool",
+    "domain": "technology",
+    "summary": "Convert supported database schemas between different database engines",
+    "example": "A migration team evaluates converting a source relational database schema to Aurora PostgreSQL and reviews objects that cannot be converted automatically.",
+    "flow": [
+      "Source database schema",
+      "SCT assessment",
+      "Convert schema",
+      "Target database"
+    ],
+    "reference": "https://docs.aws.amazon.com/SchemaConversionTool/latest/userguide/CHAP_Welcome.html",
+    "id": "aws-schema-conversion-tool",
+    "diagram": "aws-schema-conversion-tool"
+  },
+  {
+    "name": "AWS Client VPN",
+    "domain": "technology",
+    "summary": "Provide authorized remote users with encrypted access to connected networks",
+    "example": "A remote employee uses a VPN client to access a private application running in an AWS VPC.",
+    "flow": [
+      "Remote employee",
+      "VPN client",
+      "Client VPN endpoint",
+      "Private VPC resource"
+    ],
+    "reference": "https://docs.aws.amazon.com/vpn/latest/clientvpn-admin/what-is.html",
+    "id": "aws-client-vpn",
+    "diagram": "aws-client-vpn"
+  },
+  {
+    "name": "AWS Directory Service",
+    "domain": "security",
+    "summary": "Use managed or integrated Microsoft Active Directory capabilities with compatible AWS workloads",
+    "example": "An enterprise joins compatible Windows workloads on AWS to a managed Microsoft Active Directory deployment.",
+    "flow": [
+      "Employee identity",
+      "Directory service",
+      "Users and groups",
+      "Directory-aware application"
+    ],
+    "reference": "https://docs.aws.amazon.com/directoryservice/latest/admin-guide/what_is.html",
+    "id": "aws-directory-service",
+    "diagram": "aws-directory-service"
+  },
+  {
+    "name": "Amazon S3 Glacier",
+    "domain": "technology",
+    "summary": "Archive rarely accessed objects using S3 Glacier storage classes",
+    "example": "A company keeps long-term compliance archives in S3 Glacier Deep Archive because retrieval can wait, while keeping frequently requested reports in a more suitable class.",
+    "flow": [
+      "Historical records",
+      "S3 archive class",
+      "Restore when required",
+      "Retrieved object"
+    ],
+    "reference": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/glacier-storage-classes.html",
+    "id": "amazon-s3-glacier",
+    "diagram": "amazon-s3-glacier"
+  }
+]

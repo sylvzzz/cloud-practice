@@ -1,0 +1,213 @@
+[
+  {
+    "id": "pay-as-you-go",
+    "domain": "billing",
+    "name": "Pay-as-you-go",
+    "summary": "Pay for consumption according to service pricing",
+    "example": "Avoid buying capacity before using it",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Pay-as-you-go",
+      "Business outcome"
+    ],
+    "diagram": "pay-as-you-go"
+  },
+  {
+    "id": "on-demand-instances",
+    "domain": "billing",
+    "name": "On-Demand Instances",
+    "summary": "Purchase EC2 capacity without a long-term usage commitment",
+    "example": "Run an unpredictable short-lived workload",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "On-Demand Instances",
+      "Business outcome"
+    ],
+    "diagram": "on-demand-instances"
+  },
+  {
+    "id": "reserved-instances",
+    "domain": "billing",
+    "name": "Reserved Instances",
+    "summary": "Receive EC2 pricing benefits for eligible committed usage",
+    "example": "Reduce cost of consistent instance usage",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Reserved Instances",
+      "Business outcome"
+    ],
+    "diagram": "reserved-instances"
+  },
+  {
+    "id": "savings-plans",
+    "domain": "billing",
+    "name": "Savings Plans",
+    "summary": "Commit to an hourly amount of eligible compute usage",
+    "example": "Reduce cost while allowing supported usage flexibility",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Savings Plans",
+      "Business outcome"
+    ],
+    "diagram": "savings-plans"
+  },
+  {
+    "id": "spot-instances",
+    "domain": "billing",
+    "name": "Spot Instances",
+    "summary": "Use spare EC2 capacity that can be interrupted",
+    "example": "Run fault-tolerant batch processing",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Spot Instances",
+      "Business outcome"
+    ],
+    "diagram": "spot-instances"
+  },
+  {
+    "id": "dedicated-hosts",
+    "domain": "billing",
+    "name": "Dedicated Hosts",
+    "summary": "Allocate physical servers dedicated to one customer",
+    "example": "Support eligible server-bound software licensing",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Dedicated Hosts",
+      "Business outcome"
+    ],
+    "diagram": "dedicated-hosts"
+  },
+  {
+    "id": "aws-free-tier",
+    "domain": "billing",
+    "name": "AWS Free Tier",
+    "summary": "Eligible free offers subject to account and offer terms",
+    "example": "Experiment within applicable free allowances",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "AWS Free Tier",
+      "Business outcome"
+    ],
+    "diagram": "aws-free-tier"
+  },
+  {
+    "id": "consolidated-billing",
+    "domain": "billing",
+    "name": "Consolidated billing",
+    "summary": "Combine billing across member accounts",
+    "example": "Receive one organizational bill",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Consolidated billing",
+      "Business outcome"
+    ],
+    "diagram": "consolidated-billing"
+  },
+  {
+    "id": "aws-support-plans",
+    "domain": "billing",
+    "name": "AWS Support plans",
+    "summary": "Choose technical support coverage according to business needs",
+    "example": "Obtain appropriate support for production workloads",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "AWS Support plans",
+      "Business outcome"
+    ],
+    "diagram": "aws-support-plans"
+  },
+  {
+    "id": "rightsizing",
+    "domain": "billing",
+    "name": "Rightsizing",
+    "summary": "Match resource capacity to actual requirements",
+    "example": "Replace an over-provisioned instance with a smaller one",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Rightsizing",
+      "Business outcome"
+    ],
+    "diagram": "rightsizing"
+  },
+  {
+    "id": "aws-budgets",
+    "domain": "billing",
+    "name": "AWS Budgets",
+    "summary": "Track cost and usage against thresholds",
+    "example": "Alert when forecast spending exceeds a budget",
+    "reference": "https://docs.aws.amazon.com/cost-management/",
+    "flow": [
+      "Budget threshold",
+      "Actual or forecast spend",
+      "Alert"
+    ],
+    "diagram": "aws-budgets"
+  },
+  {
+    "id": "aws-cost-explorer",
+    "domain": "billing",
+    "name": "AWS Cost Explorer",
+    "summary": "Analyze historical and forecast AWS spending",
+    "example": "Identify which service increased last month's bill",
+    "reference": "https://docs.aws.amazon.com/cost-management/",
+    "flow": [
+      "Cost data",
+      "Filters",
+      "Trend chart"
+    ],
+    "diagram": "aws-cost-explorer"
+  },
+  {
+    "id": "aws-pricing-calculator",
+    "domain": "billing",
+    "name": "AWS Pricing Calculator",
+    "summary": "Estimate planned AWS resource costs",
+    "example": "Estimate a proposed architecture before deployment",
+    "reference": "https://docs.aws.amazon.com/pricing-calculator/",
+    "flow": [
+      "Planned resources",
+      "Usage assumptions",
+      "Estimate"
+    ],
+    "diagram": "aws-pricing-calculator"
+  },
+  {
+    "id": "aws-cost-and-usage-reports",
+    "domain": "billing",
+    "name": "AWS Cost and Usage Reports",
+    "summary": "Export detailed billing and usage records",
+    "example": "Analyze itemized cloud charges in a data lake",
+    "reference": "https://docs.aws.amazon.com/cur/",
+    "flow": [
+      "Billing data",
+      "Report export",
+      "S3"
+    ],
+    "diagram": "aws-cost-and-usage-reports"
+  },
+  {
+    "name": "AWS Marketplace",
+    "domain": "billing",
+    "summary": "Discover and procure third-party software, data and services for use on AWS",
+    "example": "A security team purchases a vendor firewall appliance from Marketplace and launches the supported image in its AWS account.",
+    "flow": [
+      "Business requirement",
+      "Marketplace listing",
+      "Subscribe or purchase",
+      "Deploy product"
+    ],
+    "reference": "https://docs.aws.amazon.com/marketplace/latest/buyerguide/what-is-marketplace.html",
+    "id": "aws-marketplace",
+    "diagram": "aws-marketplace"
+  }
+]

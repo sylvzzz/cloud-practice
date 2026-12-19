@@ -1,0 +1,4700 @@
+[
+  {
+    "id": "cloud-concepts-001",
+    "domain": "cloud-concepts",
+    "difficulty": "easy",
+    "conceptId": "cloud-computing",
+    "scenarioGroupId": "cloud-computing-0",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A company needs to provision computing without purchasing physical servers. Which option best meets this requirement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cost optimization",
+        "explanation": "Cost optimization — Deliver business value while minimizing unnecessary expense."
+      },
+      {
+        "id": "b",
+        "text": "Elasticity",
+        "explanation": "Elasticity — Adjust capacity automatically as demand rises and falls."
+      },
+      {
+        "id": "c",
+        "text": "Cloud computing",
+        "explanation": "Cloud computing — Access IT resources on demand over a network."
+      },
+      {
+        "id": "d",
+        "text": "High availability",
+        "explanation": "High availability — Reduce downtime through redundant deployment."
+      }
+    ],
+    "correctAnswers": [
+      "c"
+    ],
+    "explanation": "Cloud computing — Access IT resources on demand over a network",
+    "examTip": "Focus on the required outcome: Provision computing without purchasing physical servers.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-002",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "elasticity",
+    "scenarioGroupId": "elasticity-0",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A company needs to release unused resources after a traffic spike. Which option best meets this requirement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "High availability",
+        "explanation": "High availability — Reduce downtime through redundant deployment."
+      },
+      {
+        "id": "b",
+        "text": "Fault tolerance",
+        "explanation": "Fault tolerance — Continue functioning despite component failure."
+      },
+      {
+        "id": "c",
+        "text": "Rehost",
+        "explanation": "Rehost — Move a workload with minimal changes."
+      },
+      {
+        "id": "d",
+        "text": "Elasticity",
+        "explanation": "Elasticity — Adjust capacity automatically as demand rises and falls."
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": "Elasticity — Adjust capacity automatically as demand rises and falls",
+    "examTip": "Focus on the required outcome: Release unused resources after a traffic spike.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-003",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "horizontal-scaling",
+    "scenarioGroupId": "horizontal-scaling-0",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A company needs to add servers behind a load balancer. Which option best meets this requirement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vertical scaling",
+        "explanation": "Vertical scaling — Increase capacity of an individual resource."
+      },
+      {
+        "id": "b",
+        "text": "Cloud computing",
+        "explanation": "Cloud computing — Access IT resources on demand over a network."
+      },
+      {
+        "id": "c",
+        "text": "Horizontal scaling",
+        "explanation": "Horizontal scaling — Increase capacity by adding more resources."
+      },
+      {
+        "id": "d",
+        "text": "Elasticity",
+        "explanation": "Elasticity — Adjust capacity automatically as demand rises and falls."
+      }
+    ],
+    "correctAnswers": [
+      "c"
+    ],
+    "explanation": "Horizontal scaling — Increase capacity by adding more resources",
+    "examTip": "Focus on the required outcome: Add servers behind a load balancer.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-004",
+    "domain": "cloud-concepts",
+    "difficulty": "hard",
+    "conceptId": "vertical-scaling",
+    "scenarioGroupId": "vertical-scaling-0",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A company needs to resize a virtual machine to more memory. Which option best meets this requirement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Agility",
+        "explanation": "Agility — Deliver and experiment quickly through rapid provisioning."
+      },
+      {
+        "id": "b",
+        "text": "Security pillar",
+        "explanation": "Security pillar — Protect information systems and assets."
+      },
+      {
+        "id": "c",
+        "text": "Vertical scaling",
+        "explanation": "Vertical scaling — Increase capacity of an individual resource."
+      },
+      {
+        "id": "d",
+        "text": "AWS Cloud Adoption Framework",
+        "explanation": "AWS Cloud Adoption Framework — Coordinate organizational cloud transformation across six perspectives."
+      }
+    ],
+    "correctAnswers": [
+      "c"
+    ],
+    "explanation": "Vertical scaling — Increase capacity of an individual resource",
+    "examTip": "Focus on the required outcome: Resize a virtual machine to more memory.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-005",
+    "domain": "cloud-concepts",
+    "difficulty": "easy",
+    "conceptId": "high-availability",
+    "scenarioGroupId": "high-availability-0",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A company needs to use multiple Availability Zones to survive an outage. Which option best meets this requirement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "CapEx",
+        "explanation": "CapEx — Upfront investment in long-lived assets."
+      },
+      {
+        "id": "b",
+        "text": "Reliability pillar",
+        "explanation": "Reliability pillar — Recover and consistently perform expected functions."
+      },
+      {
+        "id": "c",
+        "text": "Refactor",
+        "explanation": "Refactor — Redesign an application to exploit cloud capabilities."
+      },
+      {
+        "id": "d",
+        "text": "High availability",
+        "explanation": "High availability — Reduce downtime through redundant deployment."
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": "High availability — Reduce downtime through redundant deployment",
+    "examTip": "Focus on the required outcome: Use multiple Availability Zones to survive an outage.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-006",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "fault-tolerance",
+    "scenarioGroupId": "fault-tolerance-0",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A company needs to use redundant components to prevent interruption. Which option best meets this requirement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "CapEx",
+        "explanation": "CapEx — Upfront investment in long-lived assets."
+      },
+      {
+        "id": "b",
+        "text": "Fault tolerance",
+        "explanation": "Fault tolerance — Continue functioning despite component failure."
+      },
+      {
+        "id": "c",
+        "text": "High availability",
+        "explanation": "High availability — Reduce downtime through redundant deployment."
+      },
+      {
+        "id": "d",
+        "text": "IaaS",
+        "explanation": "IaaS — Rent infrastructure while controlling operating systems and applications."
+      }
+    ],
+    "correctAnswers": [
+      "b"
+    ],
+    "explanation": "Fault tolerance — Continue functioning despite component failure",
+    "examTip": "Focus on the required outcome: Use redundant components to prevent interruption.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-007",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "disaster-recovery",
+    "scenarioGroupId": "disaster-recovery-0",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A company needs to recover from backups in another Region. Which option best meets this requirement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Disaster recovery",
+        "explanation": "Disaster recovery — Restore workloads following a disruptive event."
+      },
+      {
+        "id": "b",
+        "text": "Vertical scaling",
+        "explanation": "Vertical scaling — Increase capacity of an individual resource."
+      },
+      {
+        "id": "c",
+        "text": "Horizontal scaling",
+        "explanation": "Horizontal scaling — Increase capacity by adding more resources."
+      },
+      {
+        "id": "d",
+        "text": "SaaS",
+        "explanation": "SaaS — Use a complete provider-managed application."
+      }
+    ],
+    "correctAnswers": [
+      "a"
+    ],
+    "explanation": "Disaster recovery — Restore workloads following a disruptive event",
+    "examTip": "Focus on the required outcome: Recover from backups in another Region.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-008",
+    "domain": "cloud-concepts",
+    "difficulty": "hard",
+    "conceptId": "agility",
+    "scenarioGroupId": "agility-0",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A company needs to create a test environment in minutes. Which option best meets this requirement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Refactor",
+        "explanation": "Refactor — Redesign an application to exploit cloud capabilities."
+      },
+      {
+        "id": "b",
+        "text": "Agility",
+        "explanation": "Agility — Deliver and experiment quickly through rapid provisioning."
+      },
+      {
+        "id": "c",
+        "text": "Elasticity",
+        "explanation": "Elasticity — Adjust capacity automatically as demand rises and falls."
+      },
+      {
+        "id": "d",
+        "text": "Rehost",
+        "explanation": "Rehost — Move a workload with minimal changes."
+      }
+    ],
+    "correctAnswers": [
+      "b"
+    ],
+    "explanation": "Agility — Deliver and experiment quickly through rapid provisioning",
+    "examTip": "Focus on the required outcome: Create a test environment in minutes.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-009",
+    "domain": "cloud-concepts",
+    "difficulty": "easy",
+    "conceptId": "economies-of-scale",
+    "scenarioGroupId": "economies-of-scale-0",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A company needs to benefit from provider-wide infrastructure efficiency. Which option best meets this requirement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Economies of scale",
+        "explanation": "Economies of scale — Shared provider purchasing power can reduce unit costs."
+      },
+      {
+        "id": "b",
+        "text": "Relocate",
+        "explanation": "Relocate — Move infrastructure without redesigning applications."
+      },
+      {
+        "id": "c",
+        "text": "Horizontal scaling",
+        "explanation": "Horizontal scaling — Increase capacity by adding more resources."
+      },
+      {
+        "id": "d",
+        "text": "SaaS",
+        "explanation": "SaaS — Use a complete provider-managed application."
+      }
+    ],
+    "correctAnswers": [
+      "a"
+    ],
+    "explanation": "Economies of scale — Shared provider purchasing power can reduce unit costs",
+    "examTip": "Focus on the required outcome: Benefit from provider-wide infrastructure efficiency.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-010",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "capex",
+    "scenarioGroupId": "capex-0",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A company needs to purchase physical servers for a data center. Which option best meets this requirement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reliability pillar",
+        "explanation": "Reliability pillar — Recover and consistently perform expected functions."
+      },
+      {
+        "id": "b",
+        "text": "Disaster recovery",
+        "explanation": "Disaster recovery — Restore workloads following a disruptive event."
+      },
+      {
+        "id": "c",
+        "text": "AWS Cloud Adoption Framework",
+        "explanation": "AWS Cloud Adoption Framework — Coordinate organizational cloud transformation across six perspectives."
+      },
+      {
+        "id": "d",
+        "text": "CapEx",
+        "explanation": "CapEx — Upfront investment in long-lived assets."
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": "CapEx — Upfront investment in long-lived assets",
+    "examTip": "Focus on the required outcome: Purchase physical servers for a data center.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-011",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "opex",
+    "scenarioGroupId": "opex-0",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A company needs to pay recurring cloud consumption charges. Which option best meets this requirement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "CapEx",
+        "explanation": "CapEx — Upfront investment in long-lived assets."
+      },
+      {
+        "id": "b",
+        "text": "Horizontal scaling",
+        "explanation": "Horizontal scaling — Increase capacity by adding more resources."
+      },
+      {
+        "id": "c",
+        "text": "OpEx",
+        "explanation": "OpEx — Ongoing operating expenditure."
+      },
+      {
+        "id": "d",
+        "text": "Replatform",
+        "explanation": "Replatform — Make limited optimizations during migration."
+      }
+    ],
+    "correctAnswers": [
+      "c"
+    ],
+    "explanation": "OpEx — Ongoing operating expenditure",
+    "examTip": "Focus on the required outcome: Pay recurring cloud consumption charges.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-012",
+    "domain": "cloud-concepts",
+    "difficulty": "hard",
+    "conceptId": "iaas",
+    "scenarioGroupId": "iaas-0",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A company needs to run a customized virtual machine. Which option best meets this requirement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cost optimization",
+        "explanation": "Cost optimization — Deliver business value while minimizing unnecessary expense."
+      },
+      {
+        "id": "b",
+        "text": "Economies of scale",
+        "explanation": "Economies of scale — Shared provider purchasing power can reduce unit costs."
+      },
+      {
+        "id": "c",
+        "text": "IaaS",
+        "explanation": "IaaS — Rent infrastructure while controlling operating systems and applications."
+      },
+      {
+        "id": "d",
+        "text": "Private cloud",
+        "explanation": "Private cloud — Cloud infrastructure dedicated to one organization."
+      }
+    ],
+    "correctAnswers": [
+      "c"
+    ],
+    "explanation": "IaaS — Rent infrastructure while controlling operating systems and applications",
+    "examTip": "Focus on the required outcome: Run a customized virtual machine.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-013",
+    "domain": "cloud-concepts",
+    "difficulty": "easy",
+    "conceptId": "paas",
+    "scenarioGroupId": "paas-0",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A company needs to deploy code without assembling underlying infrastructure. Which option best meets this requirement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "IaaS",
+        "explanation": "IaaS — Rent infrastructure while controlling operating systems and applications."
+      },
+      {
+        "id": "b",
+        "text": "PaaS",
+        "explanation": "PaaS — Use a managed application platform."
+      },
+      {
+        "id": "c",
+        "text": "Sustainability",
+        "explanation": "Sustainability — Minimize environmental impact of workloads."
+      },
+      {
+        "id": "d",
+        "text": "Disaster recovery",
+        "explanation": "Disaster recovery — Restore workloads following a disruptive event."
+      }
+    ],
+    "correctAnswers": [
+      "b"
+    ],
+    "explanation": "PaaS — Use a managed application platform",
+    "examTip": "Focus on the required outcome: Deploy code without assembling underlying infrastructure.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-014",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "saas",
+    "scenarioGroupId": "saas-0",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A company needs to access hosted email through a browser. Which option best meets this requirement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cost optimization",
+        "explanation": "Cost optimization — Deliver business value while minimizing unnecessary expense."
+      },
+      {
+        "id": "b",
+        "text": "Fault tolerance",
+        "explanation": "Fault tolerance — Continue functioning despite component failure."
+      },
+      {
+        "id": "c",
+        "text": "SaaS",
+        "explanation": "SaaS — Use a complete provider-managed application."
+      },
+      {
+        "id": "d",
+        "text": "Performance efficiency",
+        "explanation": "Performance efficiency — Use computing resources efficiently for requirements."
+      }
+    ],
+    "correctAnswers": [
+      "c"
+    ],
+    "explanation": "SaaS — Use a complete provider-managed application",
+    "examTip": "Focus on the required outcome: Access hosted email through a browser.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-015",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "public-cloud",
+    "scenarioGroupId": "public-cloud-0",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A company needs to deploy an application in AWS. Which option best meets this requirement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Public cloud",
+        "explanation": "Public cloud — Use infrastructure offered to multiple customers by a cloud provider."
+      },
+      {
+        "id": "b",
+        "text": "Relocate",
+        "explanation": "Relocate — Move infrastructure without redesigning applications."
+      },
+      {
+        "id": "c",
+        "text": "Economies of scale",
+        "explanation": "Economies of scale — Shared provider purchasing power can reduce unit costs."
+      },
+      {
+        "id": "d",
+        "text": "PaaS",
+        "explanation": "PaaS — Use a managed application platform."
+      }
+    ],
+    "correctAnswers": [
+      "a"
+    ],
+    "explanation": "Public cloud — Use infrastructure offered to multiple customers by a cloud provider",
+    "examTip": "Focus on the required outcome: Deploy an application in AWS.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-016",
+    "domain": "cloud-concepts",
+    "difficulty": "hard",
+    "conceptId": "private-cloud",
+    "scenarioGroupId": "private-cloud-0",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A company needs to operate a private cloud for internal workloads. Which option best meets this requirement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Replatform",
+        "explanation": "Replatform — Make limited optimizations during migration."
+      },
+      {
+        "id": "b",
+        "text": "Elasticity",
+        "explanation": "Elasticity — Adjust capacity automatically as demand rises and falls."
+      },
+      {
+        "id": "c",
+        "text": "Private cloud",
+        "explanation": "Private cloud — Cloud infrastructure dedicated to one organization."
+      },
+      {
+        "id": "d",
+        "text": "Retain",
+        "explanation": "Retain — Keep a workload in its current environment."
+      }
+    ],
+    "correctAnswers": [
+      "c"
+    ],
+    "explanation": "Private cloud — Cloud infrastructure dedicated to one organization",
+    "examTip": "Focus on the required outcome: Operate a private cloud for internal workloads.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-017",
+    "domain": "cloud-concepts",
+    "difficulty": "easy",
+    "conceptId": "hybrid-cloud",
+    "scenarioGroupId": "hybrid-cloud-0",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A company needs to keep a local application connected to cloud storage. Which option best meets this requirement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hybrid cloud",
+        "explanation": "Hybrid cloud — Combine cloud and on-premises environments."
+      },
+      {
+        "id": "b",
+        "text": "Horizontal scaling",
+        "explanation": "Horizontal scaling — Increase capacity by adding more resources."
+      },
+      {
+        "id": "c",
+        "text": "Economies of scale",
+        "explanation": "Economies of scale — Shared provider purchasing power can reduce unit costs."
+      },
+      {
+        "id": "d",
+        "text": "PaaS",
+        "explanation": "PaaS — Use a managed application platform."
+      }
+    ],
+    "correctAnswers": [
+      "a"
+    ],
+    "explanation": "Hybrid cloud — Combine cloud and on-premises environments",
+    "examTip": "Focus on the required outcome: Keep a local application connected to cloud storage.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-018",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "operational-excellence",
+    "scenarioGroupId": "operational-excellence-0",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A company needs to automate repeatable deployment procedures. Which option best meets this requirement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Operational excellence",
+        "explanation": "Operational excellence — Improve operations through monitoring and continuous improvement."
+      },
+      {
+        "id": "b",
+        "text": "Disaster recovery",
+        "explanation": "Disaster recovery — Restore workloads following a disruptive event."
+      },
+      {
+        "id": "c",
+        "text": "Cost optimization",
+        "explanation": "Cost optimization — Deliver business value while minimizing unnecessary expense."
+      },
+      {
+        "id": "d",
+        "text": "Private cloud",
+        "explanation": "Private cloud — Cloud infrastructure dedicated to one organization."
+      }
+    ],
+    "correctAnswers": [
+      "a"
+    ],
+    "explanation": "Operational excellence — Improve operations through monitoring and continuous improvement",
+    "examTip": "Focus on the required outcome: Automate repeatable deployment procedures.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-019",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "security-pillar",
+    "scenarioGroupId": "security-pillar-0",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A company needs to apply identity controls and data protection. Which option best meets this requirement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Security pillar",
+        "explanation": "Security pillar — Protect information systems and assets."
+      },
+      {
+        "id": "b",
+        "text": "High availability",
+        "explanation": "High availability — Reduce downtime through redundant deployment."
+      },
+      {
+        "id": "c",
+        "text": "Agility",
+        "explanation": "Agility — Deliver and experiment quickly through rapid provisioning."
+      },
+      {
+        "id": "d",
+        "text": "Economies of scale",
+        "explanation": "Economies of scale — Shared provider purchasing power can reduce unit costs."
+      }
+    ],
+    "correctAnswers": [
+      "a"
+    ],
+    "explanation": "Security pillar — Protect information systems and assets",
+    "examTip": "Focus on the required outcome: Apply identity controls and data protection.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-020",
+    "domain": "cloud-concepts",
+    "difficulty": "hard",
+    "conceptId": "reliability-pillar",
+    "scenarioGroupId": "reliability-pillar-0",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A company needs to test recovery from failed components. Which option best meets this requirement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Repurchase",
+        "explanation": "Repurchase — Replace an application with a different product."
+      },
+      {
+        "id": "b",
+        "text": "PaaS",
+        "explanation": "PaaS — Use a managed application platform."
+      },
+      {
+        "id": "c",
+        "text": "Reliability pillar",
+        "explanation": "Reliability pillar — Recover and consistently perform expected functions."
+      },
+      {
+        "id": "d",
+        "text": "Security pillar",
+        "explanation": "Security pillar — Protect information systems and assets."
+      }
+    ],
+    "correctAnswers": [
+      "c"
+    ],
+    "explanation": "Reliability pillar — Recover and consistently perform expected functions",
+    "examTip": "Focus on the required outcome: Test recovery from failed components.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-021",
+    "domain": "cloud-concepts",
+    "difficulty": "easy",
+    "conceptId": "performance-efficiency",
+    "scenarioGroupId": "performance-efficiency-0",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A company needs to select an appropriate processor and instance type. Which option best meets this requirement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hybrid cloud",
+        "explanation": "Hybrid cloud — Combine cloud and on-premises environments."
+      },
+      {
+        "id": "b",
+        "text": "Private cloud",
+        "explanation": "Private cloud — Cloud infrastructure dedicated to one organization."
+      },
+      {
+        "id": "c",
+        "text": "Horizontal scaling",
+        "explanation": "Horizontal scaling — Increase capacity by adding more resources."
+      },
+      {
+        "id": "d",
+        "text": "Performance efficiency",
+        "explanation": "Performance efficiency — Use computing resources efficiently for requirements."
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": "Performance efficiency — Use computing resources efficiently for requirements",
+    "examTip": "Focus on the required outcome: Select an appropriate processor and instance type.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-022",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "cost-optimization",
+    "scenarioGroupId": "cost-optimization-0",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A company needs to remove idle resources. Which option best meets this requirement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Performance efficiency",
+        "explanation": "Performance efficiency — Use computing resources efficiently for requirements."
+      },
+      {
+        "id": "b",
+        "text": "Cost optimization",
+        "explanation": "Cost optimization — Deliver business value while minimizing unnecessary expense."
+      },
+      {
+        "id": "c",
+        "text": "Fault tolerance",
+        "explanation": "Fault tolerance — Continue functioning despite component failure."
+      },
+      {
+        "id": "d",
+        "text": "Refactor",
+        "explanation": "Refactor — Redesign an application to exploit cloud capabilities."
+      }
+    ],
+    "correctAnswers": [
+      "b"
+    ],
+    "explanation": "Cost optimization — Deliver business value while minimizing unnecessary expense",
+    "examTip": "Focus on the required outcome: Remove idle resources.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-023",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "sustainability",
+    "scenarioGroupId": "sustainability-0",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A company needs to improve resource utilization and reduce waste. Which option best meets this requirement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "PaaS",
+        "explanation": "PaaS — Use a managed application platform."
+      },
+      {
+        "id": "b",
+        "text": "Sustainability",
+        "explanation": "Sustainability — Minimize environmental impact of workloads."
+      },
+      {
+        "id": "c",
+        "text": "Public cloud",
+        "explanation": "Public cloud — Use infrastructure offered to multiple customers by a cloud provider."
+      },
+      {
+        "id": "d",
+        "text": "Reliability pillar",
+        "explanation": "Reliability pillar — Recover and consistently perform expected functions."
+      }
+    ],
+    "correctAnswers": [
+      "b"
+    ],
+    "explanation": "Sustainability — Minimize environmental impact of workloads",
+    "examTip": "Focus on the required outcome: Improve resource utilization and reduce waste.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-024",
+    "domain": "cloud-concepts",
+    "difficulty": "hard",
+    "conceptId": "aws-cloud-adoption-framework",
+    "scenarioGroupId": "aws-cloud-adoption-framework-0",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A company needs to align business, people, governance, platform, security and operations. Which option best meets this requirement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "AWS Cloud Adoption Framework",
+        "explanation": "AWS Cloud Adoption Framework — Coordinate organizational cloud transformation across six perspectives."
+      },
+      {
+        "id": "b",
+        "text": "Cost optimization",
+        "explanation": "Cost optimization — Deliver business value while minimizing unnecessary expense."
+      },
+      {
+        "id": "c",
+        "text": "Vertical scaling",
+        "explanation": "Vertical scaling — Increase capacity of an individual resource."
+      },
+      {
+        "id": "d",
+        "text": "Rehost",
+        "explanation": "Rehost — Move a workload with minimal changes."
+      }
+    ],
+    "correctAnswers": [
+      "a"
+    ],
+    "explanation": "AWS Cloud Adoption Framework — Coordinate organizational cloud transformation across six perspectives",
+    "examTip": "Focus on the required outcome: Align business, people, governance, platform, security and operations.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-025",
+    "domain": "cloud-concepts",
+    "difficulty": "easy",
+    "conceptId": "rehost",
+    "scenarioGroupId": "rehost-0",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A company needs to lift and shift a server to EC2. Which option best meets this requirement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "CapEx",
+        "explanation": "CapEx — Upfront investment in long-lived assets."
+      },
+      {
+        "id": "b",
+        "text": "Rehost",
+        "explanation": "Rehost — Move a workload with minimal changes."
+      },
+      {
+        "id": "c",
+        "text": "SaaS",
+        "explanation": "SaaS — Use a complete provider-managed application."
+      },
+      {
+        "id": "d",
+        "text": "Vertical scaling",
+        "explanation": "Vertical scaling — Increase capacity of an individual resource."
+      }
+    ],
+    "correctAnswers": [
+      "b"
+    ],
+    "explanation": "Rehost — Move a workload with minimal changes",
+    "examTip": "Focus on the required outcome: Lift and shift a server to EC2.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-026",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "replatform",
+    "scenarioGroupId": "replatform-0",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A company needs to move a self-hosted database to a managed database. Which option best meets this requirement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Economies of scale",
+        "explanation": "Economies of scale — Shared provider purchasing power can reduce unit costs."
+      },
+      {
+        "id": "b",
+        "text": "Replatform",
+        "explanation": "Replatform — Make limited optimizations during migration."
+      },
+      {
+        "id": "c",
+        "text": "Repurchase",
+        "explanation": "Repurchase — Replace an application with a different product."
+      },
+      {
+        "id": "d",
+        "text": "AWS Cloud Adoption Framework",
+        "explanation": "AWS Cloud Adoption Framework — Coordinate organizational cloud transformation across six perspectives."
+      }
+    ],
+    "correctAnswers": [
+      "b"
+    ],
+    "explanation": "Replatform — Make limited optimizations during migration",
+    "examTip": "Focus on the required outcome: Move a self-hosted database to a managed database.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-027",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "refactor",
+    "scenarioGroupId": "refactor-0",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A company needs to replace a monolithic architecture with serverless components. Which option best meets this requirement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Performance efficiency",
+        "explanation": "Performance efficiency — Use computing resources efficiently for requirements."
+      },
+      {
+        "id": "b",
+        "text": "CapEx",
+        "explanation": "CapEx — Upfront investment in long-lived assets."
+      },
+      {
+        "id": "c",
+        "text": "Refactor",
+        "explanation": "Refactor — Redesign an application to exploit cloud capabilities."
+      },
+      {
+        "id": "d",
+        "text": "Retire",
+        "explanation": "Retire — Decommission an unnecessary workload."
+      }
+    ],
+    "correctAnswers": [
+      "c"
+    ],
+    "explanation": "Refactor — Redesign an application to exploit cloud capabilities",
+    "examTip": "Focus on the required outcome: Replace a monolithic architecture with serverless components.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-028",
+    "domain": "cloud-concepts",
+    "difficulty": "hard",
+    "conceptId": "retain",
+    "scenarioGroupId": "retain-0",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A company needs to leave a specialized system on premises for now. Which option best meets this requirement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Operational excellence",
+        "explanation": "Operational excellence — Improve operations through monitoring and continuous improvement."
+      },
+      {
+        "id": "b",
+        "text": "Rehost",
+        "explanation": "Rehost — Move a workload with minimal changes."
+      },
+      {
+        "id": "c",
+        "text": "Fault tolerance",
+        "explanation": "Fault tolerance — Continue functioning despite component failure."
+      },
+      {
+        "id": "d",
+        "text": "Retain",
+        "explanation": "Retain — Keep a workload in its current environment."
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": "Retain — Keep a workload in its current environment",
+    "examTip": "Focus on the required outcome: Leave a specialized system on premises for now.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-029",
+    "domain": "cloud-concepts",
+    "difficulty": "easy",
+    "conceptId": "retire",
+    "scenarioGroupId": "retire-0",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A company needs to remove an unused legacy application. Which option best meets this requirement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vertical scaling",
+        "explanation": "Vertical scaling — Increase capacity of an individual resource."
+      },
+      {
+        "id": "b",
+        "text": "Retire",
+        "explanation": "Retire — Decommission an unnecessary workload."
+      },
+      {
+        "id": "c",
+        "text": "Private cloud",
+        "explanation": "Private cloud — Cloud infrastructure dedicated to one organization."
+      },
+      {
+        "id": "d",
+        "text": "Cloud computing",
+        "explanation": "Cloud computing — Access IT resources on demand over a network."
+      }
+    ],
+    "correctAnswers": [
+      "b"
+    ],
+    "explanation": "Retire — Decommission an unnecessary workload",
+    "examTip": "Focus on the required outcome: Remove an unused legacy application.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-030",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "repurchase",
+    "scenarioGroupId": "repurchase-0",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A company needs to move a local CRM to a SaaS offering. Which option best meets this requirement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Agility",
+        "explanation": "Agility — Deliver and experiment quickly through rapid provisioning."
+      },
+      {
+        "id": "b",
+        "text": "Elasticity",
+        "explanation": "Elasticity — Adjust capacity automatically as demand rises and falls."
+      },
+      {
+        "id": "c",
+        "text": "Retire",
+        "explanation": "Retire — Decommission an unnecessary workload."
+      },
+      {
+        "id": "d",
+        "text": "Repurchase",
+        "explanation": "Repurchase — Replace an application with a different product."
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": "Repurchase — Replace an application with a different product",
+    "examTip": "Focus on the required outcome: Move a local CRM to a SaaS offering.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-031",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "relocate",
+    "scenarioGroupId": "relocate-0",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A company needs to transfer a virtualization environment as a whole. Which option best meets this requirement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Horizontal scaling",
+        "explanation": "Horizontal scaling — Increase capacity by adding more resources."
+      },
+      {
+        "id": "b",
+        "text": "Rehost",
+        "explanation": "Rehost — Move a workload with minimal changes."
+      },
+      {
+        "id": "c",
+        "text": "Relocate",
+        "explanation": "Relocate — Move infrastructure without redesigning applications."
+      },
+      {
+        "id": "d",
+        "text": "Refactor",
+        "explanation": "Refactor — Redesign an application to exploit cloud capabilities."
+      }
+    ],
+    "correctAnswers": [
+      "c"
+    ],
+    "explanation": "Relocate — Move infrastructure without redesigning applications",
+    "examTip": "Focus on the required outcome: Transfer a virtualization environment as a whole.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-032",
+    "domain": "cloud-concepts",
+    "difficulty": "hard",
+    "conceptId": "cloud-computing",
+    "scenarioGroupId": "cloud-computing-1",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which statement best describes Cloud computing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Protect information systems and assets",
+        "explanation": "Security pillar — Protect information systems and assets."
+      },
+      {
+        "id": "b",
+        "text": "Restore workloads following a disruptive event",
+        "explanation": "Disaster recovery — Restore workloads following a disruptive event."
+      },
+      {
+        "id": "c",
+        "text": "Access IT resources on demand over a network",
+        "explanation": "Cloud computing — Access IT resources on demand over a network."
+      },
+      {
+        "id": "d",
+        "text": "Upfront investment in long-lived assets",
+        "explanation": "CapEx — Upfront investment in long-lived assets."
+      }
+    ],
+    "correctAnswers": [
+      "c"
+    ],
+    "explanation": "Cloud computing — Access IT resources on demand over a network",
+    "examTip": "Focus on the required outcome: Provision computing without purchasing physical servers.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-033",
+    "domain": "cloud-concepts",
+    "difficulty": "easy",
+    "conceptId": "elasticity",
+    "scenarioGroupId": "elasticity-1",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which statement best describes Elasticity?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Adjust capacity automatically as demand rises and falls",
+        "explanation": "Elasticity — Adjust capacity automatically as demand rises and falls."
+      },
+      {
+        "id": "b",
+        "text": "Use a complete provider-managed application",
+        "explanation": "SaaS — Use a complete provider-managed application."
+      },
+      {
+        "id": "c",
+        "text": "Coordinate organizational cloud transformation across six perspectives",
+        "explanation": "AWS Cloud Adoption Framework — Coordinate organizational cloud transformation across six perspectives."
+      },
+      {
+        "id": "d",
+        "text": "Ongoing operating expenditure",
+        "explanation": "OpEx — Ongoing operating expenditure."
+      }
+    ],
+    "correctAnswers": [
+      "a"
+    ],
+    "explanation": "Elasticity — Adjust capacity automatically as demand rises and falls",
+    "examTip": "Focus on the required outcome: Release unused resources after a traffic spike.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-034",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "horizontal-scaling",
+    "scenarioGroupId": "horizontal-scaling-1",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which statement best describes Horizontal scaling?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reduce downtime through redundant deployment",
+        "explanation": "High availability — Reduce downtime through redundant deployment."
+      },
+      {
+        "id": "b",
+        "text": "Increase capacity of an individual resource",
+        "explanation": "Vertical scaling — Increase capacity of an individual resource."
+      },
+      {
+        "id": "c",
+        "text": "Increase capacity by adding more resources",
+        "explanation": "Horizontal scaling — Increase capacity by adding more resources."
+      },
+      {
+        "id": "d",
+        "text": "Shared provider purchasing power can reduce unit costs",
+        "explanation": "Economies of scale — Shared provider purchasing power can reduce unit costs."
+      }
+    ],
+    "correctAnswers": [
+      "c"
+    ],
+    "explanation": "Horizontal scaling — Increase capacity by adding more resources",
+    "examTip": "Focus on the required outcome: Add servers behind a load balancer.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-035",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "vertical-scaling",
+    "scenarioGroupId": "vertical-scaling-1",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which statement best describes Vertical scaling?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Recover and consistently perform expected functions",
+        "explanation": "Reliability pillar — Recover and consistently perform expected functions."
+      },
+      {
+        "id": "b",
+        "text": "Access IT resources on demand over a network",
+        "explanation": "Cloud computing — Access IT resources on demand over a network."
+      },
+      {
+        "id": "c",
+        "text": "Shared provider purchasing power can reduce unit costs",
+        "explanation": "Economies of scale — Shared provider purchasing power can reduce unit costs."
+      },
+      {
+        "id": "d",
+        "text": "Increase capacity of an individual resource",
+        "explanation": "Vertical scaling — Increase capacity of an individual resource."
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": "Vertical scaling — Increase capacity of an individual resource",
+    "examTip": "Focus on the required outcome: Resize a virtual machine to more memory.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-036",
+    "domain": "cloud-concepts",
+    "difficulty": "hard",
+    "conceptId": "high-availability",
+    "scenarioGroupId": "high-availability-1",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which statement best describes High availability?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Increase capacity by adding more resources",
+        "explanation": "Horizontal scaling — Increase capacity by adding more resources."
+      },
+      {
+        "id": "b",
+        "text": "Replace an application with a different product",
+        "explanation": "Repurchase — Replace an application with a different product."
+      },
+      {
+        "id": "c",
+        "text": "Shared provider purchasing power can reduce unit costs",
+        "explanation": "Economies of scale — Shared provider purchasing power can reduce unit costs."
+      },
+      {
+        "id": "d",
+        "text": "Reduce downtime through redundant deployment",
+        "explanation": "High availability — Reduce downtime through redundant deployment."
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": "High availability — Reduce downtime through redundant deployment",
+    "examTip": "Focus on the required outcome: Use multiple Availability Zones to survive an outage.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-037",
+    "domain": "cloud-concepts",
+    "difficulty": "easy",
+    "conceptId": "fault-tolerance",
+    "scenarioGroupId": "fault-tolerance-1",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which statement best describes Fault tolerance?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Improve operations through monitoring and continuous improvement",
+        "explanation": "Operational excellence — Improve operations through monitoring and continuous improvement."
+      },
+      {
+        "id": "b",
+        "text": "Shared provider purchasing power can reduce unit costs",
+        "explanation": "Economies of scale — Shared provider purchasing power can reduce unit costs."
+      },
+      {
+        "id": "c",
+        "text": "Continue functioning despite component failure",
+        "explanation": "Fault tolerance — Continue functioning despite component failure."
+      },
+      {
+        "id": "d",
+        "text": "Upfront investment in long-lived assets",
+        "explanation": "CapEx — Upfront investment in long-lived assets."
+      }
+    ],
+    "correctAnswers": [
+      "c"
+    ],
+    "explanation": "Fault tolerance — Continue functioning despite component failure",
+    "examTip": "Focus on the required outcome: Use redundant components to prevent interruption.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-038",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "disaster-recovery",
+    "scenarioGroupId": "disaster-recovery-1",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which statement best describes Disaster recovery?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Move infrastructure without redesigning applications",
+        "explanation": "Relocate — Move infrastructure without redesigning applications."
+      },
+      {
+        "id": "b",
+        "text": "Move a workload with minimal changes",
+        "explanation": "Rehost — Move a workload with minimal changes."
+      },
+      {
+        "id": "c",
+        "text": "Restore workloads following a disruptive event",
+        "explanation": "Disaster recovery — Restore workloads following a disruptive event."
+      },
+      {
+        "id": "d",
+        "text": "Replace an application with a different product",
+        "explanation": "Repurchase — Replace an application with a different product."
+      }
+    ],
+    "correctAnswers": [
+      "c"
+    ],
+    "explanation": "Disaster recovery — Restore workloads following a disruptive event",
+    "examTip": "Focus on the required outcome: Recover from backups in another Region.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-039",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "agility",
+    "scenarioGroupId": "agility-1",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which statement best describes Agility?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Use infrastructure offered to multiple customers by a cloud provider",
+        "explanation": "Public cloud — Use infrastructure offered to multiple customers by a cloud provider."
+      },
+      {
+        "id": "b",
+        "text": "Redesign an application to exploit cloud capabilities",
+        "explanation": "Refactor — Redesign an application to exploit cloud capabilities."
+      },
+      {
+        "id": "c",
+        "text": "Restore workloads following a disruptive event",
+        "explanation": "Disaster recovery — Restore workloads following a disruptive event."
+      },
+      {
+        "id": "d",
+        "text": "Deliver and experiment quickly through rapid provisioning",
+        "explanation": "Agility — Deliver and experiment quickly through rapid provisioning."
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": "Agility — Deliver and experiment quickly through rapid provisioning",
+    "examTip": "Focus on the required outcome: Create a test environment in minutes.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-040",
+    "domain": "cloud-concepts",
+    "difficulty": "hard",
+    "conceptId": "economies-of-scale",
+    "scenarioGroupId": "economies-of-scale-1",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which statement best describes Economies of scale?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Use a managed application platform",
+        "explanation": "PaaS — Use a managed application platform."
+      },
+      {
+        "id": "b",
+        "text": "Cloud infrastructure dedicated to one organization",
+        "explanation": "Private cloud — Cloud infrastructure dedicated to one organization."
+      },
+      {
+        "id": "c",
+        "text": "Use infrastructure offered to multiple customers by a cloud provider",
+        "explanation": "Public cloud — Use infrastructure offered to multiple customers by a cloud provider."
+      },
+      {
+        "id": "d",
+        "text": "Shared provider purchasing power can reduce unit costs",
+        "explanation": "Economies of scale — Shared provider purchasing power can reduce unit costs."
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": "Economies of scale — Shared provider purchasing power can reduce unit costs",
+    "examTip": "Focus on the required outcome: Benefit from provider-wide infrastructure efficiency.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-041",
+    "domain": "cloud-concepts",
+    "difficulty": "easy",
+    "conceptId": "capex",
+    "scenarioGroupId": "capex-1",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which statement best describes CapEx?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Adjust capacity automatically as demand rises and falls",
+        "explanation": "Elasticity — Adjust capacity automatically as demand rises and falls."
+      },
+      {
+        "id": "b",
+        "text": "Move a workload with minimal changes",
+        "explanation": "Rehost — Move a workload with minimal changes."
+      },
+      {
+        "id": "c",
+        "text": "Upfront investment in long-lived assets",
+        "explanation": "CapEx — Upfront investment in long-lived assets."
+      },
+      {
+        "id": "d",
+        "text": "Use a complete provider-managed application",
+        "explanation": "SaaS — Use a complete provider-managed application."
+      }
+    ],
+    "correctAnswers": [
+      "c"
+    ],
+    "explanation": "CapEx — Upfront investment in long-lived assets",
+    "examTip": "Focus on the required outcome: Purchase physical servers for a data center.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-042",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "opex",
+    "scenarioGroupId": "opex-1",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which statement best describes OpEx?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Protect information systems and assets",
+        "explanation": "Security pillar — Protect information systems and assets."
+      },
+      {
+        "id": "b",
+        "text": "Ongoing operating expenditure",
+        "explanation": "OpEx — Ongoing operating expenditure."
+      },
+      {
+        "id": "c",
+        "text": "Cloud infrastructure dedicated to one organization",
+        "explanation": "Private cloud — Cloud infrastructure dedicated to one organization."
+      },
+      {
+        "id": "d",
+        "text": "Restore workloads following a disruptive event",
+        "explanation": "Disaster recovery — Restore workloads following a disruptive event."
+      }
+    ],
+    "correctAnswers": [
+      "b"
+    ],
+    "explanation": "OpEx — Ongoing operating expenditure",
+    "examTip": "Focus on the required outcome: Pay recurring cloud consumption charges.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-043",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "iaas",
+    "scenarioGroupId": "iaas-1",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which statement best describes IaaS?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cloud infrastructure dedicated to one organization",
+        "explanation": "Private cloud — Cloud infrastructure dedicated to one organization."
+      },
+      {
+        "id": "b",
+        "text": "Deliver and experiment quickly through rapid provisioning",
+        "explanation": "Agility — Deliver and experiment quickly through rapid provisioning."
+      },
+      {
+        "id": "c",
+        "text": "Shared provider purchasing power can reduce unit costs",
+        "explanation": "Economies of scale — Shared provider purchasing power can reduce unit costs."
+      },
+      {
+        "id": "d",
+        "text": "Rent infrastructure while controlling operating systems and applications",
+        "explanation": "IaaS — Rent infrastructure while controlling operating systems and applications."
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": "IaaS — Rent infrastructure while controlling operating systems and applications",
+    "examTip": "Focus on the required outcome: Run a customized virtual machine.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-044",
+    "domain": "cloud-concepts",
+    "difficulty": "hard",
+    "conceptId": "paas",
+    "scenarioGroupId": "paas-1",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which statement best describes PaaS?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Adjust capacity automatically as demand rises and falls",
+        "explanation": "Elasticity — Adjust capacity automatically as demand rises and falls."
+      },
+      {
+        "id": "b",
+        "text": "Deliver business value while minimizing unnecessary expense",
+        "explanation": "Cost optimization — Deliver business value while minimizing unnecessary expense."
+      },
+      {
+        "id": "c",
+        "text": "Protect information systems and assets",
+        "explanation": "Security pillar — Protect information systems and assets."
+      },
+      {
+        "id": "d",
+        "text": "Use a managed application platform",
+        "explanation": "PaaS — Use a managed application platform."
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": "PaaS — Use a managed application platform",
+    "examTip": "Focus on the required outcome: Deploy code without assembling underlying infrastructure.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-045",
+    "domain": "cloud-concepts",
+    "difficulty": "easy",
+    "conceptId": "saas",
+    "scenarioGroupId": "saas-1",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which statement best describes SaaS?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Use infrastructure offered to multiple customers by a cloud provider",
+        "explanation": "Public cloud — Use infrastructure offered to multiple customers by a cloud provider."
+      },
+      {
+        "id": "b",
+        "text": "Continue functioning despite component failure",
+        "explanation": "Fault tolerance — Continue functioning despite component failure."
+      },
+      {
+        "id": "c",
+        "text": "Use a complete provider-managed application",
+        "explanation": "SaaS — Use a complete provider-managed application."
+      },
+      {
+        "id": "d",
+        "text": "Combine cloud and on-premises environments",
+        "explanation": "Hybrid cloud — Combine cloud and on-premises environments."
+      }
+    ],
+    "correctAnswers": [
+      "c"
+    ],
+    "explanation": "SaaS — Use a complete provider-managed application",
+    "examTip": "Focus on the required outcome: Access hosted email through a browser.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-046",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "public-cloud",
+    "scenarioGroupId": "public-cloud-1",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which statement best describes Public cloud?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Adjust capacity automatically as demand rises and falls",
+        "explanation": "Elasticity — Adjust capacity automatically as demand rises and falls."
+      },
+      {
+        "id": "b",
+        "text": "Replace an application with a different product",
+        "explanation": "Repurchase — Replace an application with a different product."
+      },
+      {
+        "id": "c",
+        "text": "Use infrastructure offered to multiple customers by a cloud provider",
+        "explanation": "Public cloud — Use infrastructure offered to multiple customers by a cloud provider."
+      },
+      {
+        "id": "d",
+        "text": "Continue functioning despite component failure",
+        "explanation": "Fault tolerance — Continue functioning despite component failure."
+      }
+    ],
+    "correctAnswers": [
+      "c"
+    ],
+    "explanation": "Public cloud — Use infrastructure offered to multiple customers by a cloud provider",
+    "examTip": "Focus on the required outcome: Deploy an application in AWS.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-047",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "private-cloud",
+    "scenarioGroupId": "private-cloud-1",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which statement best describes Private cloud?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cloud infrastructure dedicated to one organization",
+        "explanation": "Private cloud — Cloud infrastructure dedicated to one organization."
+      },
+      {
+        "id": "b",
+        "text": "Move infrastructure without redesigning applications",
+        "explanation": "Relocate — Move infrastructure without redesigning applications."
+      },
+      {
+        "id": "c",
+        "text": "Shared provider purchasing power can reduce unit costs",
+        "explanation": "Economies of scale — Shared provider purchasing power can reduce unit costs."
+      },
+      {
+        "id": "d",
+        "text": "Redesign an application to exploit cloud capabilities",
+        "explanation": "Refactor — Redesign an application to exploit cloud capabilities."
+      }
+    ],
+    "correctAnswers": [
+      "a"
+    ],
+    "explanation": "Private cloud — Cloud infrastructure dedicated to one organization",
+    "examTip": "Focus on the required outcome: Operate a private cloud for internal workloads.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-048",
+    "domain": "cloud-concepts",
+    "difficulty": "hard",
+    "conceptId": "hybrid-cloud",
+    "scenarioGroupId": "hybrid-cloud-1",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which statement best describes Hybrid cloud?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Coordinate organizational cloud transformation across six perspectives",
+        "explanation": "AWS Cloud Adoption Framework — Coordinate organizational cloud transformation across six perspectives."
+      },
+      {
+        "id": "b",
+        "text": "Move a workload with minimal changes",
+        "explanation": "Rehost — Move a workload with minimal changes."
+      },
+      {
+        "id": "c",
+        "text": "Combine cloud and on-premises environments",
+        "explanation": "Hybrid cloud — Combine cloud and on-premises environments."
+      },
+      {
+        "id": "d",
+        "text": "Redesign an application to exploit cloud capabilities",
+        "explanation": "Refactor — Redesign an application to exploit cloud capabilities."
+      }
+    ],
+    "correctAnswers": [
+      "c"
+    ],
+    "explanation": "Hybrid cloud — Combine cloud and on-premises environments",
+    "examTip": "Focus on the required outcome: Keep a local application connected to cloud storage.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-049",
+    "domain": "cloud-concepts",
+    "difficulty": "easy",
+    "conceptId": "operational-excellence",
+    "scenarioGroupId": "operational-excellence-1",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which statement best describes Operational excellence?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Adjust capacity automatically as demand rises and falls",
+        "explanation": "Elasticity — Adjust capacity automatically as demand rises and falls."
+      },
+      {
+        "id": "b",
+        "text": "Upfront investment in long-lived assets",
+        "explanation": "CapEx — Upfront investment in long-lived assets."
+      },
+      {
+        "id": "c",
+        "text": "Restore workloads following a disruptive event",
+        "explanation": "Disaster recovery — Restore workloads following a disruptive event."
+      },
+      {
+        "id": "d",
+        "text": "Improve operations through monitoring and continuous improvement",
+        "explanation": "Operational excellence — Improve operations through monitoring and continuous improvement."
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": "Operational excellence — Improve operations through monitoring and continuous improvement",
+    "examTip": "Focus on the required outcome: Automate repeatable deployment procedures.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-050",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "security-pillar",
+    "scenarioGroupId": "security-pillar-1",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which statement best describes Security pillar?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cloud infrastructure dedicated to one organization",
+        "explanation": "Private cloud — Cloud infrastructure dedicated to one organization."
+      },
+      {
+        "id": "b",
+        "text": "Recover and consistently perform expected functions",
+        "explanation": "Reliability pillar — Recover and consistently perform expected functions."
+      },
+      {
+        "id": "c",
+        "text": "Protect information systems and assets",
+        "explanation": "Security pillar — Protect information systems and assets."
+      },
+      {
+        "id": "d",
+        "text": "Adjust capacity automatically as demand rises and falls",
+        "explanation": "Elasticity — Adjust capacity automatically as demand rises and falls."
+      }
+    ],
+    "correctAnswers": [
+      "c"
+    ],
+    "explanation": "Security pillar — Protect information systems and assets",
+    "examTip": "Focus on the required outcome: Apply identity controls and data protection.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-051",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "reliability-pillar",
+    "scenarioGroupId": "reliability-pillar-1",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which statement best describes Reliability pillar?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Decommission an unnecessary workload",
+        "explanation": "Retire — Decommission an unnecessary workload."
+      },
+      {
+        "id": "b",
+        "text": "Increase capacity by adding more resources",
+        "explanation": "Horizontal scaling — Increase capacity by adding more resources."
+      },
+      {
+        "id": "c",
+        "text": "Continue functioning despite component failure",
+        "explanation": "Fault tolerance — Continue functioning despite component failure."
+      },
+      {
+        "id": "d",
+        "text": "Recover and consistently perform expected functions",
+        "explanation": "Reliability pillar — Recover and consistently perform expected functions."
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": "Reliability pillar — Recover and consistently perform expected functions",
+    "examTip": "Focus on the required outcome: Test recovery from failed components.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-052",
+    "domain": "cloud-concepts",
+    "difficulty": "hard",
+    "conceptId": "performance-efficiency",
+    "scenarioGroupId": "performance-efficiency-1",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which statement best describes Performance efficiency?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Replace an application with a different product",
+        "explanation": "Repurchase — Replace an application with a different product."
+      },
+      {
+        "id": "b",
+        "text": "Use computing resources efficiently for requirements",
+        "explanation": "Performance efficiency — Use computing resources efficiently for requirements."
+      },
+      {
+        "id": "c",
+        "text": "Increase capacity of an individual resource",
+        "explanation": "Vertical scaling — Increase capacity of an individual resource."
+      },
+      {
+        "id": "d",
+        "text": "Use a managed application platform",
+        "explanation": "PaaS — Use a managed application platform."
+      }
+    ],
+    "correctAnswers": [
+      "b"
+    ],
+    "explanation": "Performance efficiency — Use computing resources efficiently for requirements",
+    "examTip": "Focus on the required outcome: Select an appropriate processor and instance type.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-053",
+    "domain": "cloud-concepts",
+    "difficulty": "easy",
+    "conceptId": "cost-optimization",
+    "scenarioGroupId": "cost-optimization-1",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which statement best describes Cost optimization?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Use a complete provider-managed application",
+        "explanation": "SaaS — Use a complete provider-managed application."
+      },
+      {
+        "id": "b",
+        "text": "Deliver business value while minimizing unnecessary expense",
+        "explanation": "Cost optimization — Deliver business value while minimizing unnecessary expense."
+      },
+      {
+        "id": "c",
+        "text": "Recover and consistently perform expected functions",
+        "explanation": "Reliability pillar — Recover and consistently perform expected functions."
+      },
+      {
+        "id": "d",
+        "text": "Increase capacity by adding more resources",
+        "explanation": "Horizontal scaling — Increase capacity by adding more resources."
+      }
+    ],
+    "correctAnswers": [
+      "b"
+    ],
+    "explanation": "Cost optimization — Deliver business value while minimizing unnecessary expense",
+    "examTip": "Focus on the required outcome: Remove idle resources.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-054",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "sustainability",
+    "scenarioGroupId": "sustainability-1",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which statement best describes Sustainability?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Minimize environmental impact of workloads",
+        "explanation": "Sustainability — Minimize environmental impact of workloads."
+      },
+      {
+        "id": "b",
+        "text": "Coordinate organizational cloud transformation across six perspectives",
+        "explanation": "AWS Cloud Adoption Framework — Coordinate organizational cloud transformation across six perspectives."
+      },
+      {
+        "id": "c",
+        "text": "Ongoing operating expenditure",
+        "explanation": "OpEx — Ongoing operating expenditure."
+      },
+      {
+        "id": "d",
+        "text": "Deliver business value while minimizing unnecessary expense",
+        "explanation": "Cost optimization — Deliver business value while minimizing unnecessary expense."
+      }
+    ],
+    "correctAnswers": [
+      "a"
+    ],
+    "explanation": "Sustainability — Minimize environmental impact of workloads",
+    "examTip": "Focus on the required outcome: Improve resource utilization and reduce waste.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-055",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "aws-cloud-adoption-framework",
+    "scenarioGroupId": "aws-cloud-adoption-framework-1",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which statement best describes AWS Cloud Adoption Framework?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Coordinate organizational cloud transformation across six perspectives",
+        "explanation": "AWS Cloud Adoption Framework — Coordinate organizational cloud transformation across six perspectives."
+      },
+      {
+        "id": "b",
+        "text": "Use computing resources efficiently for requirements",
+        "explanation": "Performance efficiency — Use computing resources efficiently for requirements."
+      },
+      {
+        "id": "c",
+        "text": "Reduce downtime through redundant deployment",
+        "explanation": "High availability — Reduce downtime through redundant deployment."
+      },
+      {
+        "id": "d",
+        "text": "Deliver business value while minimizing unnecessary expense",
+        "explanation": "Cost optimization — Deliver business value while minimizing unnecessary expense."
+      }
+    ],
+    "correctAnswers": [
+      "a"
+    ],
+    "explanation": "AWS Cloud Adoption Framework — Coordinate organizational cloud transformation across six perspectives",
+    "examTip": "Focus on the required outcome: Align business, people, governance, platform, security and operations.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-056",
+    "domain": "cloud-concepts",
+    "difficulty": "hard",
+    "conceptId": "rehost",
+    "scenarioGroupId": "rehost-1",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which statement best describes Rehost?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Make limited optimizations during migration",
+        "explanation": "Replatform — Make limited optimizations during migration."
+      },
+      {
+        "id": "b",
+        "text": "Increase capacity by adding more resources",
+        "explanation": "Horizontal scaling — Increase capacity by adding more resources."
+      },
+      {
+        "id": "c",
+        "text": "Move infrastructure without redesigning applications",
+        "explanation": "Relocate — Move infrastructure without redesigning applications."
+      },
+      {
+        "id": "d",
+        "text": "Move a workload with minimal changes",
+        "explanation": "Rehost — Move a workload with minimal changes."
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": "Rehost — Move a workload with minimal changes",
+    "examTip": "Focus on the required outcome: Lift and shift a server to EC2.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-057",
+    "domain": "cloud-concepts",
+    "difficulty": "easy",
+    "conceptId": "replatform",
+    "scenarioGroupId": "replatform-1",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which statement best describes Replatform?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Restore workloads following a disruptive event",
+        "explanation": "Disaster recovery — Restore workloads following a disruptive event."
+      },
+      {
+        "id": "b",
+        "text": "Increase capacity by adding more resources",
+        "explanation": "Horizontal scaling — Increase capacity by adding more resources."
+      },
+      {
+        "id": "c",
+        "text": "Make limited optimizations during migration",
+        "explanation": "Replatform — Make limited optimizations during migration."
+      },
+      {
+        "id": "d",
+        "text": "Improve operations through monitoring and continuous improvement",
+        "explanation": "Operational excellence — Improve operations through monitoring and continuous improvement."
+      }
+    ],
+    "correctAnswers": [
+      "c"
+    ],
+    "explanation": "Replatform — Make limited optimizations during migration",
+    "examTip": "Focus on the required outcome: Move a self-hosted database to a managed database.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-058",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "refactor",
+    "scenarioGroupId": "refactor-1",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which statement best describes Refactor?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Deliver and experiment quickly through rapid provisioning",
+        "explanation": "Agility — Deliver and experiment quickly through rapid provisioning."
+      },
+      {
+        "id": "b",
+        "text": "Redesign an application to exploit cloud capabilities",
+        "explanation": "Refactor — Redesign an application to exploit cloud capabilities."
+      },
+      {
+        "id": "c",
+        "text": "Replace an application with a different product",
+        "explanation": "Repurchase — Replace an application with a different product."
+      },
+      {
+        "id": "d",
+        "text": "Increase capacity by adding more resources",
+        "explanation": "Horizontal scaling — Increase capacity by adding more resources."
+      }
+    ],
+    "correctAnswers": [
+      "b"
+    ],
+    "explanation": "Refactor — Redesign an application to exploit cloud capabilities",
+    "examTip": "Focus on the required outcome: Replace a monolithic architecture with serverless components.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-059",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "retain",
+    "scenarioGroupId": "retain-1",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which statement best describes Retain?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Use infrastructure offered to multiple customers by a cloud provider",
+        "explanation": "Public cloud — Use infrastructure offered to multiple customers by a cloud provider."
+      },
+      {
+        "id": "b",
+        "text": "Keep a workload in its current environment",
+        "explanation": "Retain — Keep a workload in its current environment."
+      },
+      {
+        "id": "c",
+        "text": "Improve operations through monitoring and continuous improvement",
+        "explanation": "Operational excellence — Improve operations through monitoring and continuous improvement."
+      },
+      {
+        "id": "d",
+        "text": "Redesign an application to exploit cloud capabilities",
+        "explanation": "Refactor — Redesign an application to exploit cloud capabilities."
+      }
+    ],
+    "correctAnswers": [
+      "b"
+    ],
+    "explanation": "Retain — Keep a workload in its current environment",
+    "examTip": "Focus on the required outcome: Leave a specialized system on premises for now.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-060",
+    "domain": "cloud-concepts",
+    "difficulty": "hard",
+    "conceptId": "retire",
+    "scenarioGroupId": "retire-1",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which statement best describes Retire?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Deliver business value while minimizing unnecessary expense",
+        "explanation": "Cost optimization — Deliver business value while minimizing unnecessary expense."
+      },
+      {
+        "id": "b",
+        "text": "Decommission an unnecessary workload",
+        "explanation": "Retire — Decommission an unnecessary workload."
+      },
+      {
+        "id": "c",
+        "text": "Improve operations through monitoring and continuous improvement",
+        "explanation": "Operational excellence — Improve operations through monitoring and continuous improvement."
+      },
+      {
+        "id": "d",
+        "text": "Redesign an application to exploit cloud capabilities",
+        "explanation": "Refactor — Redesign an application to exploit cloud capabilities."
+      }
+    ],
+    "correctAnswers": [
+      "b"
+    ],
+    "explanation": "Retire — Decommission an unnecessary workload",
+    "examTip": "Focus on the required outcome: Remove an unused legacy application.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-061",
+    "domain": "cloud-concepts",
+    "difficulty": "easy",
+    "conceptId": "repurchase",
+    "scenarioGroupId": "repurchase-1",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which statement best describes Repurchase?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Decommission an unnecessary workload",
+        "explanation": "Retire — Decommission an unnecessary workload."
+      },
+      {
+        "id": "b",
+        "text": "Reduce downtime through redundant deployment",
+        "explanation": "High availability — Reduce downtime through redundant deployment."
+      },
+      {
+        "id": "c",
+        "text": "Shared provider purchasing power can reduce unit costs",
+        "explanation": "Economies of scale — Shared provider purchasing power can reduce unit costs."
+      },
+      {
+        "id": "d",
+        "text": "Replace an application with a different product",
+        "explanation": "Repurchase — Replace an application with a different product."
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": "Repurchase — Replace an application with a different product",
+    "examTip": "Focus on the required outcome: Move a local CRM to a SaaS offering.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-062",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "relocate",
+    "scenarioGroupId": "relocate-1",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which statement best describes Relocate?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Move infrastructure without redesigning applications",
+        "explanation": "Relocate — Move infrastructure without redesigning applications."
+      },
+      {
+        "id": "b",
+        "text": "Recover and consistently perform expected functions",
+        "explanation": "Reliability pillar — Recover and consistently perform expected functions."
+      },
+      {
+        "id": "c",
+        "text": "Upfront investment in long-lived assets",
+        "explanation": "CapEx — Upfront investment in long-lived assets."
+      },
+      {
+        "id": "d",
+        "text": "Shared provider purchasing power can reduce unit costs",
+        "explanation": "Economies of scale — Shared provider purchasing power can reduce unit costs."
+      }
+    ],
+    "correctAnswers": [
+      "a"
+    ],
+    "explanation": "Relocate — Move infrastructure without redesigning applications",
+    "examTip": "Focus on the required outcome: Transfer a virtualization environment as a whole.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-063",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "cloud-computing",
+    "scenarioGroupId": "cloud-computing-2",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which use case is most appropriate for Cloud computing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Provision computing without purchasing physical servers",
+        "explanation": "Cloud computing — Access IT resources on demand over a network."
+      },
+      {
+        "id": "b",
+        "text": "Create a test environment in minutes",
+        "explanation": "Agility — Deliver and experiment quickly through rapid provisioning."
+      },
+      {
+        "id": "c",
+        "text": "Remove idle resources",
+        "explanation": "Cost optimization — Deliver business value while minimizing unnecessary expense."
+      },
+      {
+        "id": "d",
+        "text": "Improve resource utilization and reduce waste",
+        "explanation": "Sustainability — Minimize environmental impact of workloads."
+      }
+    ],
+    "correctAnswers": [
+      "a"
+    ],
+    "explanation": "Cloud computing — Access IT resources on demand over a network",
+    "examTip": "Focus on the required outcome: Provision computing without purchasing physical servers.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-064",
+    "domain": "cloud-concepts",
+    "difficulty": "hard",
+    "conceptId": "elasticity",
+    "scenarioGroupId": "elasticity-2",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which use case is most appropriate for Elasticity?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Move a local CRM to a SaaS offering",
+        "explanation": "Repurchase — Replace an application with a different product."
+      },
+      {
+        "id": "b",
+        "text": "Purchase physical servers for a data center",
+        "explanation": "CapEx — Upfront investment in long-lived assets."
+      },
+      {
+        "id": "c",
+        "text": "Transfer a virtualization environment as a whole",
+        "explanation": "Relocate — Move infrastructure without redesigning applications."
+      },
+      {
+        "id": "d",
+        "text": "Release unused resources after a traffic spike",
+        "explanation": "Elasticity — Adjust capacity automatically as demand rises and falls."
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": "Elasticity — Adjust capacity automatically as demand rises and falls",
+    "examTip": "Focus on the required outcome: Release unused resources after a traffic spike.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-065",
+    "domain": "cloud-concepts",
+    "difficulty": "easy",
+    "conceptId": "horizontal-scaling",
+    "scenarioGroupId": "horizontal-scaling-2",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which use case is most appropriate for Horizontal scaling?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Purchase physical servers for a data center",
+        "explanation": "CapEx — Upfront investment in long-lived assets."
+      },
+      {
+        "id": "b",
+        "text": "Release unused resources after a traffic spike",
+        "explanation": "Elasticity — Adjust capacity automatically as demand rises and falls."
+      },
+      {
+        "id": "c",
+        "text": "Leave a specialized system on premises for now",
+        "explanation": "Retain — Keep a workload in its current environment."
+      },
+      {
+        "id": "d",
+        "text": "Add servers behind a load balancer",
+        "explanation": "Horizontal scaling — Increase capacity by adding more resources."
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": "Horizontal scaling — Increase capacity by adding more resources",
+    "examTip": "Focus on the required outcome: Add servers behind a load balancer.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-066",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "vertical-scaling",
+    "scenarioGroupId": "vertical-scaling-2",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which use case is most appropriate for Vertical scaling?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Resize a virtual machine to more memory",
+        "explanation": "Vertical scaling — Increase capacity of an individual resource."
+      },
+      {
+        "id": "b",
+        "text": "Remove idle resources",
+        "explanation": "Cost optimization — Deliver business value while minimizing unnecessary expense."
+      },
+      {
+        "id": "c",
+        "text": "Purchase physical servers for a data center",
+        "explanation": "CapEx — Upfront investment in long-lived assets."
+      },
+      {
+        "id": "d",
+        "text": "Recover from backups in another Region",
+        "explanation": "Disaster recovery — Restore workloads following a disruptive event."
+      }
+    ],
+    "correctAnswers": [
+      "a"
+    ],
+    "explanation": "Vertical scaling — Increase capacity of an individual resource",
+    "examTip": "Focus on the required outcome: Resize a virtual machine to more memory.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-067",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "high-availability",
+    "scenarioGroupId": "high-availability-2",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which use case is most appropriate for High availability?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Apply identity controls and data protection",
+        "explanation": "Security pillar — Protect information systems and assets."
+      },
+      {
+        "id": "b",
+        "text": "Resize a virtual machine to more memory",
+        "explanation": "Vertical scaling — Increase capacity of an individual resource."
+      },
+      {
+        "id": "c",
+        "text": "Provision computing without purchasing physical servers",
+        "explanation": "Cloud computing — Access IT resources on demand over a network."
+      },
+      {
+        "id": "d",
+        "text": "Use multiple Availability Zones to survive an outage",
+        "explanation": "High availability — Reduce downtime through redundant deployment."
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": "High availability — Reduce downtime through redundant deployment",
+    "examTip": "Focus on the required outcome: Use multiple Availability Zones to survive an outage.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-068",
+    "domain": "cloud-concepts",
+    "difficulty": "hard",
+    "conceptId": "fault-tolerance",
+    "scenarioGroupId": "fault-tolerance-2",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which use case is most appropriate for Fault tolerance?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Apply identity controls and data protection",
+        "explanation": "Security pillar — Protect information systems and assets."
+      },
+      {
+        "id": "b",
+        "text": "Use redundant components to prevent interruption",
+        "explanation": "Fault tolerance — Continue functioning despite component failure."
+      },
+      {
+        "id": "c",
+        "text": "Leave a specialized system on premises for now",
+        "explanation": "Retain — Keep a workload in its current environment."
+      },
+      {
+        "id": "d",
+        "text": "Release unused resources after a traffic spike",
+        "explanation": "Elasticity — Adjust capacity automatically as demand rises and falls."
+      }
+    ],
+    "correctAnswers": [
+      "b"
+    ],
+    "explanation": "Fault tolerance — Continue functioning despite component failure",
+    "examTip": "Focus on the required outcome: Use redundant components to prevent interruption.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-069",
+    "domain": "cloud-concepts",
+    "difficulty": "easy",
+    "conceptId": "disaster-recovery",
+    "scenarioGroupId": "disaster-recovery-2",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which use case is most appropriate for Disaster recovery?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Release unused resources after a traffic spike",
+        "explanation": "Elasticity — Adjust capacity automatically as demand rises and falls."
+      },
+      {
+        "id": "b",
+        "text": "Recover from backups in another Region",
+        "explanation": "Disaster recovery — Restore workloads following a disruptive event."
+      },
+      {
+        "id": "c",
+        "text": "Deploy an application in AWS",
+        "explanation": "Public cloud — Use infrastructure offered to multiple customers by a cloud provider."
+      },
+      {
+        "id": "d",
+        "text": "Use multiple Availability Zones to survive an outage",
+        "explanation": "High availability — Reduce downtime through redundant deployment."
+      }
+    ],
+    "correctAnswers": [
+      "b"
+    ],
+    "explanation": "Disaster recovery — Restore workloads following a disruptive event",
+    "examTip": "Focus on the required outcome: Recover from backups in another Region.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-070",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "agility",
+    "scenarioGroupId": "agility-2",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which use case is most appropriate for Agility?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Recover from backups in another Region",
+        "explanation": "Disaster recovery — Restore workloads following a disruptive event."
+      },
+      {
+        "id": "b",
+        "text": "Create a test environment in minutes",
+        "explanation": "Agility — Deliver and experiment quickly through rapid provisioning."
+      },
+      {
+        "id": "c",
+        "text": "Deploy code without assembling underlying infrastructure",
+        "explanation": "PaaS — Use a managed application platform."
+      },
+      {
+        "id": "d",
+        "text": "Move a local CRM to a SaaS offering",
+        "explanation": "Repurchase — Replace an application with a different product."
+      }
+    ],
+    "correctAnswers": [
+      "b"
+    ],
+    "explanation": "Agility — Deliver and experiment quickly through rapid provisioning",
+    "examTip": "Focus on the required outcome: Create a test environment in minutes.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-071",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "economies-of-scale",
+    "scenarioGroupId": "economies-of-scale-2",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which use case is most appropriate for Economies of scale?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Deploy code without assembling underlying infrastructure",
+        "explanation": "PaaS — Use a managed application platform."
+      },
+      {
+        "id": "b",
+        "text": "Benefit from provider-wide infrastructure efficiency",
+        "explanation": "Economies of scale — Shared provider purchasing power can reduce unit costs."
+      },
+      {
+        "id": "c",
+        "text": "Move a self-hosted database to a managed database",
+        "explanation": "Replatform — Make limited optimizations during migration."
+      },
+      {
+        "id": "d",
+        "text": "Apply identity controls and data protection",
+        "explanation": "Security pillar — Protect information systems and assets."
+      }
+    ],
+    "correctAnswers": [
+      "b"
+    ],
+    "explanation": "Economies of scale — Shared provider purchasing power can reduce unit costs",
+    "examTip": "Focus on the required outcome: Benefit from provider-wide infrastructure efficiency.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-072",
+    "domain": "cloud-concepts",
+    "difficulty": "hard",
+    "conceptId": "capex",
+    "scenarioGroupId": "capex-2",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which use case is most appropriate for CapEx?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Create a test environment in minutes",
+        "explanation": "Agility — Deliver and experiment quickly through rapid provisioning."
+      },
+      {
+        "id": "b",
+        "text": "Remove an unused legacy application",
+        "explanation": "Retire — Decommission an unnecessary workload."
+      },
+      {
+        "id": "c",
+        "text": "Purchase physical servers for a data center",
+        "explanation": "CapEx — Upfront investment in long-lived assets."
+      },
+      {
+        "id": "d",
+        "text": "Transfer a virtualization environment as a whole",
+        "explanation": "Relocate — Move infrastructure without redesigning applications."
+      }
+    ],
+    "correctAnswers": [
+      "c"
+    ],
+    "explanation": "CapEx — Upfront investment in long-lived assets",
+    "examTip": "Focus on the required outcome: Purchase physical servers for a data center.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-073",
+    "domain": "cloud-concepts",
+    "difficulty": "easy",
+    "conceptId": "opex",
+    "scenarioGroupId": "opex-2",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which use case is most appropriate for OpEx?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lift and shift a server to EC2",
+        "explanation": "Rehost — Move a workload with minimal changes."
+      },
+      {
+        "id": "b",
+        "text": "Pay recurring cloud consumption charges",
+        "explanation": "OpEx — Ongoing operating expenditure."
+      },
+      {
+        "id": "c",
+        "text": "Provision computing without purchasing physical servers",
+        "explanation": "Cloud computing — Access IT resources on demand over a network."
+      },
+      {
+        "id": "d",
+        "text": "Use redundant components to prevent interruption",
+        "explanation": "Fault tolerance — Continue functioning despite component failure."
+      }
+    ],
+    "correctAnswers": [
+      "b"
+    ],
+    "explanation": "OpEx — Ongoing operating expenditure",
+    "examTip": "Focus on the required outcome: Pay recurring cloud consumption charges.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-074",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "iaas",
+    "scenarioGroupId": "iaas-2",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which use case is most appropriate for IaaS?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Use redundant components to prevent interruption",
+        "explanation": "Fault tolerance — Continue functioning despite component failure."
+      },
+      {
+        "id": "b",
+        "text": "Replace a monolithic architecture with serverless components",
+        "explanation": "Refactor — Redesign an application to exploit cloud capabilities."
+      },
+      {
+        "id": "c",
+        "text": "Benefit from provider-wide infrastructure efficiency",
+        "explanation": "Economies of scale — Shared provider purchasing power can reduce unit costs."
+      },
+      {
+        "id": "d",
+        "text": "Run a customized virtual machine",
+        "explanation": "IaaS — Rent infrastructure while controlling operating systems and applications."
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": "IaaS — Rent infrastructure while controlling operating systems and applications",
+    "examTip": "Focus on the required outcome: Run a customized virtual machine.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-075",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "paas",
+    "scenarioGroupId": "paas-2",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which use case is most appropriate for PaaS?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Deploy code without assembling underlying infrastructure",
+        "explanation": "PaaS — Use a managed application platform."
+      },
+      {
+        "id": "b",
+        "text": "Keep a local application connected to cloud storage",
+        "explanation": "Hybrid cloud — Combine cloud and on-premises environments."
+      },
+      {
+        "id": "c",
+        "text": "Create a test environment in minutes",
+        "explanation": "Agility — Deliver and experiment quickly through rapid provisioning."
+      },
+      {
+        "id": "d",
+        "text": "Remove an unused legacy application",
+        "explanation": "Retire — Decommission an unnecessary workload."
+      }
+    ],
+    "correctAnswers": [
+      "a"
+    ],
+    "explanation": "PaaS — Use a managed application platform",
+    "examTip": "Focus on the required outcome: Deploy code without assembling underlying infrastructure.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-076",
+    "domain": "cloud-concepts",
+    "difficulty": "hard",
+    "conceptId": "saas",
+    "scenarioGroupId": "saas-2",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which use case is most appropriate for SaaS?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Replace a monolithic architecture with serverless components",
+        "explanation": "Refactor — Redesign an application to exploit cloud capabilities."
+      },
+      {
+        "id": "b",
+        "text": "Leave a specialized system on premises for now",
+        "explanation": "Retain — Keep a workload in its current environment."
+      },
+      {
+        "id": "c",
+        "text": "Access hosted email through a browser",
+        "explanation": "SaaS — Use a complete provider-managed application."
+      },
+      {
+        "id": "d",
+        "text": "Purchase physical servers for a data center",
+        "explanation": "CapEx — Upfront investment in long-lived assets."
+      }
+    ],
+    "correctAnswers": [
+      "c"
+    ],
+    "explanation": "SaaS — Use a complete provider-managed application",
+    "examTip": "Focus on the required outcome: Access hosted email through a browser.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-077",
+    "domain": "cloud-concepts",
+    "difficulty": "easy",
+    "conceptId": "public-cloud",
+    "scenarioGroupId": "public-cloud-2",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which use case is most appropriate for Public cloud?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Deploy code without assembling underlying infrastructure",
+        "explanation": "PaaS — Use a managed application platform."
+      },
+      {
+        "id": "b",
+        "text": "Deploy an application in AWS",
+        "explanation": "Public cloud — Use infrastructure offered to multiple customers by a cloud provider."
+      },
+      {
+        "id": "c",
+        "text": "Improve resource utilization and reduce waste",
+        "explanation": "Sustainability — Minimize environmental impact of workloads."
+      },
+      {
+        "id": "d",
+        "text": "Recover from backups in another Region",
+        "explanation": "Disaster recovery — Restore workloads following a disruptive event."
+      }
+    ],
+    "correctAnswers": [
+      "b"
+    ],
+    "explanation": "Public cloud — Use infrastructure offered to multiple customers by a cloud provider",
+    "examTip": "Focus on the required outcome: Deploy an application in AWS.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-078",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "private-cloud",
+    "scenarioGroupId": "private-cloud-2",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which use case is most appropriate for Private cloud?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Operate a private cloud for internal workloads",
+        "explanation": "Private cloud — Cloud infrastructure dedicated to one organization."
+      },
+      {
+        "id": "b",
+        "text": "Move a self-hosted database to a managed database",
+        "explanation": "Replatform — Make limited optimizations during migration."
+      },
+      {
+        "id": "c",
+        "text": "Benefit from provider-wide infrastructure efficiency",
+        "explanation": "Economies of scale — Shared provider purchasing power can reduce unit costs."
+      },
+      {
+        "id": "d",
+        "text": "Run a customized virtual machine",
+        "explanation": "IaaS — Rent infrastructure while controlling operating systems and applications."
+      }
+    ],
+    "correctAnswers": [
+      "a"
+    ],
+    "explanation": "Private cloud — Cloud infrastructure dedicated to one organization",
+    "examTip": "Focus on the required outcome: Operate a private cloud for internal workloads.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-079",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "hybrid-cloud",
+    "scenarioGroupId": "hybrid-cloud-2",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which use case is most appropriate for Hybrid cloud?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Move a local CRM to a SaaS offering",
+        "explanation": "Repurchase — Replace an application with a different product."
+      },
+      {
+        "id": "b",
+        "text": "Provision computing without purchasing physical servers",
+        "explanation": "Cloud computing — Access IT resources on demand over a network."
+      },
+      {
+        "id": "c",
+        "text": "Keep a local application connected to cloud storage",
+        "explanation": "Hybrid cloud — Combine cloud and on-premises environments."
+      },
+      {
+        "id": "d",
+        "text": "Resize a virtual machine to more memory",
+        "explanation": "Vertical scaling — Increase capacity of an individual resource."
+      }
+    ],
+    "correctAnswers": [
+      "c"
+    ],
+    "explanation": "Hybrid cloud — Combine cloud and on-premises environments",
+    "examTip": "Focus on the required outcome: Keep a local application connected to cloud storage.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-080",
+    "domain": "cloud-concepts",
+    "difficulty": "hard",
+    "conceptId": "operational-excellence",
+    "scenarioGroupId": "operational-excellence-2",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which use case is most appropriate for Operational excellence?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Automate repeatable deployment procedures",
+        "explanation": "Operational excellence — Improve operations through monitoring and continuous improvement."
+      },
+      {
+        "id": "b",
+        "text": "Resize a virtual machine to more memory",
+        "explanation": "Vertical scaling — Increase capacity of an individual resource."
+      },
+      {
+        "id": "c",
+        "text": "Release unused resources after a traffic spike",
+        "explanation": "Elasticity — Adjust capacity automatically as demand rises and falls."
+      },
+      {
+        "id": "d",
+        "text": "Select an appropriate processor and instance type",
+        "explanation": "Performance efficiency — Use computing resources efficiently for requirements."
+      }
+    ],
+    "correctAnswers": [
+      "a"
+    ],
+    "explanation": "Operational excellence — Improve operations through monitoring and continuous improvement",
+    "examTip": "Focus on the required outcome: Automate repeatable deployment procedures.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-081",
+    "domain": "cloud-concepts",
+    "difficulty": "easy",
+    "conceptId": "security-pillar",
+    "scenarioGroupId": "security-pillar-2",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which use case is most appropriate for Security pillar?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Select an appropriate processor and instance type",
+        "explanation": "Performance efficiency — Use computing resources efficiently for requirements."
+      },
+      {
+        "id": "b",
+        "text": "Keep a local application connected to cloud storage",
+        "explanation": "Hybrid cloud — Combine cloud and on-premises environments."
+      },
+      {
+        "id": "c",
+        "text": "Access hosted email through a browser",
+        "explanation": "SaaS — Use a complete provider-managed application."
+      },
+      {
+        "id": "d",
+        "text": "Apply identity controls and data protection",
+        "explanation": "Security pillar — Protect information systems and assets."
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": "Security pillar — Protect information systems and assets",
+    "examTip": "Focus on the required outcome: Apply identity controls and data protection.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-082",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "reliability-pillar",
+    "scenarioGroupId": "reliability-pillar-2",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which use case is most appropriate for Reliability pillar?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Benefit from provider-wide infrastructure efficiency",
+        "explanation": "Economies of scale — Shared provider purchasing power can reduce unit costs."
+      },
+      {
+        "id": "b",
+        "text": "Release unused resources after a traffic spike",
+        "explanation": "Elasticity — Adjust capacity automatically as demand rises and falls."
+      },
+      {
+        "id": "c",
+        "text": "Test recovery from failed components",
+        "explanation": "Reliability pillar — Recover and consistently perform expected functions."
+      },
+      {
+        "id": "d",
+        "text": "Align business, people, governance, platform, security and operations",
+        "explanation": "AWS Cloud Adoption Framework — Coordinate organizational cloud transformation across six perspectives."
+      }
+    ],
+    "correctAnswers": [
+      "c"
+    ],
+    "explanation": "Reliability pillar — Recover and consistently perform expected functions",
+    "examTip": "Focus on the required outcome: Test recovery from failed components.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-083",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "performance-efficiency",
+    "scenarioGroupId": "performance-efficiency-2",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which use case is most appropriate for Performance efficiency?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Select an appropriate processor and instance type",
+        "explanation": "Performance efficiency — Use computing resources efficiently for requirements."
+      },
+      {
+        "id": "b",
+        "text": "Run a customized virtual machine",
+        "explanation": "IaaS — Rent infrastructure while controlling operating systems and applications."
+      },
+      {
+        "id": "c",
+        "text": "Add servers behind a load balancer",
+        "explanation": "Horizontal scaling — Increase capacity by adding more resources."
+      },
+      {
+        "id": "d",
+        "text": "Access hosted email through a browser",
+        "explanation": "SaaS — Use a complete provider-managed application."
+      }
+    ],
+    "correctAnswers": [
+      "a"
+    ],
+    "explanation": "Performance efficiency — Use computing resources efficiently for requirements",
+    "examTip": "Focus on the required outcome: Select an appropriate processor and instance type.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-084",
+    "domain": "cloud-concepts",
+    "difficulty": "hard",
+    "conceptId": "cost-optimization",
+    "scenarioGroupId": "cost-optimization-2",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which use case is most appropriate for Cost optimization?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Remove idle resources",
+        "explanation": "Cost optimization — Deliver business value while minimizing unnecessary expense."
+      },
+      {
+        "id": "b",
+        "text": "Improve resource utilization and reduce waste",
+        "explanation": "Sustainability — Minimize environmental impact of workloads."
+      },
+      {
+        "id": "c",
+        "text": "Resize a virtual machine to more memory",
+        "explanation": "Vertical scaling — Increase capacity of an individual resource."
+      },
+      {
+        "id": "d",
+        "text": "Remove an unused legacy application",
+        "explanation": "Retire — Decommission an unnecessary workload."
+      }
+    ],
+    "correctAnswers": [
+      "a"
+    ],
+    "explanation": "Cost optimization — Deliver business value while minimizing unnecessary expense",
+    "examTip": "Focus on the required outcome: Remove idle resources.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-085",
+    "domain": "cloud-concepts",
+    "difficulty": "easy",
+    "conceptId": "sustainability",
+    "scenarioGroupId": "sustainability-2",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which use case is most appropriate for Sustainability?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Improve resource utilization and reduce waste",
+        "explanation": "Sustainability — Minimize environmental impact of workloads."
+      },
+      {
+        "id": "b",
+        "text": "Remove idle resources",
+        "explanation": "Cost optimization — Deliver business value while minimizing unnecessary expense."
+      },
+      {
+        "id": "c",
+        "text": "Access hosted email through a browser",
+        "explanation": "SaaS — Use a complete provider-managed application."
+      },
+      {
+        "id": "d",
+        "text": "Pay recurring cloud consumption charges",
+        "explanation": "OpEx — Ongoing operating expenditure."
+      }
+    ],
+    "correctAnswers": [
+      "a"
+    ],
+    "explanation": "Sustainability — Minimize environmental impact of workloads",
+    "examTip": "Focus on the required outcome: Improve resource utilization and reduce waste.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-086",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "aws-cloud-adoption-framework",
+    "scenarioGroupId": "aws-cloud-adoption-framework-2",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which use case is most appropriate for AWS Cloud Adoption Framework?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Align business, people, governance, platform, security and operations",
+        "explanation": "AWS Cloud Adoption Framework — Coordinate organizational cloud transformation across six perspectives."
+      },
+      {
+        "id": "b",
+        "text": "Automate repeatable deployment procedures",
+        "explanation": "Operational excellence — Improve operations through monitoring and continuous improvement."
+      },
+      {
+        "id": "c",
+        "text": "Use multiple Availability Zones to survive an outage",
+        "explanation": "High availability — Reduce downtime through redundant deployment."
+      },
+      {
+        "id": "d",
+        "text": "Recover from backups in another Region",
+        "explanation": "Disaster recovery — Restore workloads following a disruptive event."
+      }
+    ],
+    "correctAnswers": [
+      "a"
+    ],
+    "explanation": "AWS Cloud Adoption Framework — Coordinate organizational cloud transformation across six perspectives",
+    "examTip": "Focus on the required outcome: Align business, people, governance, platform, security and operations.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-087",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "rehost",
+    "scenarioGroupId": "rehost-2",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which use case is most appropriate for Rehost?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lift and shift a server to EC2",
+        "explanation": "Rehost — Move a workload with minimal changes."
+      },
+      {
+        "id": "b",
+        "text": "Move a local CRM to a SaaS offering",
+        "explanation": "Repurchase — Replace an application with a different product."
+      },
+      {
+        "id": "c",
+        "text": "Align business, people, governance, platform, security and operations",
+        "explanation": "AWS Cloud Adoption Framework — Coordinate organizational cloud transformation across six perspectives."
+      },
+      {
+        "id": "d",
+        "text": "Remove idle resources",
+        "explanation": "Cost optimization — Deliver business value while minimizing unnecessary expense."
+      }
+    ],
+    "correctAnswers": [
+      "a"
+    ],
+    "explanation": "Rehost — Move a workload with minimal changes",
+    "examTip": "Focus on the required outcome: Lift and shift a server to EC2.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-088",
+    "domain": "cloud-concepts",
+    "difficulty": "hard",
+    "conceptId": "replatform",
+    "scenarioGroupId": "replatform-2",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which use case is most appropriate for Replatform?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Leave a specialized system on premises for now",
+        "explanation": "Retain — Keep a workload in its current environment."
+      },
+      {
+        "id": "b",
+        "text": "Automate repeatable deployment procedures",
+        "explanation": "Operational excellence — Improve operations through monitoring and continuous improvement."
+      },
+      {
+        "id": "c",
+        "text": "Deploy code without assembling underlying infrastructure",
+        "explanation": "PaaS — Use a managed application platform."
+      },
+      {
+        "id": "d",
+        "text": "Move a self-hosted database to a managed database",
+        "explanation": "Replatform — Make limited optimizations during migration."
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": "Replatform — Make limited optimizations during migration",
+    "examTip": "Focus on the required outcome: Move a self-hosted database to a managed database.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-089",
+    "domain": "cloud-concepts",
+    "difficulty": "easy",
+    "conceptId": "refactor",
+    "scenarioGroupId": "refactor-2",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which use case is most appropriate for Refactor?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Replace a monolithic architecture with serverless components",
+        "explanation": "Refactor — Redesign an application to exploit cloud capabilities."
+      },
+      {
+        "id": "b",
+        "text": "Move a self-hosted database to a managed database",
+        "explanation": "Replatform — Make limited optimizations during migration."
+      },
+      {
+        "id": "c",
+        "text": "Recover from backups in another Region",
+        "explanation": "Disaster recovery — Restore workloads following a disruptive event."
+      },
+      {
+        "id": "d",
+        "text": "Access hosted email through a browser",
+        "explanation": "SaaS — Use a complete provider-managed application."
+      }
+    ],
+    "correctAnswers": [
+      "a"
+    ],
+    "explanation": "Refactor — Redesign an application to exploit cloud capabilities",
+    "examTip": "Focus on the required outcome: Replace a monolithic architecture with serverless components.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-090",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "retain",
+    "scenarioGroupId": "retain-2",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which use case is most appropriate for Retain?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Deploy an application in AWS",
+        "explanation": "Public cloud — Use infrastructure offered to multiple customers by a cloud provider."
+      },
+      {
+        "id": "b",
+        "text": "Leave a specialized system on premises for now",
+        "explanation": "Retain — Keep a workload in its current environment."
+      },
+      {
+        "id": "c",
+        "text": "Remove idle resources",
+        "explanation": "Cost optimization — Deliver business value while minimizing unnecessary expense."
+      },
+      {
+        "id": "d",
+        "text": "Recover from backups in another Region",
+        "explanation": "Disaster recovery — Restore workloads following a disruptive event."
+      }
+    ],
+    "correctAnswers": [
+      "b"
+    ],
+    "explanation": "Retain — Keep a workload in its current environment",
+    "examTip": "Focus on the required outcome: Leave a specialized system on premises for now.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-091",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "retire",
+    "scenarioGroupId": "retire-2",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which use case is most appropriate for Retire?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Remove idle resources",
+        "explanation": "Cost optimization — Deliver business value while minimizing unnecessary expense."
+      },
+      {
+        "id": "b",
+        "text": "Purchase physical servers for a data center",
+        "explanation": "CapEx — Upfront investment in long-lived assets."
+      },
+      {
+        "id": "c",
+        "text": "Remove an unused legacy application",
+        "explanation": "Retire — Decommission an unnecessary workload."
+      },
+      {
+        "id": "d",
+        "text": "Add servers behind a load balancer",
+        "explanation": "Horizontal scaling — Increase capacity by adding more resources."
+      }
+    ],
+    "correctAnswers": [
+      "c"
+    ],
+    "explanation": "Retire — Decommission an unnecessary workload",
+    "examTip": "Focus on the required outcome: Remove an unused legacy application.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-092",
+    "domain": "cloud-concepts",
+    "difficulty": "hard",
+    "conceptId": "repurchase",
+    "scenarioGroupId": "repurchase-2",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which use case is most appropriate for Repurchase?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Create a test environment in minutes",
+        "explanation": "Agility — Deliver and experiment quickly through rapid provisioning."
+      },
+      {
+        "id": "b",
+        "text": "Purchase physical servers for a data center",
+        "explanation": "CapEx — Upfront investment in long-lived assets."
+      },
+      {
+        "id": "c",
+        "text": "Move a local CRM to a SaaS offering",
+        "explanation": "Repurchase — Replace an application with a different product."
+      },
+      {
+        "id": "d",
+        "text": "Remove idle resources",
+        "explanation": "Cost optimization — Deliver business value while minimizing unnecessary expense."
+      }
+    ],
+    "correctAnswers": [
+      "c"
+    ],
+    "explanation": "Repurchase — Replace an application with a different product",
+    "examTip": "Focus on the required outcome: Move a local CRM to a SaaS offering.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-093",
+    "domain": "cloud-concepts",
+    "difficulty": "easy",
+    "conceptId": "relocate",
+    "scenarioGroupId": "relocate-2",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which use case is most appropriate for Relocate?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Operate a private cloud for internal workloads",
+        "explanation": "Private cloud — Cloud infrastructure dedicated to one organization."
+      },
+      {
+        "id": "b",
+        "text": "Create a test environment in minutes",
+        "explanation": "Agility — Deliver and experiment quickly through rapid provisioning."
+      },
+      {
+        "id": "c",
+        "text": "Release unused resources after a traffic spike",
+        "explanation": "Elasticity — Adjust capacity automatically as demand rises and falls."
+      },
+      {
+        "id": "d",
+        "text": "Transfer a virtualization environment as a whole",
+        "explanation": "Relocate — Move infrastructure without redesigning applications."
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": "Relocate — Move infrastructure without redesigning applications",
+    "examTip": "Focus on the required outcome: Transfer a virtualization environment as a whole.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-094",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "cloud-computing",
+    "scenarioGroupId": "cloud-computing-authored-cloud-concepts-094",
+    "services": [],
+    "type": "multiple",
+    "requiredSelections": 2,
+    "question": "Which TWO cloud benefits allow a business to launch experiments quickly and vary provisioned resources as demand changes? (Select TWO.)",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fault tolerance",
+        "explanation": "Continue functioning despite component failure."
+      },
+      {
+        "id": "b",
+        "text": "CapEx",
+        "explanation": "Upfront investment in long-lived assets."
+      },
+      {
+        "id": "c",
+        "text": "Private cloud",
+        "explanation": "Cloud infrastructure dedicated to one organization."
+      },
+      {
+        "id": "d",
+        "text": "Agility",
+        "explanation": "Deliver and experiment quickly through rapid provisioning."
+      },
+      {
+        "id": "e",
+        "text": "Elasticity",
+        "explanation": "Adjust capacity automatically as demand rises and falls."
+      }
+    ],
+    "correctAnswers": [
+      "d",
+      "e"
+    ],
+    "explanation": "Deliver and experiment quickly through rapid provisioning. Adjust capacity automatically as demand rises and falls.",
+    "examTip": "Focus on the required outcome: Provision computing without purchasing physical servers.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-095",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "elasticity",
+    "scenarioGroupId": "elasticity-authored-cloud-concepts-095",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A retailer normally needs four web servers. During a promotion it needs twenty, and after the promotion it needs four again. Which benefit lets the retailer avoid paying for the extra sixteen servers when traffic returns to normal?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Economies of scale",
+        "explanation": "Shared provider purchasing power can reduce unit costs."
+      },
+      {
+        "id": "b",
+        "text": "Fault tolerance",
+        "explanation": "Continue functioning despite component failure."
+      },
+      {
+        "id": "c",
+        "text": "Vertical scaling",
+        "explanation": "Increase capacity of an individual resource."
+      },
+      {
+        "id": "d",
+        "text": "Elasticity",
+        "explanation": "Adjust capacity automatically as demand rises and falls."
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": "Adjust capacity automatically as demand rises and falls.",
+    "examTip": "Focus on the required outcome: Release unused resources after a traffic spike.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-096",
+    "domain": "cloud-concepts",
+    "difficulty": "hard",
+    "conceptId": "horizontal-scaling",
+    "scenarioGroupId": "horizontal-scaling-authored-cloud-concepts-096",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "An application can process more requests when additional identical workers are placed behind a load balancer. What kind of scaling is taking place?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rehost",
+        "explanation": "Move a workload with minimal changes."
+      },
+      {
+        "id": "b",
+        "text": "Fault tolerance",
+        "explanation": "Continue functioning despite component failure."
+      },
+      {
+        "id": "c",
+        "text": "Horizontal scaling",
+        "explanation": "Increase capacity by adding more resources."
+      },
+      {
+        "id": "d",
+        "text": "Vertical scaling",
+        "explanation": "Increase capacity of an individual resource."
+      }
+    ],
+    "correctAnswers": [
+      "c"
+    ],
+    "explanation": "Increase capacity by adding more resources.",
+    "examTip": "Focus on the required outcome: Add servers behind a load balancer.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-097",
+    "domain": "cloud-concepts",
+    "difficulty": "easy",
+    "conceptId": "vertical-scaling",
+    "scenarioGroupId": "vertical-scaling-3",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "An organization wants to increase capacity of an individual resource. Which option should it choose?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Disaster recovery",
+        "explanation": "Disaster recovery — Restore workloads following a disruptive event."
+      },
+      {
+        "id": "b",
+        "text": "Refactor",
+        "explanation": "Refactor — Redesign an application to exploit cloud capabilities."
+      },
+      {
+        "id": "c",
+        "text": "Vertical scaling",
+        "explanation": "Vertical scaling — Increase capacity of an individual resource."
+      },
+      {
+        "id": "d",
+        "text": "AWS Cloud Adoption Framework",
+        "explanation": "AWS Cloud Adoption Framework — Coordinate organizational cloud transformation across six perspectives."
+      }
+    ],
+    "correctAnswers": [
+      "c"
+    ],
+    "explanation": "Vertical scaling — Increase capacity of an individual resource",
+    "examTip": "Focus on the required outcome: Resize a virtual machine to more memory.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-098",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "high-availability",
+    "scenarioGroupId": "high-availability-authored-cloud-concepts-098",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A business wants its website to remain reachable if one data center loses power. What design principle directly addresses this requirement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "CapEx",
+        "explanation": "Upfront investment in long-lived assets."
+      },
+      {
+        "id": "b",
+        "text": "Agility",
+        "explanation": "Deliver and experiment quickly through rapid provisioning."
+      },
+      {
+        "id": "c",
+        "text": "High availability",
+        "explanation": "Reduce downtime through redundant deployment."
+      },
+      {
+        "id": "d",
+        "text": "Economies of scale",
+        "explanation": "Shared provider purchasing power can reduce unit costs."
+      }
+    ],
+    "correctAnswers": [
+      "c"
+    ],
+    "explanation": "Reduce downtime through redundant deployment.",
+    "examTip": "Focus on the required outcome: Use multiple Availability Zones to survive an outage.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-099",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "fault-tolerance",
+    "scenarioGroupId": "fault-tolerance-3",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "An organization wants to continue functioning despite component failure. Which option should it choose?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fault tolerance",
+        "explanation": "Fault tolerance — Continue functioning despite component failure."
+      },
+      {
+        "id": "b",
+        "text": "Security pillar",
+        "explanation": "Security pillar — Protect information systems and assets."
+      },
+      {
+        "id": "c",
+        "text": "Sustainability",
+        "explanation": "Sustainability — Minimize environmental impact of workloads."
+      },
+      {
+        "id": "d",
+        "text": "Operational excellence",
+        "explanation": "Operational excellence — Improve operations through monitoring and continuous improvement."
+      }
+    ],
+    "correctAnswers": [
+      "a"
+    ],
+    "explanation": "Fault tolerance — Continue functioning despite component failure",
+    "examTip": "Focus on the required outcome: Use redundant components to prevent interruption.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-100",
+    "domain": "cloud-concepts",
+    "difficulty": "hard",
+    "conceptId": "disaster-recovery",
+    "scenarioGroupId": "disaster-recovery-authored-cloud-concepts-100",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A regional emergency makes the primary workload unusable. The company can tolerate a four-hour recovery period and uses copies of its data in a separate location. Which discipline is this?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cost optimization",
+        "explanation": "Deliver business value while minimizing unnecessary expense."
+      },
+      {
+        "id": "b",
+        "text": "Disaster recovery",
+        "explanation": "Restore workloads following a disruptive event."
+      },
+      {
+        "id": "c",
+        "text": "Vertical scaling",
+        "explanation": "Increase capacity of an individual resource."
+      },
+      {
+        "id": "d",
+        "text": "Fault tolerance",
+        "explanation": "Continue functioning despite component failure."
+      }
+    ],
+    "correctAnswers": [
+      "b"
+    ],
+    "explanation": "Restore workloads following a disruptive event.",
+    "examTip": "Focus on the required outcome: Recover from backups in another Region.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-101",
+    "domain": "cloud-concepts",
+    "difficulty": "easy",
+    "conceptId": "agility",
+    "scenarioGroupId": "agility-authored-cloud-concepts-101",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A product team can provision a test environment, experiment with a feature, and tear down the environment within a day. Which benefit does this primarily demonstrate?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fault tolerance",
+        "explanation": "Continue functioning despite component failure."
+      },
+      {
+        "id": "b",
+        "text": "Economies of scale",
+        "explanation": "Shared provider purchasing power can reduce unit costs."
+      },
+      {
+        "id": "c",
+        "text": "Private cloud",
+        "explanation": "Cloud infrastructure dedicated to one organization."
+      },
+      {
+        "id": "d",
+        "text": "Agility",
+        "explanation": "Deliver and experiment quickly through rapid provisioning."
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": "Deliver and experiment quickly through rapid provisioning.",
+    "examTip": "Focus on the required outcome: Create a test environment in minutes.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-102",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "economies-of-scale",
+    "scenarioGroupId": "economies-of-scale-3",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "An organization wants to shared provider purchasing power can reduce unit costs. Which option should it choose?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Economies of scale",
+        "explanation": "Economies of scale — Shared provider purchasing power can reduce unit costs."
+      },
+      {
+        "id": "b",
+        "text": "Operational excellence",
+        "explanation": "Operational excellence — Improve operations through monitoring and continuous improvement."
+      },
+      {
+        "id": "c",
+        "text": "Hybrid cloud",
+        "explanation": "Hybrid cloud — Combine cloud and on-premises environments."
+      },
+      {
+        "id": "d",
+        "text": "Replatform",
+        "explanation": "Replatform — Make limited optimizations during migration."
+      }
+    ],
+    "correctAnswers": [
+      "a"
+    ],
+    "explanation": "Economies of scale — Shared provider purchasing power can reduce unit costs",
+    "examTip": "Focus on the required outcome: Benefit from provider-wide infrastructure efficiency.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-103",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "capex",
+    "scenarioGroupId": "capex-authored-cloud-concepts-103",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which term describes a company paying for physical servers before any applications are deployed?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Elasticity",
+        "explanation": "Adjust capacity automatically as demand rises and falls."
+      },
+      {
+        "id": "b",
+        "text": "Agility",
+        "explanation": "Deliver and experiment quickly through rapid provisioning."
+      },
+      {
+        "id": "c",
+        "text": "CapEx",
+        "explanation": "Upfront investment in long-lived assets."
+      },
+      {
+        "id": "d",
+        "text": "OpEx",
+        "explanation": "Ongoing operating expenditure."
+      }
+    ],
+    "correctAnswers": [
+      "c"
+    ],
+    "explanation": "Upfront investment in long-lived assets.",
+    "examTip": "Focus on the required outcome: Purchase physical servers for a data center.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-104",
+    "domain": "cloud-concepts",
+    "difficulty": "hard",
+    "conceptId": "opex",
+    "scenarioGroupId": "opex-3",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "An organization wants to ongoing operating expenditure. Which option should it choose?",
+    "options": [
+      {
+        "id": "a",
+        "text": "IaaS",
+        "explanation": "IaaS — Rent infrastructure while controlling operating systems and applications."
+      },
+      {
+        "id": "b",
+        "text": "Repurchase",
+        "explanation": "Repurchase — Replace an application with a different product."
+      },
+      {
+        "id": "c",
+        "text": "Security pillar",
+        "explanation": "Security pillar — Protect information systems and assets."
+      },
+      {
+        "id": "d",
+        "text": "OpEx",
+        "explanation": "OpEx — Ongoing operating expenditure."
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": "OpEx — Ongoing operating expenditure",
+    "examTip": "Focus on the required outcome: Pay recurring cloud consumption charges.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-105",
+    "domain": "cloud-concepts",
+    "difficulty": "easy",
+    "conceptId": "iaas",
+    "scenarioGroupId": "iaas-3",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "An organization wants to rent infrastructure while controlling operating systems and applications. Which option should it choose?",
+    "options": [
+      {
+        "id": "a",
+        "text": "AWS Cloud Adoption Framework",
+        "explanation": "AWS Cloud Adoption Framework — Coordinate organizational cloud transformation across six perspectives."
+      },
+      {
+        "id": "b",
+        "text": "IaaS",
+        "explanation": "IaaS — Rent infrastructure while controlling operating systems and applications."
+      },
+      {
+        "id": "c",
+        "text": "SaaS",
+        "explanation": "SaaS — Use a complete provider-managed application."
+      },
+      {
+        "id": "d",
+        "text": "Agility",
+        "explanation": "Agility — Deliver and experiment quickly through rapid provisioning."
+      }
+    ],
+    "correctAnswers": [
+      "b"
+    ],
+    "explanation": "IaaS — Rent infrastructure while controlling operating systems and applications",
+    "examTip": "Focus on the required outcome: Run a customized virtual machine.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-106",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "paas",
+    "scenarioGroupId": "paas-3",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "An organization wants to use a managed application platform. Which option should it choose?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Public cloud",
+        "explanation": "Public cloud — Use infrastructure offered to multiple customers by a cloud provider."
+      },
+      {
+        "id": "b",
+        "text": "PaaS",
+        "explanation": "PaaS — Use a managed application platform."
+      },
+      {
+        "id": "c",
+        "text": "Horizontal scaling",
+        "explanation": "Horizontal scaling — Increase capacity by adding more resources."
+      },
+      {
+        "id": "d",
+        "text": "OpEx",
+        "explanation": "OpEx — Ongoing operating expenditure."
+      }
+    ],
+    "correctAnswers": [
+      "b"
+    ],
+    "explanation": "PaaS — Use a managed application platform",
+    "examTip": "Focus on the required outcome: Deploy code without assembling underlying infrastructure.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-107",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "saas",
+    "scenarioGroupId": "saas-3",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "An organization wants to use a complete provider-managed application. Which option should it choose?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Disaster recovery",
+        "explanation": "Disaster recovery — Restore workloads following a disruptive event."
+      },
+      {
+        "id": "b",
+        "text": "SaaS",
+        "explanation": "SaaS — Use a complete provider-managed application."
+      },
+      {
+        "id": "c",
+        "text": "Retain",
+        "explanation": "Retain — Keep a workload in its current environment."
+      },
+      {
+        "id": "d",
+        "text": "Public cloud",
+        "explanation": "Public cloud — Use infrastructure offered to multiple customers by a cloud provider."
+      }
+    ],
+    "correctAnswers": [
+      "b"
+    ],
+    "explanation": "SaaS — Use a complete provider-managed application",
+    "examTip": "Focus on the required outcome: Access hosted email through a browser.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-108",
+    "domain": "cloud-concepts",
+    "difficulty": "hard",
+    "conceptId": "public-cloud",
+    "scenarioGroupId": "public-cloud-3",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "An organization wants to use infrastructure offered to multiple customers by a cloud provider. Which option should it choose?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Repurchase",
+        "explanation": "Repurchase — Replace an application with a different product."
+      },
+      {
+        "id": "b",
+        "text": "Public cloud",
+        "explanation": "Public cloud — Use infrastructure offered to multiple customers by a cloud provider."
+      },
+      {
+        "id": "c",
+        "text": "Retire",
+        "explanation": "Retire — Decommission an unnecessary workload."
+      },
+      {
+        "id": "d",
+        "text": "Replatform",
+        "explanation": "Replatform — Make limited optimizations during migration."
+      }
+    ],
+    "correctAnswers": [
+      "b"
+    ],
+    "explanation": "Public cloud — Use infrastructure offered to multiple customers by a cloud provider",
+    "examTip": "Focus on the required outcome: Deploy an application in AWS.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-109",
+    "domain": "cloud-concepts",
+    "difficulty": "easy",
+    "conceptId": "private-cloud",
+    "scenarioGroupId": "private-cloud-3",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "An organization wants to cloud infrastructure dedicated to one organization. Which option should it choose?",
+    "options": [
+      {
+        "id": "a",
+        "text": "CapEx",
+        "explanation": "CapEx — Upfront investment in long-lived assets."
+      },
+      {
+        "id": "b",
+        "text": "Private cloud",
+        "explanation": "Private cloud — Cloud infrastructure dedicated to one organization."
+      },
+      {
+        "id": "c",
+        "text": "IaaS",
+        "explanation": "IaaS — Rent infrastructure while controlling operating systems and applications."
+      },
+      {
+        "id": "d",
+        "text": "Replatform",
+        "explanation": "Replatform — Make limited optimizations during migration."
+      }
+    ],
+    "correctAnswers": [
+      "b"
+    ],
+    "explanation": "Private cloud — Cloud infrastructure dedicated to one organization",
+    "examTip": "Focus on the required outcome: Operate a private cloud for internal workloads.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-110",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "hybrid-cloud",
+    "scenarioGroupId": "hybrid-cloud-authored-cloud-concepts-110",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A manufacturer stores sensitive production data in its own facility and uses AWS analytics connected to that facility. Which deployment model does this represent?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hybrid cloud",
+        "explanation": "Combine cloud and on-premises environments."
+      },
+      {
+        "id": "b",
+        "text": "SaaS",
+        "explanation": "Use a complete provider-managed application."
+      },
+      {
+        "id": "c",
+        "text": "Private cloud",
+        "explanation": "Cloud infrastructure dedicated to one organization."
+      },
+      {
+        "id": "d",
+        "text": "Public cloud",
+        "explanation": "Use infrastructure offered to multiple customers by a cloud provider."
+      }
+    ],
+    "correctAnswers": [
+      "a"
+    ],
+    "explanation": "Combine cloud and on-premises environments.",
+    "examTip": "Focus on the required outcome: Keep a local application connected to cloud storage.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-111",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "operational-excellence",
+    "scenarioGroupId": "operational-excellence-authored-cloud-concepts-111",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A team documents runbooks, automates releases, and reviews incidents to improve future procedures. Which Well-Architected pillar covers these activities?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sustainability",
+        "explanation": "Minimize environmental impact of workloads."
+      },
+      {
+        "id": "b",
+        "text": "Security pillar",
+        "explanation": "Protect information systems and assets."
+      },
+      {
+        "id": "c",
+        "text": "Operational excellence",
+        "explanation": "Improve operations through monitoring and continuous improvement."
+      },
+      {
+        "id": "d",
+        "text": "Performance efficiency",
+        "explanation": "Use computing resources efficiently for requirements."
+      }
+    ],
+    "correctAnswers": [
+      "c"
+    ],
+    "explanation": "Improve operations through monitoring and continuous improvement.",
+    "examTip": "Focus on the required outcome: Automate repeatable deployment procedures.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-112",
+    "domain": "cloud-concepts",
+    "difficulty": "hard",
+    "conceptId": "security-pillar",
+    "scenarioGroupId": "security-pillar-3",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "An organization wants to protect information systems and assets. Which option should it choose?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Relocate",
+        "explanation": "Relocate — Move infrastructure without redesigning applications."
+      },
+      {
+        "id": "b",
+        "text": "Security pillar",
+        "explanation": "Security pillar — Protect information systems and assets."
+      },
+      {
+        "id": "c",
+        "text": "Public cloud",
+        "explanation": "Public cloud — Use infrastructure offered to multiple customers by a cloud provider."
+      },
+      {
+        "id": "d",
+        "text": "Retain",
+        "explanation": "Retain — Keep a workload in its current environment."
+      }
+    ],
+    "correctAnswers": [
+      "b"
+    ],
+    "explanation": "Security pillar — Protect information systems and assets",
+    "examTip": "Focus on the required outcome: Apply identity controls and data protection.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-113",
+    "domain": "cloud-concepts",
+    "difficulty": "easy",
+    "conceptId": "reliability-pillar",
+    "scenarioGroupId": "reliability-pillar-authored-cloud-concepts-113",
+    "services": [],
+    "type": "multiple",
+    "requiredSelections": 2,
+    "question": "A company needs to keep serving requests through localized component failures and restore service after a regional disaster. Which TWO concepts address these separate goals? (Select TWO.)",
+    "options": [
+      {
+        "id": "a",
+        "text": "Economies of scale",
+        "explanation": "Shared provider purchasing power can reduce unit costs."
+      },
+      {
+        "id": "b",
+        "text": "Agility",
+        "explanation": "Deliver and experiment quickly through rapid provisioning."
+      },
+      {
+        "id": "c",
+        "text": "Vertical scaling",
+        "explanation": "Increase capacity of an individual resource."
+      },
+      {
+        "id": "d",
+        "text": "High availability",
+        "explanation": "Reduce downtime through redundant deployment."
+      },
+      {
+        "id": "e",
+        "text": "Disaster recovery",
+        "explanation": "Restore workloads following a disruptive event."
+      }
+    ],
+    "correctAnswers": [
+      "d",
+      "e"
+    ],
+    "explanation": "Reduce downtime through redundant deployment. Restore workloads following a disruptive event.",
+    "examTip": "Focus on the required outcome: Test recovery from failed components.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-114",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "performance-efficiency",
+    "scenarioGroupId": "performance-efficiency-3",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "An organization wants to use computing resources efficiently for requirements. Which option should it choose?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Retire",
+        "explanation": "Retire — Decommission an unnecessary workload."
+      },
+      {
+        "id": "b",
+        "text": "Public cloud",
+        "explanation": "Public cloud — Use infrastructure offered to multiple customers by a cloud provider."
+      },
+      {
+        "id": "c",
+        "text": "Performance efficiency",
+        "explanation": "Performance efficiency — Use computing resources efficiently for requirements."
+      },
+      {
+        "id": "d",
+        "text": "High availability",
+        "explanation": "High availability — Reduce downtime through redundant deployment."
+      }
+    ],
+    "correctAnswers": [
+      "c"
+    ],
+    "explanation": "Performance efficiency — Use computing resources efficiently for requirements",
+    "examTip": "Focus on the required outcome: Select an appropriate processor and instance type.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-115",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "cost-optimization",
+    "scenarioGroupId": "cost-optimization-3",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "An organization wants to deliver business value while minimizing unnecessary expense. Which option should it choose?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cost optimization",
+        "explanation": "Cost optimization — Deliver business value while minimizing unnecessary expense."
+      },
+      {
+        "id": "b",
+        "text": "OpEx",
+        "explanation": "OpEx — Ongoing operating expenditure."
+      },
+      {
+        "id": "c",
+        "text": "PaaS",
+        "explanation": "PaaS — Use a managed application platform."
+      },
+      {
+        "id": "d",
+        "text": "Disaster recovery",
+        "explanation": "Disaster recovery — Restore workloads following a disruptive event."
+      }
+    ],
+    "correctAnswers": [
+      "a"
+    ],
+    "explanation": "Cost optimization — Deliver business value while minimizing unnecessary expense",
+    "examTip": "Focus on the required outcome: Remove idle resources.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-116",
+    "domain": "cloud-concepts",
+    "difficulty": "hard",
+    "conceptId": "sustainability",
+    "scenarioGroupId": "sustainability-authored-cloud-concepts-116",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "An architecture review identifies idle compute capacity and encourages scheduling resources only when needed to reduce environmental impact. Which Well-Architected pillar is most directly addressed by the environmental objective?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sustainability",
+        "explanation": "Minimize environmental impact of workloads."
+      },
+      {
+        "id": "b",
+        "text": "Security pillar",
+        "explanation": "Protect information systems and assets."
+      },
+      {
+        "id": "c",
+        "text": "Reliability pillar",
+        "explanation": "Recover and consistently perform expected functions."
+      },
+      {
+        "id": "d",
+        "text": "Operational excellence",
+        "explanation": "Improve operations through monitoring and continuous improvement."
+      }
+    ],
+    "correctAnswers": [
+      "a"
+    ],
+    "explanation": "Minimize environmental impact of workloads.",
+    "examTip": "Focus on the required outcome: Improve resource utilization and reduce waste.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-117",
+    "domain": "cloud-concepts",
+    "difficulty": "easy",
+    "conceptId": "aws-cloud-adoption-framework",
+    "scenarioGroupId": "aws-cloud-adoption-framework-authored-cloud-concepts-117",
+    "services": [],
+    "type": "multiple",
+    "requiredSelections": 2,
+    "question": "Which TWO migration strategies can move existing workloads while preserving much of the original application design? (Select TWO.)",
+    "options": [
+      {
+        "id": "a",
+        "text": "Repurchase",
+        "explanation": "Replace an application with a different product."
+      },
+      {
+        "id": "b",
+        "text": "Refactor",
+        "explanation": "Redesign an application to exploit cloud capabilities."
+      },
+      {
+        "id": "c",
+        "text": "Rehost",
+        "explanation": "Move a workload with minimal changes."
+      },
+      {
+        "id": "d",
+        "text": "Replatform",
+        "explanation": "Make limited optimizations during migration."
+      },
+      {
+        "id": "e",
+        "text": "Retire",
+        "explanation": "Decommission an unnecessary workload."
+      }
+    ],
+    "correctAnswers": [
+      "c",
+      "d"
+    ],
+    "explanation": "Move a workload with minimal changes. Make limited optimizations during migration.",
+    "examTip": "Focus on the required outcome: Align business, people, governance, platform, security and operations.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-118",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "rehost",
+    "scenarioGroupId": "rehost-3",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "An organization wants to move a workload with minimal changes. Which option should it choose?",
+    "options": [
+      {
+        "id": "a",
+        "text": "IaaS",
+        "explanation": "IaaS — Rent infrastructure while controlling operating systems and applications."
+      },
+      {
+        "id": "b",
+        "text": "Performance efficiency",
+        "explanation": "Performance efficiency — Use computing resources efficiently for requirements."
+      },
+      {
+        "id": "c",
+        "text": "Agility",
+        "explanation": "Agility — Deliver and experiment quickly through rapid provisioning."
+      },
+      {
+        "id": "d",
+        "text": "Rehost",
+        "explanation": "Rehost — Move a workload with minimal changes."
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": "Rehost — Move a workload with minimal changes",
+    "examTip": "Focus on the required outcome: Lift and shift a server to EC2.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-119",
+    "domain": "cloud-concepts",
+    "difficulty": "medium",
+    "conceptId": "replatform",
+    "scenarioGroupId": "replatform-authored-cloud-concepts-119",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A company moves its existing SQL database to a managed relational database while retaining its application and schema. Which migration strategy best describes this approach?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Replatform",
+        "explanation": "Make limited optimizations during migration."
+      },
+      {
+        "id": "b",
+        "text": "Retire",
+        "explanation": "Decommission an unnecessary workload."
+      },
+      {
+        "id": "c",
+        "text": "Repurchase",
+        "explanation": "Replace an application with a different product."
+      },
+      {
+        "id": "d",
+        "text": "Rehost",
+        "explanation": "Move a workload with minimal changes."
+      }
+    ],
+    "correctAnswers": [
+      "a"
+    ],
+    "explanation": "Make limited optimizations during migration.",
+    "examTip": "Focus on the required outcome: Move a self-hosted database to a managed database.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "cloud-concepts-120",
+    "domain": "cloud-concepts",
+    "difficulty": "hard",
+    "conceptId": "refactor",
+    "scenarioGroupId": "refactor-authored-cloud-concepts-120",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A business replaces a tightly coupled monolith with event-driven functions and independently deployed services. Which migration strategy has it adopted?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Relocate",
+        "explanation": "Move infrastructure without redesigning applications."
+      },
+      {
+        "id": "b",
+        "text": "Refactor",
+        "explanation": "Redesign an application to exploit cloud capabilities."
+      },
+      {
+        "id": "c",
+        "text": "Retain",
+        "explanation": "Keep a workload in its current environment."
+      },
+      {
+        "id": "d",
+        "text": "Rehost",
+        "explanation": "Move a workload with minimal changes."
+      }
+    ],
+    "correctAnswers": [
+      "b"
+    ],
+    "explanation": "Redesign an application to exploit cloud capabilities.",
+    "examTip": "Focus on the required outcome: Replace a monolithic architecture with serverless components.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  }
+]

@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "cloud-computing",
+    "question": "What is Cloud computing used for?",
+    "answer": "Access IT resources on demand over a network",
+    "example": "An online shop can launch a test environment for a weekend and remove it afterward instead of buying a permanent server."
+  },
+  {
+    "id": "elasticity",
+    "question": "What is Elasticity used for?",
+    "answer": "Adjust capacity automatically as demand rises and falls",
+    "example": "A ticket website adds instances during a concert launch and removes them when traffic returns to normal."
+  },
+  {
+    "id": "horizontal-scaling",
+    "question": "What is Horizontal scaling used for?",
+    "answer": "Increase capacity by adding more resources",
+    "example": "A retailer running two web servers adds three more during a sale so more customers can shop concurrently."
+  },
+  {
+    "id": "vertical-scaling",
+    "question": "What is Vertical scaling used for?",
+    "answer": "Increase capacity of an individual resource",
+    "example": "A reporting database that needs more memory during queries moves from an 8 GB instance to a 32 GB instance."
+  },
+  {
+    "id": "high-availability",
+    "question": "What is High availability used for?",
+    "answer": "Reduce downtime through redundant deployment",
+    "example": "A web application uses two Availability Zones so one zone outage does not necessarily take the entire app offline."
+  },
+  {
+    "id": "fault-tolerance",
+    "question": "What is Fault tolerance used for?",
+    "answer": "Continue functioning despite component failure",
+    "example": "If one of two redundant processing components fails, the surviving component continues serving transactions."
+  },
+  {
+    "id": "disaster-recovery",
+    "question": "What is Disaster recovery used for?",
+    "answer": "Restore workloads following a disruptive event",
+    "example": "A company copies backups to another Region and rehearses restoring its application after the primary location becomes unavailable."
+  },
+  {
+    "id": "agility",
+    "question": "What is Agility used for?",
+    "answer": "Deliver and experiment quickly through rapid provisioning",
+    "example": "A developer tests a new feature in a temporary environment and discards it when experiments finish."
+  },
+  {
+    "id": "economies-of-scale",
+    "question": "What is Economies of scale used for?",
+    "answer": "Shared provider purchasing power can reduce unit costs",
+    "example": "A small business uses provider-managed infrastructure instead of independently financing a data center."
+  },
+  {
+    "id": "capex",
+    "question": "What is CapEx used for?",
+    "answer": "Upfront investment in long-lived assets",
+    "example": "Buying physical servers before a project launches creates an upfront capital investment."
+  },
+  {
+    "id": "opex",
+    "question": "What is OpEx used for?",
+    "answer": "Ongoing operating expenditure",
+    "example": "A hosting team pays recurring compute and storage costs as its application uses AWS resources."
+  },
+  {
+    "id": "iaas",
+    "question": "What is IaaS used for?",
+    "answer": "Rent infrastructure while controlling operating systems and applications",
+    "example": "A team launches an EC2 instance and installs its own web server and database packages."
+  },
+  {
+    "id": "paas",
+    "question": "What is PaaS used for?",
+    "answer": "Use a managed application platform",
+    "example": "A team uploads its application to Elastic Beanstalk, which provisions the configured environment."
+  },
+  {
+    "id": "saas",
+    "question": "What is SaaS used for?",
+    "answer": "Use a complete provider-managed application",
+    "example": "Employees use a hosted collaboration or email product and manage only their accounts and content."
+  },
+  {
+    "id": "public-cloud",
+    "question": "What is Public cloud used for?",
+    "answer": "Use infrastructure offered to multiple customers by a cloud provider",
+    "example": "A startup deploys a private application inside its AWS VPC on public-cloud infrastructure."
+  },
+  {
+    "id": "private-cloud",
+    "question": "What is Private cloud used for?",
+    "answer": "Cloud infrastructure dedicated to one organization",
+    "example": "An organization provisions virtual machines for internal workloads using its own managed infrastructure."
+  },
+  {
+    "id": "hybrid-cloud",
+    "question": "What is Hybrid cloud used for?",
+    "answer": "Combine cloud and on-premises environments",
+    "example": "A company retains a local system while storing backups in AWS through Storage Gateway."
+  },
+  {
+    "id": "operational-excellence",
+    "question": "What is Operational excellence used for?",
+    "answer": "Improve operations through monitoring and continuous improvement",
+    "example": "A team deploys updates using version-controlled templates, collects metrics and reviews failures afterward."
+  },
+  {
+    "id": "security-pillar",
+    "question": "What is Security pillar used for?",
+    "answer": "Protect information systems and assets",
+    "example": "A team grants limited roles, encrypts stored data and investigates suspicious behavior."
+  },
+  {
+    "id": "reliability-pillar",
+    "question": "What is Reliability pillar used for?",
+    "answer": "Recover and consistently perform expected functions",
+    "example": "A service uses health checks, redundant instances and tested backup recovery."
+  },
+  {
+    "id": "performance-efficiency",
+    "question": "What is Performance efficiency used for?",
+    "answer": "Use computing resources efficiently for requirements",
+    "example": "An analytics team benchmarks instance types against processing time and resource usage."
+  },
+  {
+    "id": "cost-optimization",
+    "question": "What is Cost optimization used for?",
+    "answer": "Deliver business value while minimizing unnecessary expense",
+    "example": "A team removes unused volumes and rightsizes oversized servers after reviewing utilization."
+  },
+  {
+    "id": "sustainability",
+    "question": "What is Sustainability used for?",
+    "answer": "Minimize environmental impact of workloads",
+    "example": "A team turns off unused test resources and uses more efficient compute for long-running work."
+  },
+  {
+    "id": "aws-cloud-adoption-framework",
+    "question": "What is AWS Cloud Adoption Framework used for?",
+    "answer": "Coordinate organizational cloud transformation across six perspectives",
+    "example": "A company assesses skills gaps, governance, security, operations, platform and business goals before moving workloads."
+  },
+  {
+    "id": "rehost",
+    "question": "What is Rehost used for?",
+    "answer": "Move a workload with minimal changes",
+    "example": "A company replicates a legacy virtual server and launches it as an EC2 instance."
+  },
+  {
+    "id": "replatform",
+    "question": "What is Replatform used for?",
+    "answer": "Make limited optimizations during migration",
+    "example": "A team migrates a self-managed relational database to RDS while keeping its application largely unchanged."
+  },
+  {
+    "id": "refactor",
+    "question": "What is Refactor used for?",
+    "answer": "Redesign an application to exploit cloud capabilities",
+    "example": "A monolithic image service becomes API Gateway, Lambda, S3 and DynamoDB components."
+  },
+  {
+    "id": "retain",
+    "question": "What is Retain used for?",
+    "answer": "Keep a workload in its current environment",
+    "example": "A factory keeps latency-sensitive equipment software on-site while migrating other systems."
+  },
+  {
+    "id": "retire",
+    "question": "What is Retire used for?",
+    "answer": "Decommission an unnecessary workload",
+    "example": "A team archives required records then shuts down a duplicate reporting system."
+  },
+  {
+    "id": "repurchase",
+    "question": "What is Repurchase used for?",
+    "answer": "Replace an application with a different product",
+    "example": "A company switches from its locally maintained CRM to a subscription CRM."
+  },
+  {
+    "id": "relocate",
+    "question": "What is Relocate used for?",
+    "answer": "Move infrastructure without redesigning applications",
+    "example": "An organization transfers a virtualization environment rather than redesigning each virtual machine separately."
+  },
+  {
+    "id": "shared-responsibility-model",
+    "question": "What is Shared responsibility model used for?",
+    "answer": "AWS secures cloud infrastructure while customers secure their workloads according to service type",
+    "example": "A company moves from EC2 to a managed RDS database. AWS takes on more infrastructure and database platform maintenance, while the company still manages its data, application access and configuration."
+  },
+  {
+    "id": "least-privilege",
+    "question": "What is Least privilege used for?",
+    "answer": "Grant only permissions needed for a task",
+    "example": "An EC2 role may read objects from one named S3 bucket but cannot delete them or access unrelated buckets."
+  },
+  {
+    "id": "mfa",
+    "question": "What is MFA used for?",
+    "answer": "Require an additional authentication factor",
+    "example": "An administrator signs in using a password and a hardware security key before reaching the account console."
+  },
+  {
+    "id": "root-user",
+    "question": "What is Root user used for?",
+    "answer": "Highly privileged identity created with the account",
+    "example": "An account owner protects root sign-in with MFA and uses workforce access for daily cloud operations."
+  },
+  {
+    "id": "iam-user",
+    "question": "What is IAM user used for?",
+    "answer": "Identity with a unique account principal",
+    "example": "A specialized integration that cannot use federation may require an IAM user with tightly scoped credentials."
+  },
+  {
+    "id": "iam-group",
+    "question": "What is IAM group used for?",
+    "answer": "Collection of IAM users for shared permissions",
+    "example": "A group for auditors provides read-only permissions to its member IAM users."
+  },
+  {
+    "id": "iam-role",
+    "question": "What is IAM role used for?",
+    "answer": "Assumable identity with temporary credentials",
+    "example": "An EC2 application assumes its instance role and reads S3 without embedding permanent access keys."
+  },
+  {
+    "id": "iam-policy",
+    "question": "What is IAM policy used for?",
+    "answer": "Document defining permissions",
+    "example": "A policy permits s3:GetObject on a specific bucket prefix while omitting permission to delete objects."
+  },
+  {
+    "id": "encryption-at-rest",
+    "question": "What is Encryption at rest used for?",
+    "answer": "Protect stored data with encryption",
+    "example": "A database stores its data on encrypted volumes protected using an AWS KMS key."
+  },
+  {
+    "id": "encryption-in-transit",
+    "question": "What is Encryption in transit used for?",
+    "answer": "Protect data moving over a network",
+    "example": "A browser connects to an HTTPS application using TLS and a managed certificate."
+  },
+  {
+    "id": "governance",
+    "question": "What is Governance used for?",
+    "answer": "Establish controls for consistent resource management",
+    "example": "An organization uses account controls and approved deployment patterns across multiple teams."
+  },
+  {
+    "id": "compliance",
+    "question": "What is Compliance used for?",
+    "answer": "Meet applicable regulatory and contractual requirements",
+    "example": "An auditor reviews AWS reports from Artifact and customer configuration evidence from supported tools."
+  },
+  {
+    "id": "region",
+    "question": "What is Region used for?",
+    "answer": "Separate geographic area containing multiple Availability Zones",
+    "example": "A European company chooses a Region near its users and deploys across multiple AZs inside it."
+  },
+  {
+    "id": "availability-zone",
+    "question": "What is Availability Zone used for?",
+    "answer": "Isolated infrastructure location within a Region",
+    "example": "A web application has instances in two AZs connected by a load balancer."
+  },
+  {
+    "id": "edge-location",
+    "question": "What is Edge location used for?",
+    "answer": "Network point near users for delivery and other edge services",
+    "example": "A viewer requests an image and receives a cached copy from a nearby CloudFront location."
+  },
+  {
+    "id": "infrastructure-as-code",
+    "question": "What is Infrastructure as code used for?",
+    "answer": "Define infrastructure in versioned templates",
+    "example": "A team uses the same template to create separate test and production environments."
+  },
+  {
+    "id": "serverless",
+    "question": "What is Serverless used for?",
+    "answer": "Use services with infrastructure management abstracted by the provider",
+    "example": "An uploaded image triggers a Lambda function which writes a thumbnail to S3."
+  },
+  {
+    "id": "containers",
+    "question": "What is Containers used for?",
+    "answer": "Package application code and dependencies in portable units",
+    "example": "A team stores a Docker image in ECR and runs tasks with ECS on Fargate."
+  },
+  {
+    "id": "pay-as-you-go",
+    "question": "What is Pay-as-you-go used for?",
+    "answer": "Pay for consumption according to service pricing",
+    "example": "A temporary workload pays eligible usage charges while running and releases resources afterward."
+  },
+  {
+    "id": "on-demand-instances",
+    "question": "What is On-Demand Instances used for?",
+    "answer": "Purchase EC2 capacity without a long-term usage commitment",
+    "example": "A team runs a short workload whose resource requirements are unpredictable."
+  },
+  {
+    "id": "reserved-instances",
+    "question": "What is Reserved Instances used for?",
+    "answer": "Receive EC2 pricing benefits for eligible committed usage",
+    "example": "A business with stable EC2 usage applies a matching Reserved Instance discount."
+  },
+  {
+    "id": "savings-plans",
+    "question": "What is Savings Plans used for?",
+    "answer": "Commit to an hourly amount of eligible compute usage",
+    "example": "A team with predictable compute spend uses a suitable Savings Plan across supported workloads."
+  },
+  {
+    "id": "spot-instances",
+    "question": "What is Spot Instances used for?",
+    "answer": "Use spare EC2 capacity that can be interrupted",
+    "example": "A batch job checkpoints progress and resumes on other workers after interruptions."
+  },
+  {
+    "id": "dedicated-hosts",
+    "question": "What is Dedicated Hosts used for?",
+    "answer": "Allocate physical servers dedicated to one customer",
+    "example": "A company uses eligible server-bound software licenses that require physical host visibility."
+  },
+  {
+    "id": "aws-free-tier",
+    "question": "What is AWS Free Tier used for?",
+    "answer": "Eligible free offers subject to account and offer terms",
+    "example": "A learner checks account offers and tracks usage before creating practice resources."
+  },
+  {
+    "id": "consolidated-billing",
+    "question": "What is Consolidated billing used for?",
+    "answer": "Combine billing across member accounts",
+    "example": "A company pays one bill for its development, finance and production accounts."
+  },
+  {
+    "id": "aws-support-plans",
+    "question": "What is AWS Support plans used for?",
+    "answer": "Choose technical support coverage according to business needs",
+    "example": "A business chooses an appropriate support offering by evaluating workload criticality, access to technical assistance and operational expertise. Consult the current AWS plan comparison for the included capabilities."
+  },
+  {
+    "id": "rightsizing",
+    "question": "What is Rightsizing used for?",
+    "answer": "Match resource capacity to actual requirements",
+    "example": "A consistently underutilized EC2 instance is moved to a smaller appropriate size after testing."
+  },
+  {
+    "id": "amazon-ec2",
+    "question": "What is Amazon EC2 used for?",
+    "answer": "Virtual machines with customer-controlled operating systems",
+    "example": "A retailer has an existing Java application that needs a specific operating system and runtime. It launches an EC2 instance from an AMI, configures networking and installs the application, then manages its guest OS updates."
+  },
+  {
+    "id": "aws-lambda",
+    "question": "What is AWS Lambda used for?",
+    "answer": "Run event-triggered functions with managed infrastructure",
+    "example": "An online shop stores product photos in S3. An object-created event invokes a Lambda function to generate a thumbnail and writes the result to storage without running a continuously available image-processing server."
+  },
+  {
+    "id": "aws-elastic-beanstalk",
+    "question": "What is AWS Elastic Beanstalk used for?",
+    "answer": "Deploy applications while AWS provisions supporting resources",
+    "example": "A small team publishes a Java web application with environment health monitoring and managed platform updates."
+  },
+  {
+    "id": "amazon-ecs",
+    "question": "What is Amazon ECS used for?",
+    "answer": "Orchestrate containers using AWS-native scheduling",
+    "example": "An online store runs separate cart and payment containers and keeps a desired number of service tasks running."
+  },
+  {
+    "id": "amazon-eks",
+    "question": "What is Amazon EKS used for?",
+    "answer": "Run managed Kubernetes clusters",
+    "example": "A team migrating existing Kubernetes manifests runs its services on an EKS cluster."
+  },
+  {
+    "id": "aws-fargate",
+    "question": "What is AWS Fargate used for?",
+    "answer": "Run containers without managing worker servers",
+    "example": "An ECS service processes incoming jobs without a team managing EC2 worker hosts."
+  },
+  {
+    "id": "amazon-lightsail",
+    "question": "What is Amazon Lightsail used for?",
+    "answer": "Simplified virtual servers with bundled resources",
+    "example": "An independent business launches a small WordPress site with a known resource bundle."
+  },
+  {
+    "id": "aws-batch",
+    "question": "What is AWS Batch used for?",
+    "answer": "Schedule and execute batch computing jobs",
+    "example": "A research organization submits thousands of independent simulation jobs to run overnight."
+  },
+  {
+    "id": "ec2-auto-scaling",
+    "question": "What is EC2 Auto Scaling used for?",
+    "answer": "Adjust EC2 instance count to match demand",
+    "example": "A store's group increases from two to five instances when demand rises and scales back afterward."
+  },
+  {
+    "id": "elastic-load-balancing",
+    "question": "What is Elastic Load Balancing used for?",
+    "answer": "Distribute incoming traffic among healthy targets",
+    "example": "A public application distributes user requests to healthy EC2 instances across AZs."
+  },
+  {
+    "id": "amazon-s3",
+    "question": "What is Amazon S3 used for?",
+    "answer": "Store objects in buckets using keys",
+    "example": "A school stores lecture recordings and PDF handouts as objects in a bucket. Authorized applications retrieve the files by key, and lifecycle policies can move older recordings to a suitable storage class."
+  },
+  {
+    "id": "s3-storage-classes",
+    "question": "What is S3 Storage Classes used for?",
+    "answer": "Match object storage tiers to access and retrieval requirements",
+    "example": "A company keeps recent invoices in frequently accessed storage and moves older archives to an appropriate Glacier class."
+  },
+  {
+    "id": "amazon-ebs",
+    "question": "What is Amazon EBS used for?",
+    "answer": "Persistent block storage for EC2",
+    "example": "A Linux EC2 instance uses an EBS boot volume and an additional persistent volume for application files. The team periodically creates snapshots and can restore a new volume when recovery is needed."
+  },
+  {
+    "id": "amazon-efs",
+    "question": "What is Amazon EFS used for?",
+    "answer": "Managed elastic NFS file system",
+    "example": "Three Linux web servers run in separate AZs. Each mounts a regional EFS file system and reads the same shared uploaded files without separately copying them between servers."
+  },
+  {
+    "id": "amazon-fsx",
+    "question": "What is Amazon FSx used for?",
+    "answer": "Managed file systems for specialized workloads",
+    "example": "A Windows application accesses a shared SMB file system managed through FSx for Windows File Server."
+  },
+  {
+    "id": "aws-storage-gateway",
+    "question": "What is AWS Storage Gateway used for?",
+    "answer": "Connect on-premises applications to cloud-backed storage",
+    "example": "A local backup application writes to a gateway connected to cloud-backed storage."
+  },
+  {
+    "id": "aws-backup",
+    "question": "What is AWS Backup used for?",
+    "answer": "Centralize backup policies across supported resources",
+    "example": "A company applies common backup policies to supported databases and storage across accounts."
+  },
+  {
+    "id": "amazon-rds",
+    "question": "What is Amazon RDS used for?",
+    "answer": "Managed relational database engines",
+    "example": "An online store needs a managed PostgreSQL database for orders. Its application connects to an RDS endpoint and uses SQL while AWS manages the underlying database infrastructure and supported maintenance."
+  },
+  {
+    "id": "amazon-aurora",
+    "question": "What is Amazon Aurora used for?",
+    "answer": "AWS-built relational engine compatible with MySQL or PostgreSQL",
+    "example": "A transactional application migrates to a compatible relational engine with managed distributed storage."
+  },
+  {
+    "id": "amazon-dynamodb",
+    "question": "What is Amazon DynamoDB used for?",
+    "answer": "Managed key-value and document NoSQL database",
+    "example": "A shopping application stores each cart using the customer ID as an access key. An API reads and updates cart items without maintaining a relational database server."
+  },
+  {
+    "id": "amazon-redshift",
+    "question": "What is Amazon Redshift used for?",
+    "answer": "Managed analytical data warehouse",
+    "example": "Executives analyze years of order history by product, region and season using a warehouse."
+  },
+  {
+    "id": "amazon-elasticache",
+    "question": "What is Amazon ElastiCache used for?",
+    "answer": "Managed in-memory caching",
+    "example": "A product page reads frequently requested product metadata from cache rather than querying its database each time."
+  },
+  {
+    "id": "amazon-documentdb",
+    "question": "What is Amazon DocumentDB used for?",
+    "answer": "Managed document database with MongoDB compatibility",
+    "example": "A team stores product catalog documents using an application built around MongoDB-style queries."
+  },
+  {
+    "id": "amazon-neptune",
+    "question": "What is Amazon Neptune used for?",
+    "answer": "Managed graph database",
+    "example": "A fraud team explores links among accounts, devices and transactions to uncover suspicious relationships."
+  },
+  {
+    "id": "amazon-vpc",
+    "question": "What is Amazon VPC used for?",
+    "answer": "Logically isolated virtual network in AWS",
+    "example": "An application places its public load balancer in public subnets and database in private subnets. Route tables and security groups allow required paths while limiting direct access to private workloads."
+  },
+  {
+    "id": "amazon-route-53",
+    "question": "What is Amazon Route 53 used for?",
+    "answer": "DNS and domain registration with routing policies",
+    "example": "An application domain resolves to an endpoint selected according to its configured routing rules."
+  },
+  {
+    "id": "amazon-cloudfront",
+    "question": "What is Amazon CloudFront used for?",
+    "answer": "Content delivery network with edge caching",
+    "example": "A media site uses CloudFront to deliver images from an S3 origin. On a cache miss the distribution retrieves the object; later eligible requests can use a cached copy nearer the viewer."
+  },
+  {
+    "id": "aws-direct-connect",
+    "question": "What is AWS Direct Connect used for?",
+    "answer": "Dedicated network connection to AWS",
+    "example": "An enterprise needs consistent private connectivity between its office network and AWS for frequent transfers."
+  },
+  {
+    "id": "aws-site-to-site-vpn",
+    "question": "What is AWS Site-to-Site VPN used for?",
+    "answer": "Encrypted IPsec tunnels between networks",
+    "example": "A branch office connects its local network to a VPC over the internet."
+  },
+  {
+    "id": "amazon-api-gateway",
+    "question": "What is Amazon API Gateway used for?",
+    "answer": "Create and manage API endpoints",
+    "example": "A mobile app submits orders through an HTTPS API that invokes Lambda."
+  },
+  {
+    "id": "aws-transit-gateway",
+    "question": "What is AWS Transit Gateway used for?",
+    "answer": "Central hub for connecting VPCs and networks",
+    "example": "A company connects dozens of VPCs and an office network using a shared routing hub."
+  },
+  {
+    "id": "aws-global-accelerator",
+    "question": "What is AWS Global Accelerator used for?",
+    "answer": "Route traffic over the AWS global network via static IP addresses",
+    "example": "A global game service improves network routing to regional endpoints while keeping stable entry IPs."
+  },
+  {
+    "id": "internet-gateway",
+    "question": "What is Internet Gateway used for?",
+    "answer": "Connect a VPC to the public internet",
+    "example": "A web server with public addressing uses a route to the internet gateway to serve clients."
+  },
+  {
+    "id": "nat-gateway",
+    "question": "What is NAT Gateway used for?",
+    "answer": "Enable outbound internet connections from private IPv4 subnets",
+    "example": "Private EC2 instances download package updates while avoiding direct unsolicited inbound internet connections."
+  },
+  {
+    "id": "security-groups",
+    "question": "What is Security Groups used for?",
+    "answer": "Stateful traffic rules at resource interfaces",
+    "example": "A web security group allows HTTPS from clients, while a database security group allows traffic from the application group."
+  },
+  {
+    "id": "network-acls",
+    "question": "What is Network ACLs used for?",
+    "answer": "Stateless subnet traffic rules with allow and deny",
+    "example": "A team adds a subnet-level deny rule for a disallowed source range and configures required return traffic."
+  },
+  {
+    "id": "aws-iam",
+    "question": "What is AWS IAM used for?",
+    "answer": "Control access to AWS resources with identities and policies",
+    "example": "A reporting job assumes a role that permits reading one S3 prefix but cannot delete objects or access unrelated data. Any applicable explicit deny takes precedence over an allow."
+  },
+  {
+    "id": "aws-iam-identity-center",
+    "question": "What is AWS IAM Identity Center used for?",
+    "answer": "Centralize workforce access to AWS accounts",
+    "example": "Employees sign in through an organizational identity portal and select the account and role assigned to them."
+  },
+  {
+    "id": "aws-kms",
+    "question": "What is AWS KMS used for?",
+    "answer": "Create and manage cryptographic keys",
+    "example": "An application encrypts data through an S3 or database integration with an appropriate KMS key."
+  },
+  {
+    "id": "aws-secrets-manager",
+    "question": "What is AWS Secrets Manager used for?",
+    "answer": "Store and rotate application secrets",
+    "example": "A database application retrieves its credentials securely and uses configured automatic rotation."
+  },
+  {
+    "id": "aws-shield",
+    "question": "What is AWS Shield used for?",
+    "answer": "Protect against distributed denial-of-service attacks",
+    "example": "A public application needs protection against distributed traffic floods."
+  },
+  {
+    "id": "aws-waf",
+    "question": "What is AWS WAF used for?",
+    "answer": "Filter HTTP requests using web access rules",
+    "example": "An application blocks common malicious HTTP request patterns before they reach its backend."
+  },
+  {
+    "id": "amazon-guardduty",
+    "question": "What is Amazon GuardDuty used for?",
+    "answer": "Detect suspicious activity and potential threats",
+    "example": "A security team receives a finding about suspicious AWS activity. Analysts investigate its context and decide whether to revoke affected credentials or take other response actions."
+  },
+  {
+    "id": "amazon-inspector",
+    "question": "What is Amazon Inspector used for?",
+    "answer": "Find software vulnerabilities in supported workloads",
+    "example": "An operations team receives findings for known vulnerabilities affecting supported application packages or container images and prioritizes remediation."
+  },
+  {
+    "id": "amazon-macie",
+    "question": "What is Amazon Macie used for?",
+    "answer": "Discover sensitive data in S3",
+    "example": "A compliance team scans eligible S3 objects to identify possible personal information, then reviews access and data handling controls for those objects."
+  },
+  {
+    "id": "aws-security-hub",
+    "question": "What is AWS Security Hub used for?",
+    "answer": "Aggregate security findings and assess security posture",
+    "example": "A security team reviews findings from Inspector, GuardDuty and other integrations in a centralized view."
+  },
+  {
+    "id": "aws-artifact",
+    "question": "What is AWS Artifact used for?",
+    "answer": "Access AWS compliance documents and agreements",
+    "example": "An auditor downloads an available independent AWS compliance report when assessing a workload."
+  },
+  {
+    "id": "amazon-cognito",
+    "question": "What is Amazon Cognito used for?",
+    "answer": "Provide authentication and identity for applications",
+    "example": "A customer-facing mobile app offers user registration, sign-in and token-based authentication."
+  },
+  {
+    "id": "aws-certificate-manager",
+    "question": "What is AWS Certificate Manager used for?",
+    "answer": "Provision and manage TLS certificates",
+    "example": "A team attaches a managed public TLS certificate to an Application Load Balancer for HTTPS."
+  },
+  {
+    "id": "aws-audit-manager",
+    "question": "What is AWS Audit Manager used for?",
+    "answer": "Collect evidence for audit assessments",
+    "example": "A compliance team organizes evidence about AWS resource configurations for a planned assessment."
+  },
+  {
+    "id": "amazon-cloudwatch",
+    "question": "What is Amazon CloudWatch used for?",
+    "answer": "Monitor metrics, logs and alarms",
+    "example": "An application publishes logs and EC2 reports CPU metrics. A CloudWatch alarm monitors sustained high CPU and can notify the operations team or trigger a configured action."
+  },
+  {
+    "id": "aws-cloudtrail",
+    "question": "What is AWS CloudTrail used for?",
+    "answer": "Record AWS account activity and API events",
+    "example": "An administrator discovers that a resource was deleted. CloudTrail records can help establish which supported API action ran, when it occurred and which principal initiated it."
+  },
+  {
+    "id": "aws-config",
+    "question": "What is AWS Config used for?",
+    "answer": "Record resource configurations and evaluate rules",
+    "example": "A governance team evaluates supported resources against configuration rules and reviews resource history when it needs to understand when a configuration changed."
+  },
+  {
+    "id": "aws-trusted-advisor",
+    "question": "What is AWS Trusted Advisor used for?",
+    "answer": "Provide recommendations across operational categories",
+    "example": "A team identifies optimization opportunities and reviews the recommended next actions."
+  },
+  {
+    "id": "aws-organizations",
+    "question": "What is AWS Organizations used for?",
+    "answer": "Manage multiple AWS accounts centrally",
+    "example": "A company groups accounts by business unit and applies policy guardrails."
+  },
+  {
+    "id": "aws-control-tower",
+    "question": "What is AWS Control Tower used for?",
+    "answer": "Establish and govern a multi-account landing zone",
+    "example": "A company establishes a standardized process for vending new workload accounts."
+  },
+  {
+    "id": "aws-cloudformation",
+    "question": "What is AWS CloudFormation used for?",
+    "answer": "Provision infrastructure from templates",
+    "example": "A developer deploys consistent VPCs and application infrastructure in test and production accounts."
+  },
+  {
+    "id": "aws-systems-manager",
+    "question": "What is AWS Systems Manager used for?",
+    "answer": "Operate and manage fleets of supported nodes",
+    "example": "An operations team patches a fleet of managed EC2 instances centrally."
+  },
+  {
+    "id": "aws-health-dashboard",
+    "question": "What is AWS Health Dashboard used for?",
+    "answer": "Report AWS service events affecting resources",
+    "example": "A team receives notice of maintenance that may affect a resource and plans a response."
+  },
+  {
+    "id": "aws-service-catalog",
+    "question": "What is AWS Service Catalog used for?",
+    "answer": "Provide approved infrastructure products",
+    "example": "A developer launches an approved database configuration from a company catalog."
+  },
+  {
+    "id": "amazon-sqs",
+    "question": "What is Amazon SQS used for?",
+    "answer": "Buffer messages for asynchronous processing",
+    "example": "A web application accepts orders and publishes work messages to SQS. Independent workers retrieve and process orders as capacity becomes available, allowing the queue to absorb temporary surges."
+  },
+  {
+    "id": "amazon-sns",
+    "question": "What is Amazon SNS used for?",
+    "answer": "Publish messages to multiple subscribers",
+    "example": "An order service publishes a notification to an SNS topic. Configured subscriptions independently deliver messages to a billing queue, a Lambda notification function and an email recipient."
+  },
+  {
+    "id": "amazon-eventbridge",
+    "question": "What is Amazon EventBridge used for?",
+    "answer": "Route events to targets using rules",
+    "example": "An order-created event arrives at an event bus. Rules route matching events to the configured targets for fulfillment and analytics without directly coupling the producer to every consumer."
+  },
+  {
+    "id": "aws-step-functions",
+    "question": "What is AWS Step Functions used for?",
+    "answer": "Coordinate tasks in state-machine workflows",
+    "example": "A document pipeline invokes extraction, validates results and stores the processed document in a sequence."
+  },
+  {
+    "id": "amazon-athena",
+    "question": "What is Amazon Athena used for?",
+    "answer": "Query S3 data with SQL without managing servers",
+    "example": "A team queries a month of access logs in S3 without loading them into a dedicated warehouse."
+  },
+  {
+    "id": "aws-glue",
+    "question": "What is AWS Glue used for?",
+    "answer": "Discover and integrate data with managed ETL",
+    "example": "A team cleans raw logs, converts them to a columnar format and catalogs them for analytics."
+  },
+  {
+    "id": "amazon-kinesis",
+    "question": "What is Amazon Kinesis used for?",
+    "answer": "Collect and process streaming data",
+    "example": "A retail app streams click events and computes near-real-time trends."
+  },
+  {
+    "id": "amazon-quicksight",
+    "question": "What is Amazon QuickSight used for?",
+    "answer": "Create business intelligence dashboards",
+    "example": "An executive explores regional sales trends through an interactive dashboard built from a data source."
+  },
+  {
+    "id": "amazon-emr",
+    "question": "What is Amazon EMR used for?",
+    "answer": "Run big-data frameworks such as Spark",
+    "example": "A data team executes Spark transformations on a large historical dataset."
+  },
+  {
+    "id": "amazon-sagemaker-ai",
+    "question": "What is Amazon SageMaker AI used for?",
+    "answer": "Build, train and deploy machine learning models",
+    "example": "A company trains a custom model to predict demand from historical sales data."
+  },
+  {
+    "id": "amazon-bedrock",
+    "question": "What is Amazon Bedrock used for?",
+    "answer": "Use managed foundation models for generative AI",
+    "example": "A support application uses a foundation model to summarize customer conversations."
+  },
+  {
+    "id": "amazon-rekognition",
+    "question": "What is Amazon Rekognition used for?",
+    "answer": "Analyze images and video",
+    "example": "A media application labels objects in uploaded photographs to help users search them."
+  },
+  {
+    "id": "amazon-comprehend",
+    "question": "What is Amazon Comprehend used for?",
+    "answer": "Extract meaning and sentiment from text",
+    "example": "A company analyzes written customer feedback to identify sentiment and recurring entities."
+  },
+  {
+    "id": "amazon-polly",
+    "question": "What is Amazon Polly used for?",
+    "answer": "Convert text into synthesized speech",
+    "example": "An accessibility application reads written articles aloud."
+  },
+  {
+    "id": "amazon-transcribe",
+    "question": "What is Amazon Transcribe used for?",
+    "answer": "Convert speech into text",
+    "example": "A contact center converts recorded conversations into text for review."
+  },
+  {
+    "id": "amazon-translate",
+    "question": "What is Amazon Translate used for?",
+    "answer": "Translate text between languages",
+    "example": "An e-commerce site translates product descriptions into another language."
+  },
+  {
+    "id": "amazon-textract",
+    "question": "What is Amazon Textract used for?",
+    "answer": "Extract text and structured fields from documents",
+    "example": "An accounting application pulls invoice fields from scanned documents."
+  },
+  {
+    "id": "amazon-lex",
+    "question": "What is Amazon Lex used for?",
+    "answer": "Build conversational interfaces",
+    "example": "A chatbot asks a customer for an order number and invokes a backend to retrieve status."
+  },
+  {
+    "id": "aws-migration-hub",
+    "question": "What is AWS Migration Hub used for?",
+    "answer": "Track migrations across supported tools",
+    "example": "A migration program tracks which servers and applications have completed their move."
+  },
+  {
+    "id": "aws-application-migration-service",
+    "question": "What is AWS Application Migration Service used for?",
+    "answer": "Replicate servers for lift-and-shift migration",
+    "example": "A company replicates a legacy physical server and tests its EC2 launch before migration."
+  },
+  {
+    "id": "aws-database-migration-service",
+    "question": "What is AWS Database Migration Service used for?",
+    "answer": "Migrate and replicate database data",
+    "example": "A company migrates an operational database to a target database while minimizing interruption using supported replication."
+  },
+  {
+    "id": "aws-datasync",
+    "question": "What is AWS DataSync used for?",
+    "answer": "Automate data transfers between storage locations",
+    "example": "A team copies a large local file share into S3 on a scheduled basis."
+  },
+  {
+    "id": "aws-transfer-family",
+    "question": "What is AWS Transfer Family used for?",
+    "answer": "Managed file transfer endpoints for supported protocols",
+    "example": "An external partner sends nightly files over SFTP into an S3 bucket."
+  },
+  {
+    "id": "aws-budgets",
+    "question": "What is AWS Budgets used for?",
+    "answer": "Track cost and usage against thresholds",
+    "example": "A project owner gets an alert when forecast monthly spend crosses a defined limit."
+  },
+  {
+    "id": "aws-cost-explorer",
+    "question": "What is AWS Cost Explorer used for?",
+    "answer": "Analyze historical and forecast AWS spending",
+    "example": "A finance analyst compares monthly spend by AWS service and identifies the source of an increase."
+  },
+  {
+    "id": "aws-pricing-calculator",
+    "question": "What is AWS Pricing Calculator used for?",
+    "answer": "Estimate planned AWS resource costs",
+    "example": "An architect estimates monthly compute, storage and transfer for a proposed web application."
+  },
+  {
+    "id": "aws-cost-and-usage-reports",
+    "question": "What is AWS Cost and Usage Reports used for?",
+    "answer": "Export detailed billing and usage records",
+    "example": "A large company imports itemized usage records into its analytics platform for chargeback."
+  },
+  {
+    "id": "aws-outposts",
+    "question": "What is AWS Outposts used for?",
+    "answer": "Extend AWS infrastructure to customer premises",
+    "example": "A factory runs applications close to local equipment while using supported AWS infrastructure and management capabilities."
+  },
+  {
+    "id": "amazon-ecr",
+    "question": "What is Amazon ECR used for?",
+    "answer": "Managed container image registry",
+    "example": "A CI pipeline builds a Docker image, pushes it to ECR and ECS retrieves it to launch tasks."
+  },
+  {
+    "id": "amazon-opensearch-service",
+    "question": "What is Amazon OpenSearch Service used for?",
+    "answer": "Search and analyze indexed data",
+    "example": "An operations team searches application logs by error type and time period."
+  },
+  {
+    "id": "aws-compute-optimizer",
+    "question": "What is AWS Compute Optimizer used for?",
+    "answer": "Recommend resource sizing based on utilization",
+    "example": "A team reviews an EC2 recommendation to identify a smaller instance suited to its observed demand."
+  },
+  {
+    "id": "aws-license-manager",
+    "question": "What is AWS License Manager used for?",
+    "answer": "Track software licensing rules and usage",
+    "example": "An enterprise tracks bring-your-own-license usage against agreed entitlement limits."
+  },
+  {
+    "id": "aws-well-architected-tool",
+    "question": "What is AWS Well-Architected Tool used for?",
+    "answer": "Assess workloads against architecture best practices",
+    "example": "An architecture team reviews security, reliability, cost and other pillar practices before launch."
+  },
+  {
+    "id": "aws-service-quotas",
+    "question": "What is AWS Service Quotas used for?",
+    "answer": "View and request increases to supported service limits",
+    "example": "A team checks its EC2 quota and requests an increase before a launch requiring more capacity."
+  },
+  {
+    "id": "aws-management-console",
+    "question": "What is AWS Management Console used for?",
+    "answer": "Browser interface for operating AWS services",
+    "example": "A new learner opens the S3 console to inspect buckets and their settings."
+  },
+  {
+    "id": "aws-cli",
+    "question": "What is AWS CLI used for?",
+    "answer": "Command-line access to AWS service APIs",
+    "example": "An operator scripts a repeated S3 listing and transfer operation."
+  },
+  {
+    "id": "aws-codebuild",
+    "question": "What is AWS CodeBuild used for?",
+    "answer": "Run managed build and test jobs",
+    "example": "A code change triggers a build that compiles a web app and publishes its build artifact."
+  },
+  {
+    "id": "aws-codepipeline",
+    "question": "What is AWS CodePipeline used for?",
+    "answer": "Automate software release stages",
+    "example": "A new repository commit triggers build and test stages and then a deployment."
+  },
+  {
+    "id": "aws-x-ray",
+    "question": "What is AWS X-Ray used for?",
+    "answer": "Trace requests across distributed applications",
+    "example": "A team follows a slow request through an API, function and database to locate latency."
+  },
+  {
+    "id": "aws-privatelink",
+    "question": "What is AWS PrivateLink used for?",
+    "answer": "Access supported services privately through VPC endpoints",
+    "example": "An application in a private VPC accesses a service through a private endpoint without a public internet path."
+  },
+  {
+    "id": "aws-cloudhsm",
+    "question": "What is AWS CloudHSM used for?",
+    "answer": "Operate dedicated hardware security modules",
+    "example": "A regulated application requires dedicated HSMs and customer-controlled cryptographic operations."
+  },
+  {
+    "id": "aws-firewall-manager",
+    "question": "What is AWS Firewall Manager used for?",
+    "answer": "Administer security policies centrally across accounts",
+    "example": "A security team distributes common web ACL protections across many AWS accounts."
+  },
+  {
+    "id": "aws-resource-access-manager",
+    "question": "What is AWS Resource Access Manager used for?",
+    "answer": "Share supported AWS resources across accounts",
+    "example": "A network team shares subnets so other accounts can deploy supported workloads in them."
+  },
+  {
+    "id": "amazon-detective",
+    "question": "What is Amazon Detective used for?",
+    "answer": "Investigate relationships in security findings",
+    "example": "An investigator explores which API calls and identities relate to an unusual security finding."
+  },
+  {
+    "id": "aws-application-discovery-service",
+    "question": "What is AWS Application Discovery Service used for?",
+    "answer": "Collect information about on-premises workloads",
+    "example": "A migration team records server characteristics and dependencies before selecting strategies."
+  },
+  {
+    "id": "aws-elastic-disaster-recovery",
+    "question": "What is AWS Elastic Disaster Recovery used for?",
+    "answer": "Replicate supported workloads for recovery on AWS",
+    "example": "A business replicates its critical servers and rehearses launching recovery instances in AWS."
+  },
+  {
+    "id": "amazon-simple-email-service",
+    "question": "What is Amazon Simple Email Service used for?",
+    "answer": "Send and receive email programmatically",
+    "example": "An online retailer sends order confirmations and password-reset emails programmatically."
+  },
+  {
+    "id": "amazon-connect",
+    "question": "What is Amazon Connect used for?",
+    "answer": "Cloud contact center service",
+    "example": "A customer support team routes incoming calls to the appropriate agents and collects service metrics."
+  },
+  {
+    "id": "aws-iot-core",
+    "question": "What is AWS IoT Core used for?",
+    "answer": "Connect devices securely to cloud applications",
+    "example": "A sensor fleet sends measurements to AWS for processing and alerts."
+  },
+  {
+    "id": "aws-amplify",
+    "question": "What is AWS Amplify used for?",
+    "answer": "Build and deploy web and mobile applications",
+    "example": "A frontend developer connects a source repository to hosting and deploys a web application after changes."
+  },
+  {
+    "id": "amazon-workspaces",
+    "question": "What is Amazon WorkSpaces used for?",
+    "answer": "Managed virtual desktops",
+    "example": "Remote staff connect to virtual desktops from their devices while IT manages the desktop environment."
+  },
+  {
+    "id": "aws-marketplace",
+    "question": "What is AWS Marketplace used for?",
+    "answer": "Discover and procure third-party software, data and services for use on AWS",
+    "example": "A security team purchases a vendor firewall appliance from Marketplace and launches the supported image in its AWS account."
+  },
+  {
+    "id": "amazon-appstream-2-0",
+    "question": "What is Amazon AppStream 2.0 used for?",
+    "answer": "Stream managed desktop applications to end users",
+    "example": "A university streams a specialized desktop design application to students using supported devices, without installing it on every student's machine."
+  },
+  {
+    "id": "amazon-workspaces-secure-browser",
+    "question": "What is Amazon WorkSpaces Secure Browser used for?",
+    "answer": "Provide isolated remote browsing sessions for authorized users",
+    "example": "An existing customer provides contractors with remote browser access to internal web applications and configures controls for file transfer and clipboard use."
+  },
+  {
+    "id": "amazon-q",
+    "question": "What is Amazon Q used for?",
+    "answer": "Generative AI assistants for supported business and development workflows",
+    "example": "A developer asks Q Developer to explain AWS code and suggest a way to resolve an application development issue, then reviews the result."
+  },
+  {
+    "id": "aws-auto-scaling",
+    "question": "What is AWS Auto Scaling used for?",
+    "answer": "Adjust capacity of supported scalable AWS resources according to configured policies",
+    "example": "An application needs to adjust compute or database read capacity as request volume changes. The team configures suitable scaling targets for each supported resource."
+  },
+  {
+    "id": "migration-evaluator",
+    "question": "What is Migration Evaluator used for?",
+    "answer": "Assess existing infrastructure and inform a cloud migration business case",
+    "example": "A company considering moving its data center compares expected cloud costs with its existing server estate before committing to a migration."
+  },
+  {
+    "id": "aws-schema-conversion-tool",
+    "question": "What is AWS Schema Conversion Tool used for?",
+    "answer": "Convert supported database schemas between different database engines",
+    "example": "A migration team evaluates converting a source relational database schema to Aurora PostgreSQL and reviews objects that cannot be converted automatically."
+  },
+  {
+    "id": "aws-client-vpn",
+    "question": "What is AWS Client VPN used for?",
+    "answer": "Provide authorized remote users with encrypted access to connected networks",
+    "example": "A remote employee uses a VPN client to access a private application running in an AWS VPC."
+  },
+  {
+    "id": "aws-directory-service",
+    "question": "What is AWS Directory Service used for?",
+    "answer": "Use managed or integrated Microsoft Active Directory capabilities with compatible AWS workloads",
+    "example": "An enterprise joins compatible Windows workloads on AWS to a managed Microsoft Active Directory deployment."
+  },
+  {
+    "id": "amazon-s3-glacier",
+    "question": "What is Amazon S3 Glacier used for?",
+    "answer": "Archive rarely accessed objects using S3 Glacier storage classes",
+    "example": "A company keeps long-term compliance archives in S3 Glacier Deep Archive because retrieval can wait, while keeping frequently requested reports in a more suitable class."
+  }
+]

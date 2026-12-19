@@ -1,0 +1,436 @@
+[
+  {
+    "id": "cloud-computing",
+    "domain": "cloud-concepts",
+    "name": "Cloud computing",
+    "summary": "Access IT resources on demand over a network",
+    "example": "Provision computing without purchasing physical servers",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Cloud computing",
+      "Business outcome"
+    ],
+    "diagram": "cloud-computing"
+  },
+  {
+    "id": "elasticity",
+    "domain": "cloud-concepts",
+    "name": "Elasticity",
+    "summary": "Adjust capacity automatically as demand rises and falls",
+    "example": "Release unused resources after a traffic spike",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Elasticity",
+      "Business outcome"
+    ],
+    "diagram": "elasticity"
+  },
+  {
+    "id": "horizontal-scaling",
+    "domain": "cloud-concepts",
+    "name": "Horizontal scaling",
+    "summary": "Increase capacity by adding more resources",
+    "example": "Add servers behind a load balancer",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Horizontal scaling",
+      "Business outcome"
+    ],
+    "diagram": "horizontal-scaling"
+  },
+  {
+    "id": "vertical-scaling",
+    "domain": "cloud-concepts",
+    "name": "Vertical scaling",
+    "summary": "Increase capacity of an individual resource",
+    "example": "Resize a virtual machine to more memory",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Vertical scaling",
+      "Business outcome"
+    ],
+    "diagram": "vertical-scaling"
+  },
+  {
+    "id": "high-availability",
+    "domain": "cloud-concepts",
+    "name": "High availability",
+    "summary": "Reduce downtime through redundant deployment",
+    "example": "Use multiple Availability Zones to survive an outage",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "High availability",
+      "Business outcome"
+    ],
+    "diagram": "high-availability"
+  },
+  {
+    "id": "fault-tolerance",
+    "domain": "cloud-concepts",
+    "name": "Fault tolerance",
+    "summary": "Continue functioning despite component failure",
+    "example": "Use redundant components to prevent interruption",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Fault tolerance",
+      "Business outcome"
+    ],
+    "diagram": "fault-tolerance"
+  },
+  {
+    "id": "disaster-recovery",
+    "domain": "cloud-concepts",
+    "name": "Disaster recovery",
+    "summary": "Restore workloads following a disruptive event",
+    "example": "Recover from backups in another Region",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Disaster recovery",
+      "Business outcome"
+    ],
+    "diagram": "disaster-recovery"
+  },
+  {
+    "id": "agility",
+    "domain": "cloud-concepts",
+    "name": "Agility",
+    "summary": "Deliver and experiment quickly through rapid provisioning",
+    "example": "Create a test environment in minutes",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Agility",
+      "Business outcome"
+    ],
+    "diagram": "agility"
+  },
+  {
+    "id": "economies-of-scale",
+    "domain": "cloud-concepts",
+    "name": "Economies of scale",
+    "summary": "Shared provider purchasing power can reduce unit costs",
+    "example": "Benefit from provider-wide infrastructure efficiency",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Economies of scale",
+      "Business outcome"
+    ],
+    "diagram": "economies-of-scale"
+  },
+  {
+    "id": "capex",
+    "domain": "cloud-concepts",
+    "name": "CapEx",
+    "summary": "Upfront investment in long-lived assets",
+    "example": "Purchase physical servers for a data center",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "CapEx",
+      "Business outcome"
+    ],
+    "diagram": "capex"
+  },
+  {
+    "id": "opex",
+    "domain": "cloud-concepts",
+    "name": "OpEx",
+    "summary": "Ongoing operating expenditure",
+    "example": "Pay recurring cloud consumption charges",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "OpEx",
+      "Business outcome"
+    ],
+    "diagram": "opex"
+  },
+  {
+    "id": "iaas",
+    "domain": "cloud-concepts",
+    "name": "IaaS",
+    "summary": "Rent infrastructure while controlling operating systems and applications",
+    "example": "Run a customized virtual machine",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "IaaS",
+      "Business outcome"
+    ],
+    "diagram": "iaas"
+  },
+  {
+    "id": "paas",
+    "domain": "cloud-concepts",
+    "name": "PaaS",
+    "summary": "Use a managed application platform",
+    "example": "Deploy code without assembling underlying infrastructure",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "PaaS",
+      "Business outcome"
+    ],
+    "diagram": "paas"
+  },
+  {
+    "id": "saas",
+    "domain": "cloud-concepts",
+    "name": "SaaS",
+    "summary": "Use a complete provider-managed application",
+    "example": "Access hosted email through a browser",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "SaaS",
+      "Business outcome"
+    ],
+    "diagram": "saas"
+  },
+  {
+    "id": "public-cloud",
+    "domain": "cloud-concepts",
+    "name": "Public cloud",
+    "summary": "Use infrastructure offered to multiple customers by a cloud provider",
+    "example": "Deploy an application in AWS",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Public cloud",
+      "Business outcome"
+    ],
+    "diagram": "public-cloud"
+  },
+  {
+    "id": "private-cloud",
+    "domain": "cloud-concepts",
+    "name": "Private cloud",
+    "summary": "Cloud infrastructure dedicated to one organization",
+    "example": "Operate a private cloud for internal workloads",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Private cloud",
+      "Business outcome"
+    ],
+    "diagram": "private-cloud"
+  },
+  {
+    "id": "hybrid-cloud",
+    "domain": "cloud-concepts",
+    "name": "Hybrid cloud",
+    "summary": "Combine cloud and on-premises environments",
+    "example": "Keep a local application connected to cloud storage",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Hybrid cloud",
+      "Business outcome"
+    ],
+    "diagram": "hybrid-cloud"
+  },
+  {
+    "id": "operational-excellence",
+    "domain": "cloud-concepts",
+    "name": "Operational excellence",
+    "summary": "Improve operations through monitoring and continuous improvement",
+    "example": "Automate repeatable deployment procedures",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Operational excellence",
+      "Business outcome"
+    ],
+    "diagram": "operational-excellence"
+  },
+  {
+    "id": "security-pillar",
+    "domain": "cloud-concepts",
+    "name": "Security pillar",
+    "summary": "Protect information systems and assets",
+    "example": "Apply identity controls and data protection",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Security pillar",
+      "Business outcome"
+    ],
+    "diagram": "security-pillar"
+  },
+  {
+    "id": "reliability-pillar",
+    "domain": "cloud-concepts",
+    "name": "Reliability pillar",
+    "summary": "Recover and consistently perform expected functions",
+    "example": "Test recovery from failed components",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Reliability pillar",
+      "Business outcome"
+    ],
+    "diagram": "reliability-pillar"
+  },
+  {
+    "id": "performance-efficiency",
+    "domain": "cloud-concepts",
+    "name": "Performance efficiency",
+    "summary": "Use computing resources efficiently for requirements",
+    "example": "Select an appropriate processor and instance type",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Performance efficiency",
+      "Business outcome"
+    ],
+    "diagram": "performance-efficiency"
+  },
+  {
+    "id": "cost-optimization",
+    "domain": "cloud-concepts",
+    "name": "Cost optimization",
+    "summary": "Deliver business value while minimizing unnecessary expense",
+    "example": "Remove idle resources",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Cost optimization",
+      "Business outcome"
+    ],
+    "diagram": "cost-optimization"
+  },
+  {
+    "id": "sustainability",
+    "domain": "cloud-concepts",
+    "name": "Sustainability",
+    "summary": "Minimize environmental impact of workloads",
+    "example": "Improve resource utilization and reduce waste",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Sustainability",
+      "Business outcome"
+    ],
+    "diagram": "sustainability"
+  },
+  {
+    "id": "aws-cloud-adoption-framework",
+    "domain": "cloud-concepts",
+    "name": "AWS Cloud Adoption Framework",
+    "summary": "Coordinate organizational cloud transformation across six perspectives",
+    "example": "Align business, people, governance, platform, security and operations",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "AWS Cloud Adoption Framework",
+      "Business outcome"
+    ],
+    "diagram": "aws-cloud-adoption-framework"
+  },
+  {
+    "id": "rehost",
+    "domain": "cloud-concepts",
+    "name": "Rehost",
+    "summary": "Move a workload with minimal changes",
+    "example": "Lift and shift a server to EC2",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Rehost",
+      "Business outcome"
+    ],
+    "diagram": "rehost"
+  },
+  {
+    "id": "replatform",
+    "domain": "cloud-concepts",
+    "name": "Replatform",
+    "summary": "Make limited optimizations during migration",
+    "example": "Move a self-hosted database to a managed database",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Replatform",
+      "Business outcome"
+    ],
+    "diagram": "replatform"
+  },
+  {
+    "id": "refactor",
+    "domain": "cloud-concepts",
+    "name": "Refactor",
+    "summary": "Redesign an application to exploit cloud capabilities",
+    "example": "Replace a monolithic architecture with serverless components",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Refactor",
+      "Business outcome"
+    ],
+    "diagram": "refactor"
+  },
+  {
+    "id": "retain",
+    "domain": "cloud-concepts",
+    "name": "Retain",
+    "summary": "Keep a workload in its current environment",
+    "example": "Leave a specialized system on premises for now",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Retain",
+      "Business outcome"
+    ],
+    "diagram": "retain"
+  },
+  {
+    "id": "retire",
+    "domain": "cloud-concepts",
+    "name": "Retire",
+    "summary": "Decommission an unnecessary workload",
+    "example": "Remove an unused legacy application",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Retire",
+      "Business outcome"
+    ],
+    "diagram": "retire"
+  },
+  {
+    "id": "repurchase",
+    "domain": "cloud-concepts",
+    "name": "Repurchase",
+    "summary": "Replace an application with a different product",
+    "example": "Move a local CRM to a SaaS offering",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Repurchase",
+      "Business outcome"
+    ],
+    "diagram": "repurchase"
+  },
+  {
+    "id": "relocate",
+    "domain": "cloud-concepts",
+    "name": "Relocate",
+    "summary": "Move infrastructure without redesigning applications",
+    "example": "Transfer a virtualization environment as a whole",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirement",
+      "Relocate",
+      "Business outcome"
+    ],
+    "diagram": "relocate"
+  }
+]

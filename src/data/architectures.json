@@ -1,0 +1,271 @@
+[
+  {
+    "id": "static-website-hosting",
+    "name": "Static website hosting",
+    "flow": [
+      "Viewer",
+      "Amazon CloudFront",
+      "Amazon S3"
+    ],
+    "services": [
+      "amazon-cloudfront",
+      "amazon-s3"
+    ],
+    "summary": "CloudFront delivers static objects from a private S3 origin using HTTPS and origin access control.",
+    "rationale": "S3 durably stores HTML, CSS and images; CloudFront caches content close to users.",
+    "benefit": "No server OS management and low-latency delivery.",
+    "limitation": "Static files cannot execute server-side application logic.",
+    "alternative": "AWS Amplify hosting"
+  },
+  {
+    "id": "web-application-on-ec2",
+    "name": "Web application on EC2",
+    "flow": [
+      "Viewer",
+      "Amazon EC2"
+    ],
+    "services": [
+      "amazon-ec2"
+    ],
+    "summary": "An EC2 instance runs the application's operating system and web server.",
+    "rationale": "EC2 is appropriate for applications that require control of the guest OS.",
+    "benefit": "Custom software and full OS control.",
+    "limitation": "The customer patches the OS and needs a recovery and scaling plan.",
+    "alternative": "AWS Elastic Beanstalk"
+  },
+  {
+    "id": "elastic-web-application",
+    "name": "Elastic web application",
+    "flow": [
+      "Viewer",
+      "Elastic Load Balancing",
+      "EC2 Auto Scaling",
+      "Amazon EC2"
+    ],
+    "services": [
+      "elastic-load-balancing",
+      "ec2-auto-scaling",
+      "amazon-ec2"
+    ],
+    "summary": "A load balancer routes requests to healthy instances managed by an Auto Scaling group.",
+    "rationale": "The load balancer distributes requests; the scaling group replaces unhealthy instances and adjusts capacity.",
+    "benefit": "Handles variable demand and can span Availability Zones.",
+    "limitation": "Scaling policies and stateless application behavior require careful design.",
+    "alternative": "AWS Fargate"
+  },
+  {
+    "id": "serverless-application",
+    "name": "Serverless application",
+    "flow": [
+      "Client",
+      "AWS Lambda",
+      "Amazon DynamoDB"
+    ],
+    "services": [
+      "aws-lambda",
+      "amazon-dynamodb"
+    ],
+    "summary": "An event invokes Lambda and the function reads or writes state in DynamoDB.",
+    "rationale": "Lambda abstracts server infrastructure; DynamoDB handles key-based storage.",
+    "benefit": "Usage-based scaling and reduced infrastructure operations.",
+    "limitation": "Function execution and data access patterns must fit service constraints.",
+    "alternative": "Amazon EC2 with Amazon RDS"
+  },
+  {
+    "id": "rest-api",
+    "name": "REST API",
+    "flow": [
+      "Client",
+      "Amazon API Gateway",
+      "AWS Lambda"
+    ],
+    "services": [
+      "amazon-api-gateway",
+      "aws-lambda"
+    ],
+    "summary": "API Gateway receives HTTP requests and invokes Lambda functions.",
+    "rationale": "API Gateway provides the public API interface; Lambda executes business logic.",
+    "benefit": "Managed API entry point and compute.",
+    "limitation": "Long-running operations may need asynchronous processing.",
+    "alternative": "Elastic Load Balancing with EC2"
+  },
+  {
+    "id": "relational-application",
+    "name": "Relational application",
+    "flow": [
+      "Amazon EC2",
+      "Amazon RDS"
+    ],
+    "services": [
+      "amazon-ec2",
+      "amazon-rds"
+    ],
+    "summary": "An application on EC2 connects to a managed RDS database in private subnets.",
+    "rationale": "RDS handles routine database infrastructure operations and backups.",
+    "benefit": "SQL transactions and a familiar relational model.",
+    "limitation": "Customers still manage data, access and application queries.",
+    "alternative": "Amazon Aurora"
+  },
+  {
+    "id": "nosql-application",
+    "name": "NoSQL application",
+    "flow": [
+      "AWS Lambda",
+      "Amazon DynamoDB"
+    ],
+    "services": [
+      "aws-lambda",
+      "amazon-dynamodb"
+    ],
+    "summary": "Lambda handles application requests and retrieves items by key in DynamoDB.",
+    "rationale": "DynamoDB is designed for scalable key-value access.",
+    "benefit": "No database server administration.",
+    "limitation": "Data modeling must reflect access patterns; relational joins are not its core model.",
+    "alternative": "Amazon RDS"
+  },
+  {
+    "id": "asynchronous-processing",
+    "name": "Asynchronous processing",
+    "flow": [
+      "Producer",
+      "Amazon SQS",
+      "Consumer"
+    ],
+    "services": [
+      "amazon-sqs"
+    ],
+    "summary": "A producer stores tasks in SQS and independent workers consume and delete messages.",
+    "rationale": "SQS buffers work and separates the producer from worker capacity.",
+    "benefit": "Temporary consumer outages and workload spikes can be absorbed by the queue.",
+    "limitation": "Consumers must handle retries and possible duplicate delivery.",
+    "alternative": "Amazon EventBridge for event routing"
+  },
+  {
+    "id": "notifications",
+    "name": "Notifications",
+    "flow": [
+      "Publisher",
+      "Amazon SNS",
+      "Subscribers"
+    ],
+    "services": [
+      "amazon-sns"
+    ],
+    "summary": "A publisher sends a notification into an SNS topic that delivers to subscribed endpoints.",
+    "rationale": "SNS distributes a single publication to multiple recipients.",
+    "benefit": "Decoupled fan-out.",
+    "limitation": "A durable worker backlog may require an SQS subscription.",
+    "alternative": "Amazon EventBridge"
+  },
+  {
+    "id": "event-driven-architecture",
+    "name": "Event-driven architecture",
+    "flow": [
+      "Source",
+      "Amazon EventBridge",
+      "AWS Lambda"
+    ],
+    "services": [
+      "amazon-eventbridge",
+      "aws-lambda"
+    ],
+    "summary": "A source emits events to EventBridge and matching rules invoke targets.",
+    "rationale": "EventBridge routes events based on patterns and supports multiple targets.",
+    "benefit": "Loose coupling between event producers and consumers.",
+    "limitation": "Design for retries and event ordering requirements.",
+    "alternative": "Amazon SNS or SQS"
+  },
+  {
+    "id": "content-delivery",
+    "name": "Content delivery",
+    "flow": [
+      "Viewer",
+      "Amazon CloudFront",
+      "Amazon S3"
+    ],
+    "services": [
+      "amazon-cloudfront",
+      "amazon-s3"
+    ],
+    "summary": "Viewers request content from CloudFront; edge caches return hits or fetch from S3 on misses.",
+    "rationale": "CloudFront reduces latency through edge delivery.",
+    "benefit": "Lower origin load and better global user experience.",
+    "limitation": "Caching policies and invalidation influence content freshness.",
+    "alternative": "AWS Global Accelerator for non-cacheable network traffic"
+  },
+  {
+    "id": "backup-and-recovery",
+    "name": "Backup and recovery",
+    "flow": [
+      "Amazon RDS",
+      "AWS Backup",
+      "Recovery vault"
+    ],
+    "services": [
+      "amazon-rds",
+      "aws-backup"
+    ],
+    "summary": "AWS Backup schedules backups of supported databases and copies recovery points to a vault.",
+    "rationale": "Backup policies centralize protection and retention.",
+    "benefit": "Consistent retention and recovery workflows.",
+    "limitation": "Restore time and recovery point objectives require testing.",
+    "alternative": "AWS Elastic Disaster Recovery"
+  },
+  {
+    "id": "multi-az-application",
+    "name": "Multi-AZ application",
+    "flow": [
+      "Elastic Load Balancing",
+      "Amazon EC2",
+      "Amazon RDS"
+    ],
+    "services": [
+      "elastic-load-balancing",
+      "amazon-ec2",
+      "amazon-rds"
+    ],
+    "summary": "Load balancer and application capacity span Availability Zones and the database uses a suitable Multi-AZ configuration.",
+    "rationale": "Separate AZs reduce exposure to a single infrastructure failure.",
+    "benefit": "Higher availability against AZ outages.",
+    "limitation": "Multi-AZ alone does not address every regional disaster.",
+    "alternative": "Multi-Region disaster recovery"
+  },
+  {
+    "id": "hybrid-network",
+    "name": "Hybrid network",
+    "flow": [
+      "On-premises",
+      "AWS Site-to-Site VPN",
+      "Amazon VPC"
+    ],
+    "services": [
+      "aws-site-to-site-vpn",
+      "amazon-vpc"
+    ],
+    "summary": "An office network connects to an AWS VPC through encrypted Site-to-Site VPN tunnels.",
+    "rationale": "VPN provides encrypted connectivity between networks.",
+    "benefit": "Connect existing systems without migrating everything at once.",
+    "limitation": "Internet-based paths can have variable performance.",
+    "alternative": "AWS Direct Connect"
+  },
+  {
+    "id": "monitoring-and-auditing",
+    "name": "Monitoring and auditing",
+    "flow": [
+      "AWS resources",
+      "Amazon CloudWatch",
+      "AWS CloudTrail",
+      "AWS Config"
+    ],
+    "services": [
+      "amazon-cloudwatch",
+      "aws-cloudtrail",
+      "aws-config"
+    ],
+    "summary": "CloudWatch collects operational signals, CloudTrail records activity, and Config tracks resource configurations.",
+    "rationale": "Each service answers a different operational or governance question.",
+    "benefit": "Better visibility into outages, API activity and compliance.",
+    "limitation": "Logging scope, retention and access need configuration.",
+    "alternative": "AWS Security Hub for aggregated security posture"
+  }
+]

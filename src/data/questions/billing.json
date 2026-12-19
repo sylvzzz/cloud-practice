@@ -1,0 +1,2588 @@
+[
+  {
+    "id": "billing-001",
+    "domain": "billing",
+    "difficulty": "easy",
+    "conceptId": "pay-as-you-go",
+    "scenarioGroupId": "pay-as-you-go-0",
+    "services": [
+      "AWS Budgets"
+    ],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A company needs to avoid buying capacity before using it. Which option best meets this requirement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pay-as-you-go",
+        "explanation": "Pay-as-you-go — Pay for consumption according to service pricing."
+      },
+      {
+        "id": "b",
+        "text": "AWS Free Tier",
+        "explanation": "AWS Free Tier — Eligible free offers subject to account and offer terms."
+      },
+      {
+        "id": "c",
+        "text": "AWS Budgets",
+        "explanation": "AWS Budgets — Track cost and usage against thresholds."
+      },
+      {
+        "id": "d",
+        "text": "Dedicated Hosts",
+        "explanation": "Dedicated Hosts — Allocate physical servers dedicated to one customer."
+      }
+    ],
+    "correctAnswers": [
+      "a"
+    ],
+    "explanation": "Pay-as-you-go — Pay for consumption according to service pricing",
+    "examTip": "Focus on the required outcome: Avoid buying capacity before using it.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "billing-002",
+    "domain": "billing",
+    "difficulty": "medium",
+    "conceptId": "on-demand-instances",
+    "scenarioGroupId": "on-demand-instances-0",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A company needs to run an unpredictable short-lived workload. Which option best meets this requirement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "On-Demand Instances",
+        "explanation": "On-Demand Instances — Purchase EC2 capacity without a long-term usage commitment."
+      },
+      {
+        "id": "b",
+        "text": "Savings Plans",
+        "explanation": "Savings Plans — Commit to an hourly amount of eligible compute usage."
+      },
+      {
+        "id": "c",
+        "text": "AWS Free Tier",
+        "explanation": "AWS Free Tier — Eligible free offers subject to account and offer terms."
+      },
+      {
+        "id": "d",
+        "text": "Consolidated billing",
+        "explanation": "Consolidated billing — Combine billing across member accounts."
+      }
+    ],
+    "correctAnswers": [
+      "a"
+    ],
+    "explanation": "On-Demand Instances — Purchase EC2 capacity without a long-term usage commitment",
+    "examTip": "Focus on the required outcome: Run an unpredictable short-lived workload.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "billing-003",
+    "domain": "billing",
+    "difficulty": "medium",
+    "conceptId": "reserved-instances",
+    "scenarioGroupId": "reserved-instances-0",
+    "services": [
+      "AWS Budgets"
+    ],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A company needs to reduce cost of consistent instance usage. Which option best meets this requirement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reserved Instances",
+        "explanation": "Reserved Instances — Receive EC2 pricing benefits for eligible committed usage."
+      },
+      {
+        "id": "b",
+        "text": "Spot Instances",
+        "explanation": "Spot Instances — Use spare EC2 capacity that can be interrupted."
+      },
+      {
+        "id": "c",
+        "text": "AWS Budgets",
+        "explanation": "AWS Budgets — Track cost and usage against thresholds."
+      },
+      {
+        "id": "d",
+        "text": "AWS Free Tier",
+        "explanation": "AWS Free Tier — Eligible free offers subject to account and offer terms."
+      }
+    ],
+    "correctAnswers": [
+      "a"
+    ],
+    "explanation": "Reserved Instances — Receive EC2 pricing benefits for eligible committed usage",
+    "examTip": "Focus on the required outcome: Reduce cost of consistent instance usage.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "billing-004",
+    "domain": "billing",
+    "difficulty": "hard",
+    "conceptId": "savings-plans",
+    "scenarioGroupId": "savings-plans-0",
+    "services": [
+      "AWS Budgets"
+    ],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A company needs to reduce cost while allowing supported usage flexibility. Which option best meets this requirement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "AWS Budgets",
+        "explanation": "AWS Budgets — Track cost and usage against thresholds."
+      },
+      {
+        "id": "b",
+        "text": "Savings Plans",
+        "explanation": "Savings Plans — Commit to an hourly amount of eligible compute usage."
+      },
+      {
+        "id": "c",
+        "text": "On-Demand Instances",
+        "explanation": "On-Demand Instances — Purchase EC2 capacity without a long-term usage commitment."
+      },
+      {
+        "id": "d",
+        "text": "AWS Free Tier",
+        "explanation": "AWS Free Tier — Eligible free offers subject to account and offer terms."
+      }
+    ],
+    "correctAnswers": [
+      "b"
+    ],
+    "explanation": "Savings Plans — Commit to an hourly amount of eligible compute usage",
+    "examTip": "Focus on the required outcome: Reduce cost while allowing supported usage flexibility.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "billing-005",
+    "domain": "billing",
+    "difficulty": "easy",
+    "conceptId": "spot-instances",
+    "scenarioGroupId": "spot-instances-0",
+    "services": [
+      "AWS Cost Explorer"
+    ],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A company needs to run fault-tolerant batch processing. Which option best meets this requirement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "AWS Cost Explorer",
+        "explanation": "AWS Cost Explorer — Analyze historical and forecast AWS spending."
+      },
+      {
+        "id": "b",
+        "text": "Spot Instances",
+        "explanation": "Spot Instances — Use spare EC2 capacity that can be interrupted."
+      },
+      {
+        "id": "c",
+        "text": "Rightsizing",
+        "explanation": "Rightsizing — Match resource capacity to actual requirements."
+      },
+      {
+        "id": "d",
+        "text": "Pay-as-you-go",
+        "explanation": "Pay-as-you-go — Pay for consumption according to service pricing."
+      }
+    ],
+    "correctAnswers": [
+      "b"
+    ],
+    "explanation": "Spot Instances — Use spare EC2 capacity that can be interrupted",
+    "examTip": "Focus on the required outcome: Run fault-tolerant batch processing.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "billing-006",
+    "domain": "billing",
+    "difficulty": "medium",
+    "conceptId": "dedicated-hosts",
+    "scenarioGroupId": "dedicated-hosts-0",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A company needs to support eligible server-bound software licensing. Which option best meets this requirement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dedicated Hosts",
+        "explanation": "Dedicated Hosts — Allocate physical servers dedicated to one customer."
+      },
+      {
+        "id": "b",
+        "text": "AWS Support plans",
+        "explanation": "AWS Support plans — Choose technical support coverage according to business needs."
+      },
+      {
+        "id": "c",
+        "text": "Spot Instances",
+        "explanation": "Spot Instances — Use spare EC2 capacity that can be interrupted."
+      },
+      {
+        "id": "d",
+        "text": "On-Demand Instances",
+        "explanation": "On-Demand Instances — Purchase EC2 capacity without a long-term usage commitment."
+      }
+    ],
+    "correctAnswers": [
+      "a"
+    ],
+    "explanation": "Dedicated Hosts — Allocate physical servers dedicated to one customer",
+    "examTip": "Focus on the required outcome: Support eligible server-bound software licensing.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "billing-007",
+    "domain": "billing",
+    "difficulty": "medium",
+    "conceptId": "aws-free-tier",
+    "scenarioGroupId": "aws-free-tier-0",
+    "services": [
+      "AWS Cost Explorer"
+    ],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A company needs to experiment within applicable free allowances. Which option best meets this requirement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "AWS Cost Explorer",
+        "explanation": "AWS Cost Explorer — Analyze historical and forecast AWS spending."
+      },
+      {
+        "id": "b",
+        "text": "AWS Free Tier",
+        "explanation": "AWS Free Tier — Eligible free offers subject to account and offer terms."
+      },
+      {
+        "id": "c",
+        "text": "Spot Instances",
+        "explanation": "Spot Instances — Use spare EC2 capacity that can be interrupted."
+      },
+      {
+        "id": "d",
+        "text": "Reserved Instances",
+        "explanation": "Reserved Instances — Receive EC2 pricing benefits for eligible committed usage."
+      }
+    ],
+    "correctAnswers": [
+      "b"
+    ],
+    "explanation": "AWS Free Tier — Eligible free offers subject to account and offer terms",
+    "examTip": "Focus on the required outcome: Experiment within applicable free allowances.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "billing-008",
+    "domain": "billing",
+    "difficulty": "hard",
+    "conceptId": "consolidated-billing",
+    "scenarioGroupId": "consolidated-billing-0",
+    "services": [
+      "AWS Cost and Usage Reports",
+      "AWS Pricing Calculator"
+    ],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A company needs to receive one organizational bill. Which option best meets this requirement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "AWS Cost and Usage Reports",
+        "explanation": "AWS Cost and Usage Reports — Export detailed billing and usage records."
+      },
+      {
+        "id": "b",
+        "text": "AWS Free Tier",
+        "explanation": "AWS Free Tier — Eligible free offers subject to account and offer terms."
+      },
+      {
+        "id": "c",
+        "text": "AWS Pricing Calculator",
+        "explanation": "AWS Pricing Calculator — Estimate planned AWS resource costs."
+      },
+      {
+        "id": "d",
+        "text": "Consolidated billing",
+        "explanation": "Consolidated billing — Combine billing across member accounts."
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": "Consolidated billing — Combine billing across member accounts",
+    "examTip": "Focus on the required outcome: Receive one organizational bill.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "billing-009",
+    "domain": "billing",
+    "difficulty": "easy",
+    "conceptId": "aws-support-plans",
+    "scenarioGroupId": "aws-support-plans-0",
+    "services": [
+      "AWS Budgets"
+    ],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A company needs to obtain appropriate support for production workloads. Which option best meets this requirement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "AWS Budgets",
+        "explanation": "AWS Budgets — Track cost and usage against thresholds."
+      },
+      {
+        "id": "b",
+        "text": "AWS Support plans",
+        "explanation": "AWS Support plans — Choose technical support coverage according to business needs."
+      },
+      {
+        "id": "c",
+        "text": "AWS Free Tier",
+        "explanation": "AWS Free Tier — Eligible free offers subject to account and offer terms."
+      },
+      {
+        "id": "d",
+        "text": "Rightsizing",
+        "explanation": "Rightsizing — Match resource capacity to actual requirements."
+      }
+    ],
+    "correctAnswers": [
+      "b"
+    ],
+    "explanation": "AWS Support plans — Choose technical support coverage according to business needs",
+    "examTip": "Focus on the required outcome: Obtain appropriate support for production workloads.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "billing-010",
+    "domain": "billing",
+    "difficulty": "medium",
+    "conceptId": "rightsizing",
+    "scenarioGroupId": "rightsizing-0",
+    "services": [
+      "AWS Cost and Usage Reports"
+    ],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A company needs to replace an over-provisioned instance with a smaller one. Which option best meets this requirement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "AWS Cost and Usage Reports",
+        "explanation": "AWS Cost and Usage Reports — Export detailed billing and usage records."
+      },
+      {
+        "id": "b",
+        "text": "Dedicated Hosts",
+        "explanation": "Dedicated Hosts — Allocate physical servers dedicated to one customer."
+      },
+      {
+        "id": "c",
+        "text": "AWS Support plans",
+        "explanation": "AWS Support plans — Choose technical support coverage according to business needs."
+      },
+      {
+        "id": "d",
+        "text": "Rightsizing",
+        "explanation": "Rightsizing — Match resource capacity to actual requirements."
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": "Rightsizing — Match resource capacity to actual requirements",
+    "examTip": "Focus on the required outcome: Replace an over-provisioned instance with a smaller one.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "billing-011",
+    "domain": "billing",
+    "difficulty": "medium",
+    "conceptId": "aws-budgets",
+    "scenarioGroupId": "aws-budgets-0",
+    "services": [
+      "AWS Cost Explorer",
+      "AWS Cost and Usage Reports",
+      "AWS Pricing Calculator",
+      "AWS Budgets"
+    ],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A company needs to alert when forecast spending exceeds a budget. Which option best meets this requirement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "AWS Cost Explorer",
+        "explanation": "AWS Cost Explorer — Analyze historical and forecast AWS spending."
+      },
+      {
+        "id": "b",
+        "text": "AWS Cost and Usage Reports",
+        "explanation": "AWS Cost and Usage Reports — Export detailed billing and usage records."
+      },
+      {
+        "id": "c",
+        "text": "AWS Pricing Calculator",
+        "explanation": "AWS Pricing Calculator — Estimate planned AWS resource costs."
+      },
+      {
+        "id": "d",
+        "text": "AWS Budgets",
+        "explanation": "AWS Budgets — Track cost and usage against thresholds."
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": "AWS Budgets — Track cost and usage against thresholds",
+    "examTip": "Focus on the required outcome: Alert when forecast spending exceeds a budget.",
+    "reference": "https://docs.aws.amazon.com/cost-management/"
+  },
+  {
+    "id": "billing-012",
+    "domain": "billing",
+    "difficulty": "hard",
+    "conceptId": "aws-cost-explorer",
+    "scenarioGroupId": "aws-cost-explorer-0",
+    "services": [
+      "AWS Cost and Usage Reports",
+      "AWS Pricing Calculator",
+      "AWS Budgets",
+      "AWS Cost Explorer"
+    ],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A company needs to identify which service increased last month's bill. Which option best meets this requirement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "AWS Cost and Usage Reports",
+        "explanation": "AWS Cost and Usage Reports — Export detailed billing and usage records."
+      },
+      {
+        "id": "b",
+        "text": "AWS Pricing Calculator",
+        "explanation": "AWS Pricing Calculator — Estimate planned AWS resource costs."
+      },
+      {
+        "id": "c",
+        "text": "AWS Budgets",
+        "explanation": "AWS Budgets — Track cost and usage against thresholds."
+      },
+      {
+        "id": "d",
+        "text": "AWS Cost Explorer",
+        "explanation": "AWS Cost Explorer — Analyze historical and forecast AWS spending."
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": "AWS Cost Explorer — Analyze historical and forecast AWS spending",
+    "examTip": "Focus on the required outcome: Identify which service increased last month's bill.",
+    "reference": "https://docs.aws.amazon.com/cost-management/"
+  },
+  {
+    "id": "billing-013",
+    "domain": "billing",
+    "difficulty": "easy",
+    "conceptId": "aws-pricing-calculator",
+    "scenarioGroupId": "aws-pricing-calculator-0",
+    "services": [
+      "AWS Pricing Calculator",
+      "AWS Cost Explorer",
+      "AWS Budgets",
+      "AWS Cost and Usage Reports"
+    ],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A company needs to estimate a proposed architecture before deployment. Which option best meets this requirement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "AWS Pricing Calculator",
+        "explanation": "AWS Pricing Calculator — Estimate planned AWS resource costs."
+      },
+      {
+        "id": "b",
+        "text": "AWS Cost Explorer",
+        "explanation": "AWS Cost Explorer — Analyze historical and forecast AWS spending."
+      },
+      {
+        "id": "c",
+        "text": "AWS Budgets",
+        "explanation": "AWS Budgets — Track cost and usage against thresholds."
+      },
+      {
+        "id": "d",
+        "text": "AWS Cost and Usage Reports",
+        "explanation": "AWS Cost and Usage Reports — Export detailed billing and usage records."
+      }
+    ],
+    "correctAnswers": [
+      "a"
+    ],
+    "explanation": "AWS Pricing Calculator — Estimate planned AWS resource costs",
+    "examTip": "Focus on the required outcome: Estimate a proposed architecture before deployment.",
+    "reference": "https://docs.aws.amazon.com/pricing-calculator/"
+  },
+  {
+    "id": "billing-014",
+    "domain": "billing",
+    "difficulty": "medium",
+    "conceptId": "aws-cost-and-usage-reports",
+    "scenarioGroupId": "aws-cost-and-usage-reports-0",
+    "services": [
+      "AWS Budgets",
+      "AWS Cost Explorer",
+      "AWS Pricing Calculator",
+      "AWS Cost and Usage Reports"
+    ],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A company needs to analyze itemized cloud charges in a data lake. Which option best meets this requirement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "AWS Budgets",
+        "explanation": "AWS Budgets — Track cost and usage against thresholds."
+      },
+      {
+        "id": "b",
+        "text": "AWS Cost Explorer",
+        "explanation": "AWS Cost Explorer — Analyze historical and forecast AWS spending."
+      },
+      {
+        "id": "c",
+        "text": "AWS Pricing Calculator",
+        "explanation": "AWS Pricing Calculator — Estimate planned AWS resource costs."
+      },
+      {
+        "id": "d",
+        "text": "AWS Cost and Usage Reports",
+        "explanation": "AWS Cost and Usage Reports — Export detailed billing and usage records."
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": "AWS Cost and Usage Reports — Export detailed billing and usage records",
+    "examTip": "Focus on the required outcome: Analyze itemized cloud charges in a data lake.",
+    "reference": "https://docs.aws.amazon.com/cur/"
+  },
+  {
+    "id": "billing-015",
+    "domain": "billing",
+    "difficulty": "medium",
+    "conceptId": "pay-as-you-go",
+    "scenarioGroupId": "pay-as-you-go-1",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which statement best describes Pay-as-you-go?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Allocate physical servers dedicated to one customer",
+        "explanation": "Dedicated Hosts — Allocate physical servers dedicated to one customer."
+      },
+      {
+        "id": "b",
+        "text": "Receive EC2 pricing benefits for eligible committed usage",
+        "explanation": "Reserved Instances — Receive EC2 pricing benefits for eligible committed usage."
+      },
+      {
+        "id": "c",
+        "text": "Combine billing across member accounts",
+        "explanation": "Consolidated billing — Combine billing across member accounts."
+      },
+      {
+        "id": "d",
+        "text": "Pay for consumption according to service pricing",
+        "explanation": "Pay-as-you-go — Pay for consumption according to service pricing."
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": "Pay-as-you-go — Pay for consumption according to service pricing",
+    "examTip": "Focus on the required outcome: Avoid buying capacity before using it.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "billing-016",
+    "domain": "billing",
+    "difficulty": "hard",
+    "conceptId": "on-demand-instances",
+    "scenarioGroupId": "on-demand-instances-1",
+    "services": [
+      "AWS Cost and Usage Reports"
+    ],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which statement best describes On-Demand Instances?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Allocate physical servers dedicated to one customer",
+        "explanation": "Dedicated Hosts — Allocate physical servers dedicated to one customer."
+      },
+      {
+        "id": "b",
+        "text": "Eligible free offers subject to account and offer terms",
+        "explanation": "AWS Free Tier — Eligible free offers subject to account and offer terms."
+      },
+      {
+        "id": "c",
+        "text": "Purchase EC2 capacity without a long-term usage commitment",
+        "explanation": "On-Demand Instances — Purchase EC2 capacity without a long-term usage commitment."
+      },
+      {
+        "id": "d",
+        "text": "Export detailed billing and usage records",
+        "explanation": "AWS Cost and Usage Reports — Export detailed billing and usage records."
+      }
+    ],
+    "correctAnswers": [
+      "c"
+    ],
+    "explanation": "On-Demand Instances — Purchase EC2 capacity without a long-term usage commitment",
+    "examTip": "Focus on the required outcome: Run an unpredictable short-lived workload.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "billing-017",
+    "domain": "billing",
+    "difficulty": "easy",
+    "conceptId": "reserved-instances",
+    "scenarioGroupId": "reserved-instances-1",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which statement best describes Reserved Instances?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Receive EC2 pricing benefits for eligible committed usage",
+        "explanation": "Reserved Instances — Receive EC2 pricing benefits for eligible committed usage."
+      },
+      {
+        "id": "b",
+        "text": "Eligible free offers subject to account and offer terms",
+        "explanation": "AWS Free Tier — Eligible free offers subject to account and offer terms."
+      },
+      {
+        "id": "c",
+        "text": "Choose technical support coverage according to business needs",
+        "explanation": "AWS Support plans — Choose technical support coverage according to business needs."
+      },
+      {
+        "id": "d",
+        "text": "Purchase EC2 capacity without a long-term usage commitment",
+        "explanation": "On-Demand Instances — Purchase EC2 capacity without a long-term usage commitment."
+      }
+    ],
+    "correctAnswers": [
+      "a"
+    ],
+    "explanation": "Reserved Instances — Receive EC2 pricing benefits for eligible committed usage",
+    "examTip": "Focus on the required outcome: Reduce cost of consistent instance usage.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "billing-018",
+    "domain": "billing",
+    "difficulty": "medium",
+    "conceptId": "savings-plans",
+    "scenarioGroupId": "savings-plans-1",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which statement best describes Savings Plans?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Eligible free offers subject to account and offer terms",
+        "explanation": "AWS Free Tier — Eligible free offers subject to account and offer terms."
+      },
+      {
+        "id": "b",
+        "text": "Allocate physical servers dedicated to one customer",
+        "explanation": "Dedicated Hosts — Allocate physical servers dedicated to one customer."
+      },
+      {
+        "id": "c",
+        "text": "Purchase EC2 capacity without a long-term usage commitment",
+        "explanation": "On-Demand Instances — Purchase EC2 capacity without a long-term usage commitment."
+      },
+      {
+        "id": "d",
+        "text": "Commit to an hourly amount of eligible compute usage",
+        "explanation": "Savings Plans — Commit to an hourly amount of eligible compute usage."
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": "Savings Plans — Commit to an hourly amount of eligible compute usage",
+    "examTip": "Focus on the required outcome: Reduce cost while allowing supported usage flexibility.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "billing-019",
+    "domain": "billing",
+    "difficulty": "medium",
+    "conceptId": "spot-instances",
+    "scenarioGroupId": "spot-instances-1",
+    "services": [
+      "AWS Cost Explorer"
+    ],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which statement best describes Spot Instances?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pay for consumption according to service pricing",
+        "explanation": "Pay-as-you-go — Pay for consumption according to service pricing."
+      },
+      {
+        "id": "b",
+        "text": "Analyze historical and forecast AWS spending",
+        "explanation": "AWS Cost Explorer — Analyze historical and forecast AWS spending."
+      },
+      {
+        "id": "c",
+        "text": "Eligible free offers subject to account and offer terms",
+        "explanation": "AWS Free Tier — Eligible free offers subject to account and offer terms."
+      },
+      {
+        "id": "d",
+        "text": "Use spare EC2 capacity that can be interrupted",
+        "explanation": "Spot Instances — Use spare EC2 capacity that can be interrupted."
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": "Spot Instances — Use spare EC2 capacity that can be interrupted",
+    "examTip": "Focus on the required outcome: Run fault-tolerant batch processing.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "billing-020",
+    "domain": "billing",
+    "difficulty": "hard",
+    "conceptId": "dedicated-hosts",
+    "scenarioGroupId": "dedicated-hosts-1",
+    "services": [
+      "AWS Pricing Calculator"
+    ],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which statement best describes Dedicated Hosts?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Match resource capacity to actual requirements",
+        "explanation": "Rightsizing — Match resource capacity to actual requirements."
+      },
+      {
+        "id": "b",
+        "text": "Allocate physical servers dedicated to one customer",
+        "explanation": "Dedicated Hosts — Allocate physical servers dedicated to one customer."
+      },
+      {
+        "id": "c",
+        "text": "Commit to an hourly amount of eligible compute usage",
+        "explanation": "Savings Plans — Commit to an hourly amount of eligible compute usage."
+      },
+      {
+        "id": "d",
+        "text": "Estimate planned AWS resource costs",
+        "explanation": "AWS Pricing Calculator — Estimate planned AWS resource costs."
+      }
+    ],
+    "correctAnswers": [
+      "b"
+    ],
+    "explanation": "Dedicated Hosts — Allocate physical servers dedicated to one customer",
+    "examTip": "Focus on the required outcome: Support eligible server-bound software licensing.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "billing-021",
+    "domain": "billing",
+    "difficulty": "easy",
+    "conceptId": "aws-free-tier",
+    "scenarioGroupId": "aws-free-tier-1",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which statement best describes AWS Free Tier?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Match resource capacity to actual requirements",
+        "explanation": "Rightsizing — Match resource capacity to actual requirements."
+      },
+      {
+        "id": "b",
+        "text": "Allocate physical servers dedicated to one customer",
+        "explanation": "Dedicated Hosts — Allocate physical servers dedicated to one customer."
+      },
+      {
+        "id": "c",
+        "text": "Eligible free offers subject to account and offer terms",
+        "explanation": "AWS Free Tier — Eligible free offers subject to account and offer terms."
+      },
+      {
+        "id": "d",
+        "text": "Combine billing across member accounts",
+        "explanation": "Consolidated billing — Combine billing across member accounts."
+      }
+    ],
+    "correctAnswers": [
+      "c"
+    ],
+    "explanation": "AWS Free Tier — Eligible free offers subject to account and offer terms",
+    "examTip": "Focus on the required outcome: Experiment within applicable free allowances.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "billing-022",
+    "domain": "billing",
+    "difficulty": "medium",
+    "conceptId": "consolidated-billing",
+    "scenarioGroupId": "consolidated-billing-1",
+    "services": [
+      "AWS Cost Explorer",
+      "AWS Pricing Calculator"
+    ],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which statement best describes Consolidated billing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Receive EC2 pricing benefits for eligible committed usage",
+        "explanation": "Reserved Instances — Receive EC2 pricing benefits for eligible committed usage."
+      },
+      {
+        "id": "b",
+        "text": "Combine billing across member accounts",
+        "explanation": "Consolidated billing — Combine billing across member accounts."
+      },
+      {
+        "id": "c",
+        "text": "Analyze historical and forecast AWS spending",
+        "explanation": "AWS Cost Explorer — Analyze historical and forecast AWS spending."
+      },
+      {
+        "id": "d",
+        "text": "Estimate planned AWS resource costs",
+        "explanation": "AWS Pricing Calculator — Estimate planned AWS resource costs."
+      }
+    ],
+    "correctAnswers": [
+      "b"
+    ],
+    "explanation": "Consolidated billing — Combine billing across member accounts",
+    "examTip": "Focus on the required outcome: Receive one organizational bill.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "billing-023",
+    "domain": "billing",
+    "difficulty": "medium",
+    "conceptId": "aws-support-plans",
+    "scenarioGroupId": "aws-support-plans-1",
+    "services": [
+      "AWS Pricing Calculator",
+      "AWS Budgets"
+    ],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which statement best describes AWS Support plans?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Choose technical support coverage according to business needs",
+        "explanation": "AWS Support plans — Choose technical support coverage according to business needs."
+      },
+      {
+        "id": "b",
+        "text": "Estimate planned AWS resource costs",
+        "explanation": "AWS Pricing Calculator — Estimate planned AWS resource costs."
+      },
+      {
+        "id": "c",
+        "text": "Track cost and usage against thresholds",
+        "explanation": "AWS Budgets — Track cost and usage against thresholds."
+      },
+      {
+        "id": "d",
+        "text": "Commit to an hourly amount of eligible compute usage",
+        "explanation": "Savings Plans — Commit to an hourly amount of eligible compute usage."
+      }
+    ],
+    "correctAnswers": [
+      "a"
+    ],
+    "explanation": "AWS Support plans — Choose technical support coverage according to business needs",
+    "examTip": "Focus on the required outcome: Obtain appropriate support for production workloads.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "billing-024",
+    "domain": "billing",
+    "difficulty": "hard",
+    "conceptId": "rightsizing",
+    "scenarioGroupId": "rightsizing-1",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which statement best describes Rightsizing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pay for consumption according to service pricing",
+        "explanation": "Pay-as-you-go — Pay for consumption according to service pricing."
+      },
+      {
+        "id": "b",
+        "text": "Match resource capacity to actual requirements",
+        "explanation": "Rightsizing — Match resource capacity to actual requirements."
+      },
+      {
+        "id": "c",
+        "text": "Commit to an hourly amount of eligible compute usage",
+        "explanation": "Savings Plans — Commit to an hourly amount of eligible compute usage."
+      },
+      {
+        "id": "d",
+        "text": "Eligible free offers subject to account and offer terms",
+        "explanation": "AWS Free Tier — Eligible free offers subject to account and offer terms."
+      }
+    ],
+    "correctAnswers": [
+      "b"
+    ],
+    "explanation": "Rightsizing — Match resource capacity to actual requirements",
+    "examTip": "Focus on the required outcome: Replace an over-provisioned instance with a smaller one.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "billing-025",
+    "domain": "billing",
+    "difficulty": "easy",
+    "conceptId": "aws-budgets",
+    "scenarioGroupId": "aws-budgets-1",
+    "services": [
+      "AWS Pricing Calculator",
+      "AWS Budgets",
+      "AWS Cost and Usage Reports",
+      "AWS Cost Explorer"
+    ],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which statement best describes AWS Budgets?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Estimate planned AWS resource costs",
+        "explanation": "AWS Pricing Calculator — Estimate planned AWS resource costs."
+      },
+      {
+        "id": "b",
+        "text": "Track cost and usage against thresholds",
+        "explanation": "AWS Budgets — Track cost and usage against thresholds."
+      },
+      {
+        "id": "c",
+        "text": "Export detailed billing and usage records",
+        "explanation": "AWS Cost and Usage Reports — Export detailed billing and usage records."
+      },
+      {
+        "id": "d",
+        "text": "Analyze historical and forecast AWS spending",
+        "explanation": "AWS Cost Explorer — Analyze historical and forecast AWS spending."
+      }
+    ],
+    "correctAnswers": [
+      "b"
+    ],
+    "explanation": "AWS Budgets — Track cost and usage against thresholds",
+    "examTip": "Focus on the required outcome: Alert when forecast spending exceeds a budget.",
+    "reference": "https://docs.aws.amazon.com/cost-management/"
+  },
+  {
+    "id": "billing-026",
+    "domain": "billing",
+    "difficulty": "medium",
+    "conceptId": "aws-cost-explorer",
+    "scenarioGroupId": "aws-cost-explorer-1",
+    "services": [
+      "AWS Cost Explorer",
+      "AWS Pricing Calculator",
+      "AWS Budgets",
+      "AWS Cost and Usage Reports"
+    ],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which statement best describes AWS Cost Explorer?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Analyze historical and forecast AWS spending",
+        "explanation": "AWS Cost Explorer — Analyze historical and forecast AWS spending."
+      },
+      {
+        "id": "b",
+        "text": "Estimate planned AWS resource costs",
+        "explanation": "AWS Pricing Calculator — Estimate planned AWS resource costs."
+      },
+      {
+        "id": "c",
+        "text": "Track cost and usage against thresholds",
+        "explanation": "AWS Budgets — Track cost and usage against thresholds."
+      },
+      {
+        "id": "d",
+        "text": "Export detailed billing and usage records",
+        "explanation": "AWS Cost and Usage Reports — Export detailed billing and usage records."
+      }
+    ],
+    "correctAnswers": [
+      "a"
+    ],
+    "explanation": "AWS Cost Explorer — Analyze historical and forecast AWS spending",
+    "examTip": "Focus on the required outcome: Identify which service increased last month's bill.",
+    "reference": "https://docs.aws.amazon.com/cost-management/"
+  },
+  {
+    "id": "billing-027",
+    "domain": "billing",
+    "difficulty": "medium",
+    "conceptId": "aws-pricing-calculator",
+    "scenarioGroupId": "aws-pricing-calculator-1",
+    "services": [
+      "AWS Budgets",
+      "AWS Cost Explorer",
+      "AWS Cost and Usage Reports",
+      "AWS Pricing Calculator"
+    ],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which statement best describes AWS Pricing Calculator?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Track cost and usage against thresholds",
+        "explanation": "AWS Budgets — Track cost and usage against thresholds."
+      },
+      {
+        "id": "b",
+        "text": "Analyze historical and forecast AWS spending",
+        "explanation": "AWS Cost Explorer — Analyze historical and forecast AWS spending."
+      },
+      {
+        "id": "c",
+        "text": "Export detailed billing and usage records",
+        "explanation": "AWS Cost and Usage Reports — Export detailed billing and usage records."
+      },
+      {
+        "id": "d",
+        "text": "Estimate planned AWS resource costs",
+        "explanation": "AWS Pricing Calculator — Estimate planned AWS resource costs."
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": "AWS Pricing Calculator — Estimate planned AWS resource costs",
+    "examTip": "Focus on the required outcome: Estimate a proposed architecture before deployment.",
+    "reference": "https://docs.aws.amazon.com/pricing-calculator/"
+  },
+  {
+    "id": "billing-028",
+    "domain": "billing",
+    "difficulty": "hard",
+    "conceptId": "aws-cost-and-usage-reports",
+    "scenarioGroupId": "aws-cost-and-usage-reports-1",
+    "services": [
+      "AWS Cost Explorer",
+      "AWS Pricing Calculator",
+      "AWS Budgets",
+      "AWS Cost and Usage Reports"
+    ],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which statement best describes AWS Cost and Usage Reports?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Analyze historical and forecast AWS spending",
+        "explanation": "AWS Cost Explorer — Analyze historical and forecast AWS spending."
+      },
+      {
+        "id": "b",
+        "text": "Estimate planned AWS resource costs",
+        "explanation": "AWS Pricing Calculator — Estimate planned AWS resource costs."
+      },
+      {
+        "id": "c",
+        "text": "Track cost and usage against thresholds",
+        "explanation": "AWS Budgets — Track cost and usage against thresholds."
+      },
+      {
+        "id": "d",
+        "text": "Export detailed billing and usage records",
+        "explanation": "AWS Cost and Usage Reports — Export detailed billing and usage records."
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": "AWS Cost and Usage Reports — Export detailed billing and usage records",
+    "examTip": "Focus on the required outcome: Analyze itemized cloud charges in a data lake.",
+    "reference": "https://docs.aws.amazon.com/cur/"
+  },
+  {
+    "id": "billing-029",
+    "domain": "billing",
+    "difficulty": "easy",
+    "conceptId": "pay-as-you-go",
+    "scenarioGroupId": "pay-as-you-go-2",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which use case is most appropriate for Pay-as-you-go?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Experiment within applicable free allowances",
+        "explanation": "AWS Free Tier — Eligible free offers subject to account and offer terms."
+      },
+      {
+        "id": "b",
+        "text": "Run fault-tolerant batch processing",
+        "explanation": "Spot Instances — Use spare EC2 capacity that can be interrupted."
+      },
+      {
+        "id": "c",
+        "text": "Avoid buying capacity before using it",
+        "explanation": "Pay-as-you-go — Pay for consumption according to service pricing."
+      },
+      {
+        "id": "d",
+        "text": "Reduce cost of consistent instance usage",
+        "explanation": "Reserved Instances — Receive EC2 pricing benefits for eligible committed usage."
+      }
+    ],
+    "correctAnswers": [
+      "c"
+    ],
+    "explanation": "Pay-as-you-go — Pay for consumption according to service pricing",
+    "examTip": "Focus on the required outcome: Avoid buying capacity before using it.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "billing-030",
+    "domain": "billing",
+    "difficulty": "medium",
+    "conceptId": "on-demand-instances",
+    "scenarioGroupId": "on-demand-instances-2",
+    "services": [
+      "AWS Pricing Calculator"
+    ],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which use case is most appropriate for On-Demand Instances?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Estimate a proposed architecture before deployment",
+        "explanation": "AWS Pricing Calculator — Estimate planned AWS resource costs."
+      },
+      {
+        "id": "b",
+        "text": "Run an unpredictable short-lived workload",
+        "explanation": "On-Demand Instances — Purchase EC2 capacity without a long-term usage commitment."
+      },
+      {
+        "id": "c",
+        "text": "Experiment within applicable free allowances",
+        "explanation": "AWS Free Tier — Eligible free offers subject to account and offer terms."
+      },
+      {
+        "id": "d",
+        "text": "Reduce cost while allowing supported usage flexibility",
+        "explanation": "Savings Plans — Commit to an hourly amount of eligible compute usage."
+      }
+    ],
+    "correctAnswers": [
+      "b"
+    ],
+    "explanation": "On-Demand Instances — Purchase EC2 capacity without a long-term usage commitment",
+    "examTip": "Focus on the required outcome: Run an unpredictable short-lived workload.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "billing-031",
+    "domain": "billing",
+    "difficulty": "medium",
+    "conceptId": "reserved-instances",
+    "scenarioGroupId": "reserved-instances-2",
+    "services": [
+      "AWS Pricing Calculator",
+      "AWS Budgets"
+    ],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which use case is most appropriate for Reserved Instances?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Receive one organizational bill",
+        "explanation": "Consolidated billing — Combine billing across member accounts."
+      },
+      {
+        "id": "b",
+        "text": "Reduce cost of consistent instance usage",
+        "explanation": "Reserved Instances — Receive EC2 pricing benefits for eligible committed usage."
+      },
+      {
+        "id": "c",
+        "text": "Estimate a proposed architecture before deployment",
+        "explanation": "AWS Pricing Calculator — Estimate planned AWS resource costs."
+      },
+      {
+        "id": "d",
+        "text": "Alert when forecast spending exceeds a budget",
+        "explanation": "AWS Budgets — Track cost and usage against thresholds."
+      }
+    ],
+    "correctAnswers": [
+      "b"
+    ],
+    "explanation": "Reserved Instances — Receive EC2 pricing benefits for eligible committed usage",
+    "examTip": "Focus on the required outcome: Reduce cost of consistent instance usage.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "billing-032",
+    "domain": "billing",
+    "difficulty": "hard",
+    "conceptId": "savings-plans",
+    "scenarioGroupId": "savings-plans-2",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which use case is most appropriate for Savings Plans?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Replace an over-provisioned instance with a smaller one",
+        "explanation": "Rightsizing — Match resource capacity to actual requirements."
+      },
+      {
+        "id": "b",
+        "text": "Obtain appropriate support for production workloads",
+        "explanation": "AWS Support plans — Choose technical support coverage according to business needs."
+      },
+      {
+        "id": "c",
+        "text": "Reduce cost while allowing supported usage flexibility",
+        "explanation": "Savings Plans — Commit to an hourly amount of eligible compute usage."
+      },
+      {
+        "id": "d",
+        "text": "Reduce cost of consistent instance usage",
+        "explanation": "Reserved Instances — Receive EC2 pricing benefits for eligible committed usage."
+      }
+    ],
+    "correctAnswers": [
+      "c"
+    ],
+    "explanation": "Savings Plans — Commit to an hourly amount of eligible compute usage",
+    "examTip": "Focus on the required outcome: Reduce cost while allowing supported usage flexibility.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "billing-033",
+    "domain": "billing",
+    "difficulty": "easy",
+    "conceptId": "spot-instances",
+    "scenarioGroupId": "spot-instances-2",
+    "services": [
+      "AWS Budgets"
+    ],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which use case is most appropriate for Spot Instances?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Obtain appropriate support for production workloads",
+        "explanation": "AWS Support plans — Choose technical support coverage according to business needs."
+      },
+      {
+        "id": "b",
+        "text": "Alert when forecast spending exceeds a budget",
+        "explanation": "AWS Budgets — Track cost and usage against thresholds."
+      },
+      {
+        "id": "c",
+        "text": "Experiment within applicable free allowances",
+        "explanation": "AWS Free Tier — Eligible free offers subject to account and offer terms."
+      },
+      {
+        "id": "d",
+        "text": "Run fault-tolerant batch processing",
+        "explanation": "Spot Instances — Use spare EC2 capacity that can be interrupted."
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": "Spot Instances — Use spare EC2 capacity that can be interrupted",
+    "examTip": "Focus on the required outcome: Run fault-tolerant batch processing.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "billing-034",
+    "domain": "billing",
+    "difficulty": "medium",
+    "conceptId": "dedicated-hosts",
+    "scenarioGroupId": "dedicated-hosts-2",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which use case is most appropriate for Dedicated Hosts?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Support eligible server-bound software licensing",
+        "explanation": "Dedicated Hosts — Allocate physical servers dedicated to one customer."
+      },
+      {
+        "id": "b",
+        "text": "Obtain appropriate support for production workloads",
+        "explanation": "AWS Support plans — Choose technical support coverage according to business needs."
+      },
+      {
+        "id": "c",
+        "text": "Reduce cost of consistent instance usage",
+        "explanation": "Reserved Instances — Receive EC2 pricing benefits for eligible committed usage."
+      },
+      {
+        "id": "d",
+        "text": "Reduce cost while allowing supported usage flexibility",
+        "explanation": "Savings Plans — Commit to an hourly amount of eligible compute usage."
+      }
+    ],
+    "correctAnswers": [
+      "a"
+    ],
+    "explanation": "Dedicated Hosts — Allocate physical servers dedicated to one customer",
+    "examTip": "Focus on the required outcome: Support eligible server-bound software licensing.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "billing-035",
+    "domain": "billing",
+    "difficulty": "medium",
+    "conceptId": "aws-free-tier",
+    "scenarioGroupId": "aws-free-tier-2",
+    "services": [
+      "AWS Cost Explorer"
+    ],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which use case is most appropriate for AWS Free Tier?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Experiment within applicable free allowances",
+        "explanation": "AWS Free Tier — Eligible free offers subject to account and offer terms."
+      },
+      {
+        "id": "b",
+        "text": "Receive one organizational bill",
+        "explanation": "Consolidated billing — Combine billing across member accounts."
+      },
+      {
+        "id": "c",
+        "text": "Identify which service increased last month's bill",
+        "explanation": "AWS Cost Explorer — Analyze historical and forecast AWS spending."
+      },
+      {
+        "id": "d",
+        "text": "Obtain appropriate support for production workloads",
+        "explanation": "AWS Support plans — Choose technical support coverage according to business needs."
+      }
+    ],
+    "correctAnswers": [
+      "a"
+    ],
+    "explanation": "AWS Free Tier — Eligible free offers subject to account and offer terms",
+    "examTip": "Focus on the required outcome: Experiment within applicable free allowances.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "billing-036",
+    "domain": "billing",
+    "difficulty": "hard",
+    "conceptId": "consolidated-billing",
+    "scenarioGroupId": "consolidated-billing-2",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which use case is most appropriate for Consolidated billing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reduce cost of consistent instance usage",
+        "explanation": "Reserved Instances — Receive EC2 pricing benefits for eligible committed usage."
+      },
+      {
+        "id": "b",
+        "text": "Obtain appropriate support for production workloads",
+        "explanation": "AWS Support plans — Choose technical support coverage according to business needs."
+      },
+      {
+        "id": "c",
+        "text": "Run an unpredictable short-lived workload",
+        "explanation": "On-Demand Instances — Purchase EC2 capacity without a long-term usage commitment."
+      },
+      {
+        "id": "d",
+        "text": "Receive one organizational bill",
+        "explanation": "Consolidated billing — Combine billing across member accounts."
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": "Consolidated billing — Combine billing across member accounts",
+    "examTip": "Focus on the required outcome: Receive one organizational bill.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "billing-037",
+    "domain": "billing",
+    "difficulty": "easy",
+    "conceptId": "aws-support-plans",
+    "scenarioGroupId": "aws-support-plans-2",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which use case is most appropriate for AWS Support plans?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reduce cost while allowing supported usage flexibility",
+        "explanation": "Savings Plans — Commit to an hourly amount of eligible compute usage."
+      },
+      {
+        "id": "b",
+        "text": "Avoid buying capacity before using it",
+        "explanation": "Pay-as-you-go — Pay for consumption according to service pricing."
+      },
+      {
+        "id": "c",
+        "text": "Obtain appropriate support for production workloads",
+        "explanation": "AWS Support plans — Choose technical support coverage according to business needs."
+      },
+      {
+        "id": "d",
+        "text": "Run fault-tolerant batch processing",
+        "explanation": "Spot Instances — Use spare EC2 capacity that can be interrupted."
+      }
+    ],
+    "correctAnswers": [
+      "c"
+    ],
+    "explanation": "AWS Support plans — Choose technical support coverage according to business needs",
+    "examTip": "Focus on the required outcome: Obtain appropriate support for production workloads.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "billing-038",
+    "domain": "billing",
+    "difficulty": "medium",
+    "conceptId": "rightsizing",
+    "scenarioGroupId": "rightsizing-2",
+    "services": [
+      "AWS Budgets",
+      "AWS Pricing Calculator"
+    ],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which use case is most appropriate for Rightsizing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Alert when forecast spending exceeds a budget",
+        "explanation": "AWS Budgets — Track cost and usage against thresholds."
+      },
+      {
+        "id": "b",
+        "text": "Receive one organizational bill",
+        "explanation": "Consolidated billing — Combine billing across member accounts."
+      },
+      {
+        "id": "c",
+        "text": "Estimate a proposed architecture before deployment",
+        "explanation": "AWS Pricing Calculator — Estimate planned AWS resource costs."
+      },
+      {
+        "id": "d",
+        "text": "Replace an over-provisioned instance with a smaller one",
+        "explanation": "Rightsizing — Match resource capacity to actual requirements."
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": "Rightsizing — Match resource capacity to actual requirements",
+    "examTip": "Focus on the required outcome: Replace an over-provisioned instance with a smaller one.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "billing-039",
+    "domain": "billing",
+    "difficulty": "medium",
+    "conceptId": "aws-budgets",
+    "scenarioGroupId": "aws-budgets-authored-billing-039",
+    "services": [
+      "AWS Pricing Calculator",
+      "AWS Cost Explorer",
+      "AWS Budgets"
+    ],
+    "type": "multiple",
+    "requiredSelections": 2,
+    "question": "Finance wants to identify historical cost trends and receive notifications when forecast spending exceeds a monthly limit. Which TWO tools address these requirements? (Select TWO.)",
+    "options": [
+      {
+        "id": "a",
+        "text": "AWS Pricing Calculator",
+        "explanation": "Estimate planned AWS resource costs."
+      },
+      {
+        "id": "b",
+        "text": "AWS Free Tier",
+        "explanation": "Eligible free offers subject to account and offer terms."
+      },
+      {
+        "id": "c",
+        "text": "Dedicated Hosts",
+        "explanation": "Allocate physical servers dedicated to one customer."
+      },
+      {
+        "id": "d",
+        "text": "AWS Cost Explorer",
+        "explanation": "Analyze historical and forecast AWS spending."
+      },
+      {
+        "id": "e",
+        "text": "AWS Budgets",
+        "explanation": "Track cost and usage against thresholds."
+      }
+    ],
+    "correctAnswers": [
+      "d",
+      "e"
+    ],
+    "explanation": "Analyze historical and forecast AWS spending. Track cost and usage against thresholds.",
+    "examTip": "Focus on the required outcome: Alert when forecast spending exceeds a budget.",
+    "reference": "https://docs.aws.amazon.com/cost-management/"
+  },
+  {
+    "id": "billing-040",
+    "domain": "billing",
+    "difficulty": "hard",
+    "conceptId": "aws-cost-explorer",
+    "scenarioGroupId": "aws-cost-explorer-2",
+    "services": [
+      "AWS Cost and Usage Reports",
+      "AWS Pricing Calculator",
+      "AWS Cost Explorer",
+      "AWS Budgets"
+    ],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which use case is most appropriate for AWS Cost Explorer?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Analyze itemized cloud charges in a data lake",
+        "explanation": "AWS Cost and Usage Reports — Export detailed billing and usage records."
+      },
+      {
+        "id": "b",
+        "text": "Estimate a proposed architecture before deployment",
+        "explanation": "AWS Pricing Calculator — Estimate planned AWS resource costs."
+      },
+      {
+        "id": "c",
+        "text": "Identify which service increased last month's bill",
+        "explanation": "AWS Cost Explorer — Analyze historical and forecast AWS spending."
+      },
+      {
+        "id": "d",
+        "text": "Alert when forecast spending exceeds a budget",
+        "explanation": "AWS Budgets — Track cost and usage against thresholds."
+      }
+    ],
+    "correctAnswers": [
+      "c"
+    ],
+    "explanation": "AWS Cost Explorer — Analyze historical and forecast AWS spending",
+    "examTip": "Focus on the required outcome: Identify which service increased last month's bill.",
+    "reference": "https://docs.aws.amazon.com/cost-management/"
+  },
+  {
+    "id": "billing-041",
+    "domain": "billing",
+    "difficulty": "easy",
+    "conceptId": "aws-pricing-calculator",
+    "scenarioGroupId": "aws-pricing-calculator-2",
+    "services": [
+      "AWS Cost Explorer",
+      "AWS Cost and Usage Reports",
+      "AWS Pricing Calculator",
+      "AWS Budgets"
+    ],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which use case is most appropriate for AWS Pricing Calculator?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Identify which service increased last month's bill",
+        "explanation": "AWS Cost Explorer — Analyze historical and forecast AWS spending."
+      },
+      {
+        "id": "b",
+        "text": "Analyze itemized cloud charges in a data lake",
+        "explanation": "AWS Cost and Usage Reports — Export detailed billing and usage records."
+      },
+      {
+        "id": "c",
+        "text": "Estimate a proposed architecture before deployment",
+        "explanation": "AWS Pricing Calculator — Estimate planned AWS resource costs."
+      },
+      {
+        "id": "d",
+        "text": "Alert when forecast spending exceeds a budget",
+        "explanation": "AWS Budgets — Track cost and usage against thresholds."
+      }
+    ],
+    "correctAnswers": [
+      "c"
+    ],
+    "explanation": "AWS Pricing Calculator — Estimate planned AWS resource costs",
+    "examTip": "Focus on the required outcome: Estimate a proposed architecture before deployment.",
+    "reference": "https://docs.aws.amazon.com/pricing-calculator/"
+  },
+  {
+    "id": "billing-042",
+    "domain": "billing",
+    "difficulty": "medium",
+    "conceptId": "aws-cost-and-usage-reports",
+    "scenarioGroupId": "aws-cost-and-usage-reports-2",
+    "services": [
+      "AWS Pricing Calculator",
+      "AWS Cost and Usage Reports",
+      "AWS Cost Explorer",
+      "AWS Budgets"
+    ],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Which use case is most appropriate for AWS Cost and Usage Reports?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Estimate a proposed architecture before deployment",
+        "explanation": "AWS Pricing Calculator — Estimate planned AWS resource costs."
+      },
+      {
+        "id": "b",
+        "text": "Analyze itemized cloud charges in a data lake",
+        "explanation": "AWS Cost and Usage Reports — Export detailed billing and usage records."
+      },
+      {
+        "id": "c",
+        "text": "Identify which service increased last month's bill",
+        "explanation": "AWS Cost Explorer — Analyze historical and forecast AWS spending."
+      },
+      {
+        "id": "d",
+        "text": "Alert when forecast spending exceeds a budget",
+        "explanation": "AWS Budgets — Track cost and usage against thresholds."
+      }
+    ],
+    "correctAnswers": [
+      "b"
+    ],
+    "explanation": "AWS Cost and Usage Reports — Export detailed billing and usage records",
+    "examTip": "Focus on the required outcome: Analyze itemized cloud charges in a data lake.",
+    "reference": "https://docs.aws.amazon.com/cur/"
+  },
+  {
+    "id": "billing-043",
+    "domain": "billing",
+    "difficulty": "medium",
+    "conceptId": "pay-as-you-go",
+    "scenarioGroupId": "pay-as-you-go-3",
+    "services": [
+      "AWS Pricing Calculator",
+      "AWS Cost and Usage Reports"
+    ],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "An organization wants to pay for consumption according to service pricing. Which option should it choose?",
+    "options": [
+      {
+        "id": "a",
+        "text": "AWS Pricing Calculator",
+        "explanation": "AWS Pricing Calculator — Estimate planned AWS resource costs."
+      },
+      {
+        "id": "b",
+        "text": "AWS Cost and Usage Reports",
+        "explanation": "AWS Cost and Usage Reports — Export detailed billing and usage records."
+      },
+      {
+        "id": "c",
+        "text": "Spot Instances",
+        "explanation": "Spot Instances — Use spare EC2 capacity that can be interrupted."
+      },
+      {
+        "id": "d",
+        "text": "Pay-as-you-go",
+        "explanation": "Pay-as-you-go — Pay for consumption according to service pricing."
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": "Pay-as-you-go — Pay for consumption according to service pricing",
+    "examTip": "Focus on the required outcome: Avoid buying capacity before using it.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "billing-044",
+    "domain": "billing",
+    "difficulty": "hard",
+    "conceptId": "on-demand-instances",
+    "scenarioGroupId": "on-demand-instances-3",
+    "services": [
+      "AWS Budgets"
+    ],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "An organization wants to purchase EC2 capacity without a long-term usage commitment. Which option should it choose?",
+    "options": [
+      {
+        "id": "a",
+        "text": "On-Demand Instances",
+        "explanation": "On-Demand Instances — Purchase EC2 capacity without a long-term usage commitment."
+      },
+      {
+        "id": "b",
+        "text": "Dedicated Hosts",
+        "explanation": "Dedicated Hosts — Allocate physical servers dedicated to one customer."
+      },
+      {
+        "id": "c",
+        "text": "AWS Budgets",
+        "explanation": "AWS Budgets — Track cost and usage against thresholds."
+      },
+      {
+        "id": "d",
+        "text": "Rightsizing",
+        "explanation": "Rightsizing — Match resource capacity to actual requirements."
+      }
+    ],
+    "correctAnswers": [
+      "a"
+    ],
+    "explanation": "On-Demand Instances — Purchase EC2 capacity without a long-term usage commitment",
+    "examTip": "Focus on the required outcome: Run an unpredictable short-lived workload.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "billing-045",
+    "domain": "billing",
+    "difficulty": "easy",
+    "conceptId": "reserved-instances",
+    "scenarioGroupId": "reserved-instances-3",
+    "services": [
+      "AWS Budgets",
+      "AWS Cost and Usage Reports"
+    ],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "An organization wants to receive EC2 pricing benefits for eligible committed usage. Which option should it choose?",
+    "options": [
+      {
+        "id": "a",
+        "text": "AWS Budgets",
+        "explanation": "AWS Budgets — Track cost and usage against thresholds."
+      },
+      {
+        "id": "b",
+        "text": "Dedicated Hosts",
+        "explanation": "Dedicated Hosts — Allocate physical servers dedicated to one customer."
+      },
+      {
+        "id": "c",
+        "text": "AWS Cost and Usage Reports",
+        "explanation": "AWS Cost and Usage Reports — Export detailed billing and usage records."
+      },
+      {
+        "id": "d",
+        "text": "Reserved Instances",
+        "explanation": "Reserved Instances — Receive EC2 pricing benefits for eligible committed usage."
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": "Reserved Instances — Receive EC2 pricing benefits for eligible committed usage",
+    "examTip": "Focus on the required outcome: Reduce cost of consistent instance usage.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "billing-046",
+    "domain": "billing",
+    "difficulty": "medium",
+    "conceptId": "savings-plans",
+    "scenarioGroupId": "savings-plans-3",
+    "services": [
+      "AWS Cost Explorer"
+    ],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "An organization wants to commit to an hourly amount of eligible compute usage. Which option should it choose?",
+    "options": [
+      {
+        "id": "a",
+        "text": "AWS Cost Explorer",
+        "explanation": "AWS Cost Explorer — Analyze historical and forecast AWS spending."
+      },
+      {
+        "id": "b",
+        "text": "Savings Plans",
+        "explanation": "Savings Plans — Commit to an hourly amount of eligible compute usage."
+      },
+      {
+        "id": "c",
+        "text": "Dedicated Hosts",
+        "explanation": "Dedicated Hosts — Allocate physical servers dedicated to one customer."
+      },
+      {
+        "id": "d",
+        "text": "Pay-as-you-go",
+        "explanation": "Pay-as-you-go — Pay for consumption according to service pricing."
+      }
+    ],
+    "correctAnswers": [
+      "b"
+    ],
+    "explanation": "Savings Plans — Commit to an hourly amount of eligible compute usage",
+    "examTip": "Focus on the required outcome: Reduce cost while allowing supported usage flexibility.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "billing-047",
+    "domain": "billing",
+    "difficulty": "medium",
+    "conceptId": "spot-instances",
+    "scenarioGroupId": "spot-instances-authored-billing-047",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A nightly scientific analysis is split into restartable tasks. The deadline is flexible. Which EC2 purchasing option takes advantage of spare capacity?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reserved Instances",
+        "explanation": "Receive EC2 pricing benefits for eligible committed usage."
+      },
+      {
+        "id": "b",
+        "text": "Spot Instances",
+        "explanation": "Use spare EC2 capacity that can be interrupted."
+      },
+      {
+        "id": "c",
+        "text": "On-Demand Instances",
+        "explanation": "Purchase EC2 capacity without a long-term usage commitment."
+      },
+      {
+        "id": "d",
+        "text": "Dedicated Hosts",
+        "explanation": "Allocate physical servers dedicated to one customer."
+      }
+    ],
+    "correctAnswers": [
+      "b"
+    ],
+    "explanation": "Use spare EC2 capacity that can be interrupted.",
+    "examTip": "Focus on the required outcome: Run fault-tolerant batch processing.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "billing-048",
+    "domain": "billing",
+    "difficulty": "hard",
+    "conceptId": "dedicated-hosts",
+    "scenarioGroupId": "dedicated-hosts-authored-billing-048",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A software license requires a physical server dedicated to the company and visibility into its host identity. Which purchasing option addresses this requirement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reserved Instances",
+        "explanation": "Receive EC2 pricing benefits for eligible committed usage."
+      },
+      {
+        "id": "b",
+        "text": "Dedicated Hosts",
+        "explanation": "Allocate physical servers dedicated to one customer."
+      },
+      {
+        "id": "c",
+        "text": "Savings Plans",
+        "explanation": "Commit to an hourly amount of eligible compute usage."
+      },
+      {
+        "id": "d",
+        "text": "Spot Instances",
+        "explanation": "Use spare EC2 capacity that can be interrupted."
+      }
+    ],
+    "correctAnswers": [
+      "b"
+    ],
+    "explanation": "Allocate physical servers dedicated to one customer.",
+    "examTip": "Focus on the required outcome: Support eligible server-bound software licensing.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "billing-049",
+    "domain": "billing",
+    "difficulty": "easy",
+    "conceptId": "aws-free-tier",
+    "scenarioGroupId": "aws-free-tier-3",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "An organization wants to eligible free offers subject to account and offer terms. Which option should it choose?",
+    "options": [
+      {
+        "id": "a",
+        "text": "On-Demand Instances",
+        "explanation": "On-Demand Instances — Purchase EC2 capacity without a long-term usage commitment."
+      },
+      {
+        "id": "b",
+        "text": "AWS Support plans",
+        "explanation": "AWS Support plans — Choose technical support coverage according to business needs."
+      },
+      {
+        "id": "c",
+        "text": "Consolidated billing",
+        "explanation": "Consolidated billing — Combine billing across member accounts."
+      },
+      {
+        "id": "d",
+        "text": "AWS Free Tier",
+        "explanation": "AWS Free Tier — Eligible free offers subject to account and offer terms."
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": "AWS Free Tier — Eligible free offers subject to account and offer terms",
+    "examTip": "Focus on the required outcome: Experiment within applicable free allowances.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "billing-050",
+    "domain": "billing",
+    "difficulty": "medium",
+    "conceptId": "consolidated-billing",
+    "scenarioGroupId": "consolidated-billing-authored-billing-050",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "An enterprise wants charges from multiple AWS accounts collected into one bill while retaining separate member accounts. What feature provides this?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dedicated Hosts",
+        "explanation": "Allocate physical servers dedicated to one customer."
+      },
+      {
+        "id": "b",
+        "text": "Rightsizing",
+        "explanation": "Match resource capacity to actual requirements."
+      },
+      {
+        "id": "c",
+        "text": "Consolidated billing",
+        "explanation": "Combine billing across member accounts."
+      },
+      {
+        "id": "d",
+        "text": "AWS Free Tier",
+        "explanation": "Eligible free offers subject to account and offer terms."
+      }
+    ],
+    "correctAnswers": [
+      "c"
+    ],
+    "explanation": "Combine billing across member accounts.",
+    "examTip": "Focus on the required outcome: Receive one organizational bill.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "billing-051",
+    "domain": "billing",
+    "difficulty": "medium",
+    "conceptId": "aws-support-plans",
+    "scenarioGroupId": "aws-support-plans-3",
+    "services": [
+      "AWS Cost and Usage Reports",
+      "AWS Pricing Calculator"
+    ],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "An organization wants to choose technical support coverage according to business needs. Which option should it choose?",
+    "options": [
+      {
+        "id": "a",
+        "text": "AWS Support plans",
+        "explanation": "AWS Support plans — Choose technical support coverage according to business needs."
+      },
+      {
+        "id": "b",
+        "text": "AWS Cost and Usage Reports",
+        "explanation": "AWS Cost and Usage Reports — Export detailed billing and usage records."
+      },
+      {
+        "id": "c",
+        "text": "AWS Pricing Calculator",
+        "explanation": "AWS Pricing Calculator — Estimate planned AWS resource costs."
+      },
+      {
+        "id": "d",
+        "text": "On-Demand Instances",
+        "explanation": "On-Demand Instances — Purchase EC2 capacity without a long-term usage commitment."
+      }
+    ],
+    "correctAnswers": [
+      "a"
+    ],
+    "explanation": "AWS Support plans — Choose technical support coverage according to business needs",
+    "examTip": "Focus on the required outcome: Obtain appropriate support for production workloads.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "billing-052",
+    "domain": "billing",
+    "difficulty": "hard",
+    "conceptId": "rightsizing",
+    "scenarioGroupId": "rightsizing-authored-billing-052",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A report shows that several instances consistently use only a small fraction of their available memory and CPU. Which action reduces unnecessary resource capacity?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Consolidated billing",
+        "explanation": "Combine billing across member accounts."
+      },
+      {
+        "id": "b",
+        "text": "Reserved Instances",
+        "explanation": "Receive EC2 pricing benefits for eligible committed usage."
+      },
+      {
+        "id": "c",
+        "text": "Dedicated Hosts",
+        "explanation": "Allocate physical servers dedicated to one customer."
+      },
+      {
+        "id": "d",
+        "text": "Rightsizing",
+        "explanation": "Match resource capacity to actual requirements."
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": "Match resource capacity to actual requirements.",
+    "examTip": "Focus on the required outcome: Replace an over-provisioned instance with a smaller one.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "billing-053",
+    "domain": "billing",
+    "difficulty": "easy",
+    "conceptId": "aws-budgets",
+    "scenarioGroupId": "aws-budgets-authored-billing-053",
+    "services": [
+      "AWS Cost Explorer",
+      "AWS Budgets",
+      "AWS Cost and Usage Reports",
+      "AWS Pricing Calculator"
+    ],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A project owner wants an email notification when forecast AWS spending is expected to exceed a monthly amount. Which tool should be configured?",
+    "options": [
+      {
+        "id": "a",
+        "text": "AWS Cost Explorer",
+        "explanation": "Analyze historical and forecast AWS spending."
+      },
+      {
+        "id": "b",
+        "text": "AWS Budgets",
+        "explanation": "Track cost and usage against thresholds."
+      },
+      {
+        "id": "c",
+        "text": "AWS Cost and Usage Reports",
+        "explanation": "Export detailed billing and usage records."
+      },
+      {
+        "id": "d",
+        "text": "AWS Pricing Calculator",
+        "explanation": "Estimate planned AWS resource costs."
+      }
+    ],
+    "correctAnswers": [
+      "b"
+    ],
+    "explanation": "Track cost and usage against thresholds.",
+    "examTip": "Focus on the required outcome: Alert when forecast spending exceeds a budget.",
+    "reference": "https://docs.aws.amazon.com/cost-management/"
+  },
+  {
+    "id": "billing-054",
+    "domain": "billing",
+    "difficulty": "medium",
+    "conceptId": "aws-cost-explorer",
+    "scenarioGroupId": "aws-cost-explorer-authored-billing-054",
+    "services": [
+      "AWS Cost Explorer",
+      "AWS Pricing Calculator",
+      "AWS Budgets"
+    ],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Finance needs to investigate why last month's bill increased and break charges down by AWS service over time. Which tool should it use?",
+    "options": [
+      {
+        "id": "a",
+        "text": "AWS Cost Explorer",
+        "explanation": "Analyze historical and forecast AWS spending."
+      },
+      {
+        "id": "b",
+        "text": "AWS Pricing Calculator",
+        "explanation": "Estimate planned AWS resource costs."
+      },
+      {
+        "id": "c",
+        "text": "AWS Budgets",
+        "explanation": "Track cost and usage against thresholds."
+      },
+      {
+        "id": "d",
+        "text": "AWS Support plans",
+        "explanation": "Choose technical support coverage according to business needs."
+      }
+    ],
+    "correctAnswers": [
+      "a"
+    ],
+    "explanation": "Analyze historical and forecast AWS spending.",
+    "examTip": "Focus on the required outcome: Identify which service increased last month's bill.",
+    "reference": "https://docs.aws.amazon.com/cost-management/"
+  },
+  {
+    "id": "billing-055",
+    "domain": "billing",
+    "difficulty": "medium",
+    "conceptId": "aws-pricing-calculator",
+    "scenarioGroupId": "aws-pricing-calculator-authored-billing-055",
+    "services": [
+      "AWS Budgets",
+      "AWS Cost and Usage Reports",
+      "AWS Cost Explorer",
+      "AWS Pricing Calculator"
+    ],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "Before launching any resources, an architect must provide finance with an estimated monthly cost based on expected usage. Which tool is appropriate?",
+    "options": [
+      {
+        "id": "a",
+        "text": "AWS Budgets",
+        "explanation": "Track cost and usage against thresholds."
+      },
+      {
+        "id": "b",
+        "text": "AWS Cost and Usage Reports",
+        "explanation": "Export detailed billing and usage records."
+      },
+      {
+        "id": "c",
+        "text": "AWS Cost Explorer",
+        "explanation": "Analyze historical and forecast AWS spending."
+      },
+      {
+        "id": "d",
+        "text": "AWS Pricing Calculator",
+        "explanation": "Estimate planned AWS resource costs."
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": "Estimate planned AWS resource costs.",
+    "examTip": "Focus on the required outcome: Estimate a proposed architecture before deployment.",
+    "reference": "https://docs.aws.amazon.com/pricing-calculator/"
+  },
+  {
+    "id": "billing-056",
+    "domain": "billing",
+    "difficulty": "hard",
+    "conceptId": "aws-cost-and-usage-reports",
+    "scenarioGroupId": "aws-cost-and-usage-reports-3",
+    "services": [
+      "AWS Pricing Calculator",
+      "AWS Cost and Usage Reports",
+      "AWS Budgets",
+      "AWS Cost Explorer"
+    ],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "An organization wants to export detailed billing and usage records. Which option should it choose?",
+    "options": [
+      {
+        "id": "a",
+        "text": "AWS Pricing Calculator",
+        "explanation": "AWS Pricing Calculator — Estimate planned AWS resource costs."
+      },
+      {
+        "id": "b",
+        "text": "AWS Cost and Usage Reports",
+        "explanation": "AWS Cost and Usage Reports — Export detailed billing and usage records."
+      },
+      {
+        "id": "c",
+        "text": "AWS Budgets",
+        "explanation": "AWS Budgets — Track cost and usage against thresholds."
+      },
+      {
+        "id": "d",
+        "text": "AWS Cost Explorer",
+        "explanation": "AWS Cost Explorer — Analyze historical and forecast AWS spending."
+      }
+    ],
+    "correctAnswers": [
+      "b"
+    ],
+    "explanation": "AWS Cost and Usage Reports — Export detailed billing and usage records",
+    "examTip": "Focus on the required outcome: Analyze itemized cloud charges in a data lake.",
+    "reference": "https://docs.aws.amazon.com/cur/"
+  },
+  {
+    "id": "billing-057",
+    "domain": "billing",
+    "difficulty": "easy",
+    "conceptId": "pay-as-you-go",
+    "scenarioGroupId": "pay-as-you-go-4",
+    "services": [
+      "AWS Cost Explorer"
+    ],
+    "type": "multiple",
+    "requiredSelections": 2,
+    "question": "Which TWO options address these requirements: avoid buying capacity before using it; and identify which service increased last month's bill? (Select TWO.)",
+    "options": [
+      {
+        "id": "a",
+        "text": "AWS Free Tier",
+        "explanation": "AWS Free Tier — Eligible free offers subject to account and offer terms."
+      },
+      {
+        "id": "b",
+        "text": "Reserved Instances",
+        "explanation": "Reserved Instances — Receive EC2 pricing benefits for eligible committed usage."
+      },
+      {
+        "id": "c",
+        "text": "AWS Cost Explorer",
+        "explanation": "AWS Cost Explorer — Analyze historical and forecast AWS spending."
+      },
+      {
+        "id": "d",
+        "text": "Pay-as-you-go",
+        "explanation": "Pay-as-you-go — Pay for consumption according to service pricing."
+      },
+      {
+        "id": "e",
+        "text": "Dedicated Hosts",
+        "explanation": "Dedicated Hosts — Allocate physical servers dedicated to one customer."
+      }
+    ],
+    "correctAnswers": [
+      "c",
+      "d"
+    ],
+    "explanation": "Pay-as-you-go — Pay for consumption according to service pricing; AWS Cost Explorer — Analyze historical and forecast AWS spending",
+    "examTip": "Focus on the required outcome: Avoid buying capacity before using it.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "billing-058",
+    "domain": "billing",
+    "difficulty": "medium",
+    "conceptId": "on-demand-instances",
+    "scenarioGroupId": "on-demand-instances-4",
+    "services": [],
+    "type": "multiple",
+    "requiredSelections": 2,
+    "question": "Which TWO options address these requirements: run an unpredictable short-lived workload; and avoid buying capacity before using it? (Select TWO.)",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pay-as-you-go",
+        "explanation": "Pay-as-you-go — Pay for consumption according to service pricing."
+      },
+      {
+        "id": "b",
+        "text": "AWS Free Tier",
+        "explanation": "AWS Free Tier — Eligible free offers subject to account and offer terms."
+      },
+      {
+        "id": "c",
+        "text": "Dedicated Hosts",
+        "explanation": "Dedicated Hosts — Allocate physical servers dedicated to one customer."
+      },
+      {
+        "id": "d",
+        "text": "AWS Support plans",
+        "explanation": "AWS Support plans — Choose technical support coverage according to business needs."
+      },
+      {
+        "id": "e",
+        "text": "On-Demand Instances",
+        "explanation": "On-Demand Instances — Purchase EC2 capacity without a long-term usage commitment."
+      }
+    ],
+    "correctAnswers": [
+      "a",
+      "e"
+    ],
+    "explanation": "On-Demand Instances — Purchase EC2 capacity without a long-term usage commitment; Pay-as-you-go — Pay for consumption according to service pricing",
+    "examTip": "Focus on the required outcome: Run an unpredictable short-lived workload.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "billing-059",
+    "domain": "billing",
+    "difficulty": "medium",
+    "conceptId": "reserved-instances",
+    "scenarioGroupId": "reserved-instances-authored-billing-059",
+    "services": [],
+    "type": "multiple",
+    "requiredSelections": 2,
+    "question": "A company runs eligible compute continuously and is willing to make a one-year or three-year commitment for pricing benefits. Which TWO options provide commitment-based pricing? (Select TWO.)",
+    "options": [
+      {
+        "id": "a",
+        "text": "Savings Plans",
+        "explanation": "Commit to an hourly amount of eligible compute usage."
+      },
+      {
+        "id": "b",
+        "text": "Spot Instances",
+        "explanation": "Use spare EC2 capacity that can be interrupted."
+      },
+      {
+        "id": "c",
+        "text": "Reserved Instances",
+        "explanation": "Receive EC2 pricing benefits for eligible committed usage."
+      },
+      {
+        "id": "d",
+        "text": "On-Demand Instances",
+        "explanation": "Purchase EC2 capacity without a long-term usage commitment."
+      },
+      {
+        "id": "e",
+        "text": "Dedicated Hosts",
+        "explanation": "Allocate physical servers dedicated to one customer."
+      }
+    ],
+    "correctAnswers": [
+      "a",
+      "c"
+    ],
+    "explanation": "Commit to an hourly amount of eligible compute usage. Receive EC2 pricing benefits for eligible committed usage.",
+    "examTip": "Focus on the required outcome: Reduce cost of consistent instance usage.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "billing-060",
+    "domain": "billing",
+    "difficulty": "hard",
+    "conceptId": "savings-plans",
+    "scenarioGroupId": "savings-plans-authored-billing-060",
+    "services": [],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A company has predictable eligible compute spending but wants the flexibility to change supported instance types and services while receiving commitment discounts. Which pricing model should it consider?",
+    "options": [
+      {
+        "id": "a",
+        "text": "On-Demand Instances",
+        "explanation": "Purchase EC2 capacity without a long-term usage commitment."
+      },
+      {
+        "id": "b",
+        "text": "Dedicated Hosts",
+        "explanation": "Allocate physical servers dedicated to one customer."
+      },
+      {
+        "id": "c",
+        "text": "Spot Instances",
+        "explanation": "Use spare EC2 capacity that can be interrupted."
+      },
+      {
+        "id": "d",
+        "text": "Savings Plans",
+        "explanation": "Commit to an hourly amount of eligible compute usage."
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": "Commit to an hourly amount of eligible compute usage.",
+    "examTip": "Focus on the required outcome: Reduce cost while allowing supported usage flexibility.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html"
+  },
+  {
+    "id": "billing-supplement-aws-marketplace",
+    "domain": "billing",
+    "difficulty": "medium",
+    "conceptId": "aws-marketplace",
+    "scenarioGroupId": "aws-marketplace-authored",
+    "services": [
+      "AWS Marketplace",
+      "AWS Cost Explorer",
+      "AWS Service Catalog",
+      "AWS License Manager"
+    ],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A company wants to purchase a third-party security appliance and deploy its preconfigured AMI on AWS. Which service provides the procurement catalog?",
+    "options": [
+      {
+        "id": "a",
+        "text": "AWS Marketplace",
+        "explanation": "Discover and procure third-party software, data and services for use on AWS."
+      },
+      {
+        "id": "b",
+        "text": "AWS Cost Explorer",
+        "explanation": "Analyze historical and forecast AWS spending."
+      },
+      {
+        "id": "c",
+        "text": "AWS Service Catalog",
+        "explanation": "Provide approved infrastructure products."
+      },
+      {
+        "id": "d",
+        "text": "AWS License Manager",
+        "explanation": "Track software licensing rules and usage."
+      }
+    ],
+    "correctAnswers": [
+      "a"
+    ],
+    "explanation": "Find a listing, review its license and pricing terms, subscribe or purchase using the available procurement workflow, then deploy or access the product in its supported format.",
+    "examTip": "Third-party software procurement, preconfigured vendor images and software subscriptions point to AWS Marketplace.",
+    "reference": "https://docs.aws.amazon.com/marketplace/latest/buyerguide/what-is-marketplace.html"
+  },
+  {
+    "id": "billing-review-aws-marketplace",
+    "domain": "billing",
+    "difficulty": "medium",
+    "conceptId": "aws-marketplace",
+    "scenarioGroupId": "aws-marketplace-review-scenario",
+    "services": [
+      "AWS Pricing Calculator",
+      "AWS Budgets",
+      "AWS Artifact",
+      "AWS Marketplace"
+    ],
+    "type": "single",
+    "requiredSelections": 1,
+    "question": "A procurement team wants to subscribe to a third-party SaaS product through AWS, with its product terms visible before purchase. Which service is designed for this?",
+    "options": [
+      {
+        "id": "a",
+        "text": "AWS Pricing Calculator",
+        "explanation": "Estimate planned AWS resource costs."
+      },
+      {
+        "id": "b",
+        "text": "AWS Budgets",
+        "explanation": "Track cost and usage against thresholds."
+      },
+      {
+        "id": "c",
+        "text": "AWS Artifact",
+        "explanation": "Access AWS compliance documents and agreements."
+      },
+      {
+        "id": "d",
+        "text": "AWS Marketplace",
+        "explanation": "Discover and procure third-party software, data and services for use on AWS."
+      }
+    ],
+    "correctAnswers": [
+      "d"
+    ],
+    "explanation": "Find a listing, review its license and pricing terms, subscribe or purchase using the available procurement workflow, then deploy or access the product in its supported format.",
+    "examTip": "Third-party software procurement, preconfigured vendor images and software subscriptions point to AWS Marketplace.",
+    "reference": "https://docs.aws.amazon.com/marketplace/latest/buyerguide/what-is-marketplace.html"
+  }
+]

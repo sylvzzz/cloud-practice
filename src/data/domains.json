@@ -1,0 +1,22 @@
+[
+  {
+    "id": "cloud-concepts",
+    "name": "Cloud Concepts",
+    "weight": 24
+  },
+  {
+    "id": "security",
+    "name": "Security and Compliance",
+    "weight": 30
+  },
+  {
+    "id": "technology",
+    "name": "Cloud Technology and Services",
+    "weight": 34
+  },
+  {
+    "id": "billing",
+    "name": "Billing, Pricing and Support",
+    "weight": 12
+  }
+]

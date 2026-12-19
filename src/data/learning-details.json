@@ -1,0 +1,1577 @@
+{
+  "amazon-ec2": {
+    "how": "Choose an instance type, machine image and network configuration. AWS supplies the host and virtualization layer; the guest OS, installed packages and application remain under your control.",
+    "pitfall": "An EC2 instance is infrastructure as a service. Choosing an AMI does not transfer guest OS patching to AWS.",
+    "exam": "Use EC2 when OS access or custom runtime control matters. Compare with Lambda for event-driven functions and Fargate for managed container capacity.",
+    "reference": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html",
+    "example": "A retailer has an existing Java application that needs a specific operating system and runtime. It launches an EC2 instance from an AMI, configures networking and installs the application, then manages its guest OS updates."
+  },
+  "aws-lambda": {
+    "how": "An event invokes a deployed function. AWS creates or reuses an execution environment and scales execution according to demand and configured limits.",
+    "pitfall": "Serverless applications still need permissions, code updates and monitoring. Functions are designed for bounded execution.",
+    "exam": "Prefer Lambda for brief event-triggered tasks with minimal server management; use a different compute model when a task requires continuous OS control.",
+    "reference": "https://docs.aws.amazon.com/lambda/latest/dg/welcome.html",
+    "example": "An online shop stores product photos in S3. An object-created event invokes a Lambda function to generate a thumbnail and writes the result to storage without running a continuously available image-processing server."
+  },
+  "amazon-s3": {
+    "how": "Applications use bucket names and object keys to retrieve objects over an API. Objects can include metadata and be organized into prefixes.",
+    "pitfall": "Prefixes resemble folders in the console, but S3 is object storage. An S3 bucket does not provide a conventional EC2 block disk or shared NFS mount.",
+    "exam": "Choose S3 for objects, EBS for a virtual disk, and EFS for shared NFS access.",
+    "reference": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html",
+    "example": "A school stores lecture recordings and PDF handouts as objects in a bucket. Authorized applications retrieve the files by key, and lifecycle policies can move older recordings to a suitable storage class."
+  },
+  "amazon-ebs": {
+    "how": "An EBS volume provides block storage typically attached to EC2 within the same Availability Zone. Snapshots can preserve its contents for recovery.",
+    "pitfall": "EBS is not an object store or general-purpose shared network file system.",
+    "exam": "Recognize boot volumes, persistent disks and snapshots.",
+    "reference": "https://docs.aws.amazon.com/ebs/latest/userguide/what-is-ebs.html",
+    "example": "A Linux EC2 instance uses an EBS boot volume and an additional persistent volume for application files. The team periodically creates snapshots and can restore a new volume when recovery is needed."
+  },
+  "amazon-efs": {
+    "how": "Clients in supported networks mount a managed file system using NFS. Regional configurations support access across Availability Zones.",
+    "pitfall": "EFS is file storage; S3 exposes an object API. Windows SMB workloads often fit a specialized FSx file system.",
+    "exam": "Choose shared NFS when multiple Linux servers must access the same file hierarchy.",
+    "reference": "https://docs.aws.amazon.com/efs/latest/ug/whatisefs.html",
+    "example": "Three Linux web servers run in separate AZs. Each mounts a regional EFS file system and reads the same shared uploaded files without separately copying them between servers."
+  },
+  "amazon-rds": {
+    "how": "AWS manages database infrastructure and routine maintenance for supported relational engines. Applications connect through a database endpoint and use SQL.",
+    "pitfall": "Managed database infrastructure does not automatically manage application schemas, user permissions or data classification.",
+    "exam": "Choose RDS for relational transactional workloads and Redshift when the main requirement is analytical warehousing.",
+    "reference": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Welcome.html",
+    "example": "An online store needs a managed PostgreSQL database for orders. Its application connects to an RDS endpoint and uses SQL while AWS manages the underlying database infrastructure and supported maintenance."
+  },
+  "amazon-dynamodb": {
+    "how": "A table stores items made of attributes. Key-based operations locate items; supported indexes enable additional access patterns.",
+    "pitfall": "A flexible schema does not imply support for arbitrary relational joins. Plan around access patterns.",
+    "exam": "Recognize managed key-value and document NoSQL workloads.",
+    "reference": "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Introduction.html",
+    "example": "A shopping application stores each cart using the customer ID as an access key. An API reads and updates cart items without maintaining a relational database server."
+  },
+  "amazon-vpc": {
+    "how": "Address ranges are divided into subnets. Route tables direct traffic, gateways connect networks, and security groups and network ACLs filter traffic.",
+    "pitfall": "Public subnet routing alone does not make a resource internet-accessible. Public addressing and appropriate security controls also matter.",
+    "exam": "Distinguish a stateful resource security group from a stateless subnet network ACL.",
+    "reference": "https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.html",
+    "example": "An application places its public load balancer in public subnets and database in private subnets. Route tables and security groups allow required paths while limiting direct access to private workloads."
+  },
+  "amazon-cloudfront": {
+    "how": "A distribution serves viewers at edge locations. When an object is not cached, the edge forwards the request toward the configured origin.",
+    "pitfall": "Route 53 resolves DNS, while CloudFront handles content delivery. Caching depends on policies and object characteristics.",
+    "exam": "Look for global distribution and cached static assets, compared with Global Accelerator for network-path acceleration.",
+    "reference": "https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/Introduction.html",
+    "example": "A media site uses CloudFront to deliver images from an S3 origin. On a cache miss the distribution retrieves the object; later eligible requests can use a cached copy nearer the viewer."
+  },
+  "aws-iam": {
+    "how": "A principal makes a request. AWS evaluates applicable permissions policies, and applicable explicit denies override allows.",
+    "pitfall": "Authentication proves identity; authorization determines what that identity may do. Prefer temporary credentials for workloads.",
+    "exam": "Users are identities, groups collect users, roles are assumed, and policies express permission rules.",
+    "reference": "https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html",
+    "example": "A reporting job assumes a role that permits reading one S3 prefix but cannot delete objects or access unrelated data. Any applicable explicit deny takes precedence over an allow."
+  },
+  "amazon-sqs": {
+    "how": "A producer sends a message to a queue. Workers retrieve messages and delete them after processing. An unprocessed message can become visible again.",
+    "pitfall": "A message can be delivered more than once, particularly in standard queues. Consumers should handle retries.",
+    "exam": "SQS provides durable asynchronous buffering; SNS publishes to subscribers and EventBridge matches events to targets.",
+    "reference": "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/welcome.html",
+    "example": "A web application accepts orders and publishes work messages to SQS. Independent workers retrieve and process orders as capacity becomes available, allowing the queue to absorb temporary surges."
+  },
+  "amazon-sns": {
+    "how": "Publish a message to a topic. SNS delivers it to configured subscriptions such as SQS queues, functions and supported notification endpoints.",
+    "pitfall": "A topic and a queue solve different problems. A subscriber requiring a durable backlog can use SQS.",
+    "exam": "SNS is appropriate for publishing one notification to multiple consumers.",
+    "reference": "https://docs.aws.amazon.com/sns/latest/dg/welcome.html",
+    "example": "An order service publishes a notification to an SNS topic. Configured subscriptions independently deliver messages to a billing queue, a Lambda notification function and an email recipient."
+  },
+  "amazon-eventbridge": {
+    "how": "Events arrive at an event bus. Rules evaluate event content and send matches to configured targets.",
+    "pitfall": "Routing based on event fields differs from a worker consuming queued messages.",
+    "exam": "Recognize event-driven integration and rule-based routing.",
+    "reference": "https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-what-is.html",
+    "example": "An order-created event arrives at an event bus. Rules route matching events to the configured targets for fulfillment and analytics without directly coupling the producer to every consumer."
+  },
+  "amazon-guardduty": {
+    "how": "GuardDuty analyzes supported activity signals and other enabled protection data to produce threat findings.",
+    "pitfall": "A threat finding differs from a software vulnerability or sensitive data classification.",
+    "exam": "GuardDuty detects threats, Inspector identifies vulnerabilities, and Macie discovers sensitive S3 data.",
+    "reference": "https://docs.aws.amazon.com/guardduty/latest/ug/what-is-guardduty.html",
+    "example": "A security team receives a finding about suspicious AWS activity. Analysts investigate its context and decide whether to revoke affected credentials or take other response actions."
+  },
+  "amazon-inspector": {
+    "how": "Inspector evaluates supported workloads for software vulnerabilities and certain exposure findings, producing results for prioritization.",
+    "pitfall": "It does not replace malware or suspicious API activity detection.",
+    "exam": "Look for package CVEs or container image vulnerabilities.",
+    "reference": "https://docs.aws.amazon.com/inspector/latest/user/what-is-inspector.html",
+    "example": "An operations team receives findings for known vulnerabilities affecting supported application packages or container images and prioritizes remediation."
+  },
+  "amazon-macie": {
+    "how": "Macie inventories S3 buckets and uses managed or custom data identifiers to discover potentially sensitive data in eligible objects.",
+    "pitfall": "Sensitive-data findings do not establish that an attacker has accessed the objects.",
+    "exam": "Distinguish personal data discovery in S3 from threat detection and vulnerability scanning.",
+    "reference": "https://docs.aws.amazon.com/macie/latest/user/what-is-macie.html",
+    "example": "A compliance team scans eligible S3 objects to identify possible personal information, then reviews access and data handling controls for those objects."
+  },
+  "amazon-cloudwatch": {
+    "how": "Metrics and logs flow into monitoring tools. Alarms evaluate metrics and can trigger notifications or configured actions.",
+    "pitfall": "CloudWatch performance signals do not replace CloudTrail's account activity records or Config's configuration history.",
+    "exam": "Choose CloudWatch for CPU utilization, application logs and alarms.",
+    "reference": "https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/WhatIsCloudWatch.html",
+    "example": "An application publishes logs and EC2 reports CPU metrics. A CloudWatch alarm monitors sustained high CPU and can notify the operations team or trigger a configured action."
+  },
+  "aws-cloudtrail": {
+    "how": "Supported AWS API activity is captured as events, including information about the identity, operation and time.",
+    "pitfall": "The question 'who made this change?' is about API activity rather than monitoring CPU or assessing resource configuration.",
+    "exam": "Use CloudTrail when auditing account activity.",
+    "reference": "https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html",
+    "example": "An administrator discovers that a resource was deleted. CloudTrail records can help establish which supported API action ran, when it occurred and which principal initiated it."
+  },
+  "aws-config": {
+    "how": "Config records configurations of supported resources and can run rules evaluating resource properties.",
+    "pitfall": "Configuration compliance and historical state differ from identity-level API auditing.",
+    "exam": "Use Config for questions about configuration change history and resource compliance rules.",
+    "reference": "https://docs.aws.amazon.com/config/latest/developerguide/WhatIsConfig.html",
+    "example": "A governance team evaluates supported resources against configuration rules and reviews resource history when it needs to understand when a configuration changed."
+  },
+  "aws-support-plans": {
+    "how": "AWS publishes a current comparison of support offerings. As of December 2026 its support comparison includes Business Support+, Enterprise Support and Unified Operations; these address progressively more critical workloads and operational assistance.",
+    "pitfall": "Older training material may list earlier support plan names. Offerings and response targets can change.",
+    "exam": "Understand the relationship between workload criticality, access to technical assistance and dedicated expertise.",
+    "reference": "https://aws.amazon.com/premiumsupport/plans/",
+    "example": "A business chooses an appropriate support offering by evaluating workload criticality, access to technical assistance and operational expertise. Consult the current AWS plan comparison for the included capabilities."
+  },
+  "shared-responsibility-model": {
+    "how": "AWS operates facilities, physical hardware and virtualization infrastructure. Customers manage data, access and configurations, with additional responsibilities depending on the service.",
+    "pitfall": "Moving to a managed service reduces infrastructure duties but customers remain accountable for their data and access decisions.",
+    "exam": "Compare EC2 guest OS patching with managed RDS maintenance and serverless runtime management.",
+    "reference": "https://aws.amazon.com/compliance/shared-responsibility-model/",
+    "example": "A company moves from EC2 to a managed RDS database. AWS takes on more infrastructure and database platform maintenance, while the company still manages its data, application access and configuration."
+  },
+  "cloud-computing": {
+    "how": "A team selects a resource, such as a virtual server or database, through AWS and provisions it when required. Capacity can be released when the work finishes, with charges based on the applicable service model.",
+    "example": "An online shop can launch a test environment for a weekend and remove it afterward instead of buying a permanent server.",
+    "pitfall": "Cloud computing still involves customer responsibility for configurations, data and access.",
+    "exam": "Look for on-demand provisioning, rapid experimentation, and consumption-based economics.",
+    "reference": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/what-is-cloud-computing.html",
+    "flow": [
+      "Business need",
+      "Provision resources",
+      "Use resources",
+      "Release capacity"
+    ]
+  },
+  "elasticity": {
+    "how": "Monitoring detects changes in demand and a configured scaling mechanism adjusts capacity in response. When demand drops, capacity can decrease.",
+    "example": "A ticket website adds instances during a concert launch and removes them when traffic returns to normal.",
+    "pitfall": "Scalability is the ability to handle growth; elasticity also includes scaling down as demand falls.",
+    "exam": "Look for automatic capacity matching and avoiding payment for unused capacity.",
+    "reference": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html",
+    "flow": [
+      "Demand rises",
+      "Scale out",
+      "Demand falls",
+      "Scale in"
+    ]
+  },
+  "horizontal-scaling": {
+    "how": "Add additional compute instances or workers and distribute work among them. For a web application, a load balancer directs traffic to healthy instances.",
+    "example": "A retailer running two web servers adds three more during a sale so more customers can shop concurrently.",
+    "pitfall": "Adding RAM to one server is vertical scaling. Adding machines requires the workload to distribute work and handle state appropriately.",
+    "exam": "More instances or replicas means scale out; removing instances means scale in.",
+    "reference": "https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html",
+    "flow": [
+      "Client requests",
+      "Load balancer",
+      "EC2 instance 1",
+      "EC2 instance 2"
+    ]
+  },
+  "vertical-scaling": {
+    "how": "Change the capacity of an individual resource, such as its available CPU or memory, usually by selecting a larger instance type.",
+    "example": "A reporting database that needs more memory during queries moves from an 8 GB instance to a 32 GB instance.",
+    "pitfall": "A bigger server remains a single server; vertical scaling does not by itself provide redundancy.",
+    "exam": "Recognize scale up or down as changing resource size, versus scale out or in as changing quantity.",
+    "reference": "https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html",
+    "flow": [
+      "Small instance",
+      "Resize capacity",
+      "Larger instance"
+    ]
+  },
+  "high-availability": {
+    "how": "Deploy independent healthy resources across failure domains, monitor health and route requests to available targets.",
+    "example": "A web application uses two Availability Zones so one zone outage does not necessarily take the entire app offline.",
+    "pitfall": "High availability minimizes downtime but does not guarantee uninterrupted operation or recover lost data.",
+    "exam": "Look for uptime, redundant deployment, health checks and Multi-AZ.",
+    "reference": "https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html",
+    "flow": [
+      "Clients",
+      "Load balancer",
+      "Availability Zone A",
+      "Availability Zone B"
+    ]
+  },
+  "fault-tolerance": {
+    "how": "Use redundant components and a design that keeps serving requests when a component fails, with failover or parallel operation.",
+    "example": "If one of two redundant processing components fails, the surviving component continues serving transactions.",
+    "pitfall": "A backup may help restore service later but does not automatically maintain uninterrupted operation.",
+    "exam": "Distinguish continuing through failure from disaster recovery after failure.",
+    "reference": "https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html",
+    "flow": [
+      "Request",
+      "Redundant components",
+      "Component fails",
+      "Service continues"
+    ]
+  },
+  "disaster-recovery": {
+    "how": "Create recoverable copies or standby environments and plan how to restore service after a major disruption. Test the plan against acceptable downtime and data loss.",
+    "example": "A company copies backups to another Region and rehearses restoring its application after the primary location becomes unavailable.",
+    "pitfall": "Backups are only one part of recovery. RTO measures tolerated recovery time and RPO tolerated data loss.",
+    "exam": "Identify backup and restore, pilot light, warm standby and multi-site approaches as recovery strategies with different cost and recovery tradeoffs.",
+    "reference": "https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html",
+    "flow": [
+      "Primary workload",
+      "Recovery copy",
+      "Disruption",
+      "Restore service"
+    ]
+  },
+  "agility": {
+    "how": "Teams provision environments through APIs or the console without waiting for physical procurement, then iterate quickly.",
+    "example": "A developer tests a new feature in a temporary environment and discards it when experiments finish.",
+    "pitfall": "Agility describes speed of change; elasticity describes matching resources to demand.",
+    "exam": "Rapid provisioning, experimentation and shorter time to market indicate agility.",
+    "reference": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html",
+    "flow": [
+      "Idea",
+      "Provision test environment",
+      "Experiment",
+      "Deploy"
+    ]
+  },
+  "economies-of-scale": {
+    "how": "Large providers share infrastructure costs across many workloads and purchase resources at scale, which can lower the cost per unit.",
+    "example": "A small business uses provider-managed infrastructure instead of independently financing a data center.",
+    "pitfall": "Economies of scale are a provider-level economic advantage, not a customer's scaling policy.",
+    "exam": "Recognize aggregate usage and lower unit costs as cloud value.",
+    "reference": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html",
+    "flow": [
+      "Many customers",
+      "Shared infrastructure",
+      "Lower unit costs"
+    ]
+  },
+  "capex": {
+    "how": "An organization spends capital upfront on assets expected to provide value over time, such as data center equipment.",
+    "example": "Buying physical servers before a project launches creates an upfront capital investment.",
+    "pitfall": "Cloud costs can include commitments; CapEx versus OpEx describes accounting treatment, not a universal rule about every AWS purchase.",
+    "exam": "Upfront ownership of physical infrastructure is the classic CapEx example.",
+    "reference": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/what-is-cloud-computing.html",
+    "flow": [
+      "Capital budget",
+      "Purchase equipment",
+      "Long-lived asset"
+    ]
+  },
+  "opex": {
+    "how": "Operating expenses fund ongoing services and day-to-day operations. Usage metering enables spending to change with workload needs.",
+    "example": "A hosting team pays recurring compute and storage costs as its application uses AWS resources.",
+    "pitfall": "Recurring usage costs can still require budgeting and cost controls.",
+    "exam": "Identify ongoing consumption and the shift from large fixed infrastructure investment.",
+    "reference": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/what-is-cloud-computing.html",
+    "flow": [
+      "Use cloud resources",
+      "Meter usage",
+      "Operating expense"
+    ]
+  },
+  "iaas": {
+    "how": "The provider manages physical infrastructure and virtualization. The customer manages the guest operating system, application and access.",
+    "example": "A team launches an EC2 instance and installs its own web server and database packages.",
+    "pitfall": "Managed application platforms and SaaS remove more infrastructure work than IaaS.",
+    "exam": "EC2 is a useful example when guest OS control and customer patching are required.",
+    "reference": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/types-of-cloud-computing.html",
+    "flow": [
+      "AWS infrastructure",
+      "Virtual machine",
+      "Customer OS",
+      "Application"
+    ]
+  },
+  "paas": {
+    "how": "The platform handles much of the deployment infrastructure while the developer supplies application code and configuration.",
+    "example": "A team uploads its application to Elastic Beanstalk, which provisions the configured environment.",
+    "pitfall": "A managed platform still needs application security and configuration; underlying resources may be billable.",
+    "exam": "Look for deploying code without manually assembling the supporting platform.",
+    "reference": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/types-of-cloud-computing.html",
+    "flow": [
+      "Developer code",
+      "Managed platform",
+      "Running application"
+    ]
+  },
+  "saas": {
+    "how": "A provider operates a complete application and users access its capabilities through an interface or API.",
+    "example": "Employees use a hosted collaboration or email product and manage only their accounts and content.",
+    "pitfall": "SaaS users still manage access and the information they store in the application.",
+    "exam": "Distinguish using a finished application from deploying your own application or virtual machine.",
+    "reference": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/types-of-cloud-computing.html",
+    "flow": [
+      "User",
+      "Hosted application",
+      "Provider infrastructure"
+    ]
+  },
+  "public-cloud": {
+    "how": "A cloud provider operates infrastructure offered to multiple customers, with logical isolation and access controls.",
+    "example": "A startup deploys a private application inside its AWS VPC on public-cloud infrastructure.",
+    "pitfall": "Public cloud does not imply every workload or storage bucket is publicly accessible.",
+    "exam": "Identify provider-operated shared infrastructure versus infrastructure dedicated to one organization.",
+    "reference": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/types-of-cloud-computing.html",
+    "flow": [
+      "Customers",
+      "Provider infrastructure",
+      "Isolated workloads"
+    ]
+  },
+  "private-cloud": {
+    "how": "Cloud-style provisioning runs on infrastructure dedicated to one organization, operated by it or a service provider.",
+    "example": "An organization provisions virtual machines for internal workloads using its own managed infrastructure.",
+    "pitfall": "A private subnet in AWS does not make the entire AWS environment a private cloud.",
+    "exam": "Distinguish dedicated organizational cloud infrastructure from public-cloud deployment.",
+    "reference": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/types-of-cloud-computing.html",
+    "flow": [
+      "Organization",
+      "Private infrastructure",
+      "Internal workload"
+    ]
+  },
+  "hybrid-cloud": {
+    "how": "Connect workloads in an existing facility to cloud resources using suitable network connectivity and identity controls.",
+    "example": "A company retains a local system while storing backups in AWS through Storage Gateway.",
+    "pitfall": "Hybrid architecture combines environments; an application spanning two AWS Regions alone is not hybrid.",
+    "exam": "Look for on-premises and AWS integration, VPN, Direct Connect, Storage Gateway or Outposts.",
+    "reference": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/types-of-cloud-computing.html",
+    "flow": [
+      "On-premises",
+      "Private connection",
+      "AWS cloud"
+    ]
+  },
+  "operational-excellence": {
+    "how": "Define operational procedures, automate repeatable work, monitor outcomes and learn from incidents.",
+    "example": "A team deploys updates using version-controlled templates, collects metrics and reviews failures afterward.",
+    "pitfall": "This pillar concerns operating and improving workloads; reliability focuses on recovering and performing intended functions.",
+    "exam": "Automation, observability and continuous improvement point to operational excellence.",
+    "reference": "https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html",
+    "flow": [
+      "Plan",
+      "Automate operations",
+      "Monitor",
+      "Improve"
+    ]
+  },
+  "security-pillar": {
+    "how": "Protect workloads using identity controls, data protection, detection and incident response throughout the lifecycle.",
+    "example": "A team grants limited roles, encrypts stored data and investigates suspicious behavior.",
+    "pitfall": "Security is a shared responsibility and cannot be delegated entirely to AWS.",
+    "exam": "Identify least privilege, defense in depth, protection and incident response.",
+    "reference": "https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html",
+    "flow": [
+      "Identify access",
+      "Protect data",
+      "Detect threats",
+      "Respond"
+    ]
+  },
+  "reliability-pillar": {
+    "how": "Design workloads to recover from failures, manage changes and continue delivering the required function.",
+    "example": "A service uses health checks, redundant instances and tested backup recovery.",
+    "pitfall": "Reliability is broader than availability: it includes change management and recovery.",
+    "exam": "Look for resilient design, quota management and recovery testing.",
+    "reference": "https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html",
+    "flow": [
+      "Design for failure",
+      "Monitor health",
+      "Recover",
+      "Test"
+    ]
+  },
+  "performance-efficiency": {
+    "how": "Select resources suited to workload requirements, measure actual performance and adapt when requirements change.",
+    "example": "An analytics team benchmarks instance types against processing time and resource usage.",
+    "pitfall": "Lowest cost does not necessarily satisfy latency or throughput requirements.",
+    "exam": "Choose appropriate resource types, measure performance and use managed capabilities.",
+    "reference": "https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html",
+    "flow": [
+      "Requirements",
+      "Select resources",
+      "Measure performance",
+      "Adjust"
+    ]
+  },
+  "cost-optimization": {
+    "how": "Measure expenditure relative to business value, eliminate waste and choose suitable pricing models.",
+    "example": "A team removes unused volumes and rightsizes oversized servers after reviewing utilization.",
+    "pitfall": "A cheap resource that fails business requirements is not a successful cost optimization.",
+    "exam": "Look for rightsizing, budgets, elastic capacity and efficient purchasing options.",
+    "reference": "https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html",
+    "flow": [
+      "Measure cost",
+      "Find waste",
+      "Rightsize",
+      "Measure again"
+    ]
+  },
+  "sustainability": {
+    "how": "Reduce the environmental impact of a workload by improving resource utilization and avoiding unnecessary processing and storage.",
+    "example": "A team turns off unused test resources and uses more efficient compute for long-running work.",
+    "pitfall": "Sustainability is related to cost efficiency but focuses on environmental impact.",
+    "exam": "Recognize efficient utilization, reducing waste and measuring workload impact.",
+    "reference": "https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html",
+    "flow": [
+      "Measure resource use",
+      "Reduce idle capacity",
+      "Improve efficiency"
+    ]
+  },
+  "aws-cloud-adoption-framework": {
+    "how": "Use six perspectives to identify organizational capabilities and prepare people, processes and technology for cloud adoption.",
+    "example": "A company assesses skills gaps, governance, security, operations, platform and business goals before moving workloads.",
+    "pitfall": "CAF guides transformation; Well-Architected evaluates workload architecture.",
+    "exam": "Know the six perspectives: business, people, governance, platform, security and operations.",
+    "reference": "https://docs.aws.amazon.com/whitepapers/latest/aws-caf-business-perspective/aws-caf-business-perspective.html",
+    "flow": [
+      "Assess readiness",
+      "Align six perspectives",
+      "Mobilize teams",
+      "Transform"
+    ]
+  },
+  "rehost": {
+    "how": "Move an existing application with minimal changes to its architecture or code.",
+    "example": "A company replicates a legacy virtual server and launches it as an EC2 instance.",
+    "pitfall": "Rehosting retains much of the existing operational responsibility; refactoring redesigns the app.",
+    "exam": "Lift and shift points to rehost and can use Application Migration Service.",
+    "reference": "https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migration-guide/migration-strategies.html",
+    "flow": [
+      "On-premises server",
+      "Replicate",
+      "Lift and shift",
+      "EC2 instance"
+    ]
+  },
+  "replatform": {
+    "how": "Move a workload while making limited changes that reduce operational work or improve the platform.",
+    "example": "A team migrates a self-managed relational database to RDS while keeping its application largely unchanged.",
+    "pitfall": "Replatform involves some optimization; rehost involves minimal change and refactor substantial redesign.",
+    "exam": "Look for adopting a managed service without fundamentally redesigning the application.",
+    "reference": "https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migration-guide/migration-strategies.html",
+    "flow": [
+      "Existing workload",
+      "Limited optimization",
+      "Managed platform"
+    ]
+  },
+  "refactor": {
+    "how": "Change an application's architecture to take advantage of cloud-native capabilities.",
+    "example": "A monolithic image service becomes API Gateway, Lambda, S3 and DynamoDB components.",
+    "pitfall": "This usually requires more engineering effort than rehosting or replatforming.",
+    "exam": "Redesign, cloud-native architecture and decoupling suggest refactor.",
+    "reference": "https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migration-guide/migration-strategies.html",
+    "flow": [
+      "Monolith",
+      "Redesign components",
+      "Cloud-native services"
+    ]
+  },
+  "retain": {
+    "how": "Decide to keep a workload where it currently runs when moving it is impractical or unnecessary.",
+    "example": "A factory keeps latency-sensitive equipment software on-site while migrating other systems.",
+    "pitfall": "Retain does not mean turn off the workload; that is retire.",
+    "exam": "Look for a conscious decision to postpone or avoid migration.",
+    "reference": "https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migration-guide/migration-strategies.html",
+    "flow": [
+      "Assess workload",
+      "Constraint",
+      "Keep current environment"
+    ]
+  },
+  "retire": {
+    "how": "Remove an application that no longer provides enough business value and plan safe decommissioning.",
+    "example": "A team archives required records then shuts down a duplicate reporting system.",
+    "pitfall": "Retiring differs from retaining an active application.",
+    "exam": "Unused or redundant software that can be removed indicates retire.",
+    "reference": "https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migration-guide/migration-strategies.html",
+    "flow": [
+      "Inventory workload",
+      "Confirm no need",
+      "Archive required data",
+      "Decommission"
+    ]
+  },
+  "repurchase": {
+    "how": "Replace an existing application with another product, often a hosted SaaS product.",
+    "example": "A company switches from its locally maintained CRM to a subscription CRM.",
+    "pitfall": "Repurchase changes the product; replatform changes the hosting or managed platform.",
+    "exam": "Drop and shop or replacing a product with SaaS suggests repurchase.",
+    "reference": "https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migration-guide/migration-strategies.html",
+    "flow": [
+      "Existing product",
+      "Select replacement",
+      "Migrate data",
+      "Use SaaS"
+    ]
+  },
+  "relocate": {
+    "how": "Move a set of infrastructure workloads to a compatible cloud environment with little change to applications.",
+    "example": "An organization transfers a virtualization environment rather than redesigning each virtual machine separately.",
+    "pitfall": "Relocation concerns moving an infrastructure environment; rehost typically moves individual workloads.",
+    "exam": "Recognize migration of an existing virtualization environment without redesign.",
+    "reference": "https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migration-guide/migration-strategies.html",
+    "flow": [
+      "Existing environment",
+      "Compatible infrastructure",
+      "Relocated workloads"
+    ]
+  },
+  "least-privilege": {
+    "how": "Identify the tasks an identity needs and grant only the actions and resources required, then review and remove unused permissions.",
+    "example": "An EC2 role may read objects from one named S3 bucket but cannot delete them or access unrelated buckets.",
+    "pitfall": "Administrator access is easy to configure but creates unnecessary risk.",
+    "exam": "Select narrowly scoped IAM permissions over broad wildcard or administrative permissions.",
+    "reference": "https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html",
+    "flow": [
+      "Required task",
+      "IAM policy",
+      "Allowed resource"
+    ]
+  },
+  "mfa": {
+    "how": "Combine a sign-in credential with another authentication factor, such as a passkey or supported authentication device.",
+    "example": "An administrator signs in using a password and a hardware security key before reaching the account console.",
+    "pitfall": "MFA verifies identity; an IAM policy determines allowed actions afterward.",
+    "exam": "Recognize additional authentication factors as protection against compromised sign-in credentials.",
+    "reference": "https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html",
+    "flow": [
+      "Identity",
+      "First factor",
+      "Second factor",
+      "Authenticated session"
+    ]
+  },
+  "root-user": {
+    "how": "The account's root identity has exceptional privileges. Secure its credentials and use it only for tasks requiring root access.",
+    "example": "An account owner protects root sign-in with MFA and uses workforce access for daily cloud operations.",
+    "pitfall": "Root is not a normal administrator role and should not be used by applications.",
+    "exam": "Recognize account-level tasks requiring root and best practices for protecting it.",
+    "reference": "https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html",
+    "flow": [
+      "AWS account",
+      "Root credentials",
+      "MFA",
+      "Account-level task"
+    ]
+  },
+  "iam-user": {
+    "how": "An IAM user is a persistent identity in an AWS account. Its access depends on assigned permissions and credentials.",
+    "example": "A specialized integration that cannot use federation may require an IAM user with tightly scoped credentials.",
+    "pitfall": "For workforce access and workloads, prefer federation and temporary role credentials where possible.",
+    "exam": "Distinguish persistent user identities from groups and assumed roles.",
+    "reference": "https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html",
+    "flow": [
+      "IAM user",
+      "Credentials",
+      "Policy",
+      "AWS resource"
+    ]
+  },
+  "iam-group": {
+    "how": "A group organizes IAM users so common permission policies can be assigned collectively.",
+    "example": "A group for auditors provides read-only permissions to its member IAM users.",
+    "pitfall": "Groups are collections of IAM users, not roles or principals that an application assumes.",
+    "exam": "Shared permissions for multiple IAM users indicate an IAM group.",
+    "reference": "https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html",
+    "flow": [
+      "IAM users",
+      "IAM group",
+      "Shared policy",
+      "AWS resources"
+    ]
+  },
+  "iam-role": {
+    "how": "A trusted principal assumes a role to receive temporary credentials and permissions defined by policies.",
+    "example": "An EC2 application assumes its instance role and reads S3 without embedding permanent access keys.",
+    "pitfall": "A role separates trust (who may assume it) from permissions (what it may do).",
+    "exam": "Temporary credentials, cross-account access and workloads strongly indicate a role.",
+    "reference": "https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html",
+    "flow": [
+      "Trusted principal",
+      "Assume role",
+      "Temporary credentials",
+      "AWS resource"
+    ]
+  },
+  "iam-policy": {
+    "how": "AWS evaluates applicable policy statements for requested actions and resources, including conditions and explicit denies.",
+    "example": "A policy permits s3:GetObject on a specific bucket prefix while omitting permission to delete objects.",
+    "pitfall": "An applicable explicit deny overrides an allow; absence of an allow normally denies a request.",
+    "exam": "Identify JSON permissions, action, resource, effect and the difference between trust and access.",
+    "reference": "https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html",
+    "flow": [
+      "Principal",
+      "Request",
+      "Policy evaluation",
+      "Allow or deny"
+    ]
+  },
+  "encryption-at-rest": {
+    "how": "Encrypt persisted data using keys managed according to the chosen service and security requirements.",
+    "example": "A database stores its data on encrypted volumes protected using an AWS KMS key.",
+    "pitfall": "Encryption at rest does not encrypt data while it is traveling over a network.",
+    "exam": "Stored objects, disks, databases and snapshots point to encryption at rest.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Application data",
+      "Encryption key",
+      "Encrypted storage"
+    ]
+  },
+  "encryption-in-transit": {
+    "how": "Use a protected communication protocol such as TLS to encrypt data as it travels between endpoints.",
+    "example": "A browser connects to an HTTPS application using TLS and a managed certificate.",
+    "pitfall": "TLS protects traffic in transit; it does not replace encryption of stored data.",
+    "exam": "HTTPS, TLS, secure network connections and encrypted transfers indicate in-transit protection.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Client",
+      "TLS connection",
+      "Server"
+    ]
+  },
+  "governance": {
+    "how": "Establish policies, guardrails and processes for managing accounts and cloud resources consistently.",
+    "example": "An organization uses account controls and approved deployment patterns across multiple teams.",
+    "pitfall": "Governance establishes organizational rules; compliance assesses obligations and evidence.",
+    "exam": "Look for standardized controls, Organizations, Control Tower and service control policies.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Organization",
+      "Define controls",
+      "Apply guardrails",
+      "Review"
+    ]
+  },
+  "compliance": {
+    "how": "Identify applicable requirements, implement controls and collect evidence showing how responsibilities are met.",
+    "example": "An auditor reviews AWS reports from Artifact and customer configuration evidence from supported tools.",
+    "pitfall": "An AWS compliance report does not automatically make a customer's workload compliant.",
+    "exam": "Distinguish AWS compliance documents from customer audit evidence and configuration controls.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Requirements",
+      "Implement controls",
+      "Collect evidence",
+      "Audit"
+    ]
+  },
+  "region": {
+    "how": "Choose a geographic AWS location based on latency, data requirements, service availability and other business needs. A Region contains multiple AZs.",
+    "example": "A European company chooses a Region near its users and deploys across multiple AZs inside it.",
+    "pitfall": "An Availability Zone is a failure domain within a Region; edge locations serve a different purpose.",
+    "exam": "Geography, data residency and regional service availability point to Region.",
+    "reference": "https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html",
+    "flow": [
+      "Geography",
+      "AWS Region",
+      "Availability Zones"
+    ]
+  },
+  "availability-zone": {
+    "how": "An AZ consists of one or more physically separate data centers with independent infrastructure in a Region. Deploy redundant resources across AZs.",
+    "example": "A web application has instances in two AZs connected by a load balancer.",
+    "pitfall": "An AZ is not a Region and Multi-AZ alone does not provide recovery from every regional disaster.",
+    "exam": "Deploying across AZs provides isolation from localized failures.",
+    "reference": "https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html",
+    "flow": [
+      "AWS Region",
+      "Availability Zone A",
+      "Availability Zone B"
+    ]
+  },
+  "edge-location": {
+    "how": "A point of presence closer to users helps services such as CloudFront deliver content efficiently.",
+    "example": "A viewer requests an image and receives a cached copy from a nearby CloudFront location.",
+    "pitfall": "Edge locations are not general-purpose compute Regions or AZs.",
+    "exam": "Low latency content delivery close to viewers points to CloudFront edge locations.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Viewer",
+      "Edge location",
+      "Regional origin"
+    ]
+  },
+  "infrastructure-as-code": {
+    "how": "Describe infrastructure declaratively in files, review changes and deploy through a tool such as CloudFormation.",
+    "example": "A team uses the same template to create separate test and production environments.",
+    "pitfall": "IaC manages infrastructure definitions; it does not automatically design a secure architecture.",
+    "exam": "Look for version-controlled, repeatable provisioning and CloudFormation.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Template",
+      "CloudFormation",
+      "Provision resources",
+      "Repeatable environment"
+    ]
+  },
+  "serverless": {
+    "how": "Deploy application logic or use managed services without procuring or managing underlying servers. The provider manages capacity according to service behavior.",
+    "example": "An uploaded image triggers a Lambda function which writes a thumbnail to S3.",
+    "pitfall": "Serverless still requires permissions, monitoring, data protection and suitable application design.",
+    "exam": "Event-driven compute and minimal server administration point to Lambda; managed containers can use Fargate.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Event",
+      "Managed compute",
+      "Application logic",
+      "Result"
+    ]
+  },
+  "containers": {
+    "how": "Package application code and dependencies into an image that runs consistently on compatible container runtimes.",
+    "example": "A team stores a Docker image in ECR and runs tasks with ECS on Fargate.",
+    "pitfall": "An image is a package, while a running container is an instance of it. ECS and EKS orchestrate containers.",
+    "exam": "ECR stores images, ECS or EKS orchestrates, Fargate provides managed compute.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Application code",
+      "Container image",
+      "Registry",
+      "Running container"
+    ]
+  },
+  "pay-as-you-go": {
+    "how": "Service meters track usage such as requests, storage, duration or transfer and apply the relevant pricing model.",
+    "example": "A temporary workload pays eligible usage charges while running and releases resources afterward.",
+    "pitfall": "Stopping an instance may leave separately billable storage or other resources.",
+    "exam": "Recognize consumption-based pricing and the need to monitor remaining resources.",
+    "reference": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/what-is-cloud-computing.html",
+    "flow": [
+      "Provision service",
+      "Meter consumption",
+      "Calculate charges"
+    ]
+  },
+  "on-demand-instances": {
+    "how": "Launch EC2 instances with no long-term usage commitment, paying applicable usage rates.",
+    "example": "A team runs a short workload whose resource requirements are unpredictable.",
+    "pitfall": "On-Demand usually lacks the price benefits of eligible commitments and is different from Spot interruptions.",
+    "exam": "Unpredictable workloads without long commitments indicate On-Demand.",
+    "reference": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/instance-purchasing-options.html",
+    "flow": [
+      "Request compute",
+      "On-Demand instance",
+      "Usage charges"
+    ]
+  },
+  "reserved-instances": {
+    "how": "Make an eligible EC2 reservation commitment for pricing benefits over a term. Certain reservation types can also provide capacity benefits.",
+    "example": "A business with stable EC2 usage applies a matching Reserved Instance discount.",
+    "pitfall": "A Reserved Instance is primarily a billing benefit; a Savings Plan commits to eligible spend rather than matching the same reservation rules.",
+    "exam": "Steady matching EC2 use and term-based discounts point to Reserved Instances.",
+    "reference": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/instance-purchasing-options.html",
+    "flow": [
+      "Stable usage",
+      "Reservation commitment",
+      "Eligible discount"
+    ]
+  },
+  "savings-plans": {
+    "how": "Commit to a specified amount of eligible compute usage per hour over a term in return for reduced rates on covered usage.",
+    "example": "A team with predictable compute spend uses a suitable Savings Plan across supported workloads.",
+    "pitfall": "Savings Plans are spending commitments and do not themselves reserve capacity.",
+    "exam": "Look for an hourly spend commitment and eligible compute flexibility.",
+    "reference": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/instance-purchasing-options.html",
+    "flow": [
+      "Expected hourly spend",
+      "Commitment",
+      "Eligible usage",
+      "Discount"
+    ]
+  },
+  "spot-instances": {
+    "how": "Use spare EC2 capacity at a variable discounted price. AWS can interrupt the instance when capacity is needed.",
+    "example": "A batch job checkpoints progress and resumes on other workers after interruptions.",
+    "pitfall": "Spot is unsuitable for workloads that cannot tolerate interruptions without resilient design.",
+    "exam": "Flexible, interruptible, fault-tolerant batch workloads indicate Spot.",
+    "reference": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/instance-purchasing-options.html",
+    "flow": [
+      "Spare capacity",
+      "Spot worker",
+      "Checkpoint",
+      "Resume if interrupted"
+    ]
+  },
+  "dedicated-hosts": {
+    "how": "Allocate a physical EC2 host dedicated to one customer, with host-level visibility and placement options.",
+    "example": "A company uses eligible server-bound software licenses that require physical host visibility.",
+    "pitfall": "A Dedicated Host differs from a Dedicated Instance; review licensing terms before choosing either.",
+    "exam": "Physical server allocation and host-bound licensing point to Dedicated Hosts.",
+    "reference": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/instance-purchasing-options.html",
+    "flow": [
+      "License requirement",
+      "Dedicated physical host",
+      "EC2 instances"
+    ]
+  },
+  "aws-free-tier": {
+    "how": "AWS offers account- and service-specific free benefits or credits subject to the applicable program and eligibility rules.",
+    "example": "A learner checks account offers and tracks usage before creating practice resources.",
+    "pitfall": "Free offers are limited and change; creating resources may still incur charges.",
+    "exam": "Understand eligibility, usage limits and cost monitoring; verify current terms in AWS billing.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Check eligibility",
+      "Provision resource",
+      "Monitor usage"
+    ]
+  },
+  "consolidated-billing": {
+    "how": "AWS Organizations combines eligible member-account charges into an organizational bill while retaining account-level cost visibility.",
+    "example": "A company pays one bill for its development, finance and production accounts.",
+    "pitfall": "Consolidated billing does not merge resources or automatically grant cross-account permissions.",
+    "exam": "Combined billing and eligible discount sharing point to Organizations.",
+    "reference": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "flow": [
+      "Member accounts",
+      "Management account",
+      "Consolidated bill"
+    ]
+  },
+  "rightsizing": {
+    "how": "Review utilization and performance requirements, then select resource capacity appropriate for the workload.",
+    "example": "A consistently underutilized EC2 instance is moved to a smaller appropriate size after testing.",
+    "pitfall": "Rightsizing must preserve workload requirements; removing capacity blindly can create performance problems.",
+    "exam": "Recognize utilization-based instance size recommendations and removing waste.",
+    "reference": "https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html",
+    "flow": [
+      "Measure utilization",
+      "Choose size",
+      "Validate performance"
+    ]
+  },
+  "aws-elastic-beanstalk": {
+    "how": "Upload application code and select a supported platform. Beanstalk provisions and manages an environment using resources such as EC2 and load balancers.",
+    "example": "A small team publishes a Java web application with environment health monitoring and managed platform updates.",
+    "pitfall": "You still own the application, configuration and security decisions, and pay for underlying resources.",
+    "exam": "Choose Beanstalk when developers want to deploy an application without manually coordinating the infrastructure.",
+    "reference": "https://docs.aws.amazon.com/elasticbeanstalk/"
+  },
+  "amazon-ecs": {
+    "how": "Define a task with container images, resource requirements and networking. ECS schedules tasks on configured EC2 or Fargate capacity.",
+    "example": "An online store runs separate cart and payment containers and keeps a desired number of service tasks running.",
+    "pitfall": "ECS orchestrates containers; ECR stores images and Fargate supplies managed compute capacity.",
+    "exam": "AWS-native container orchestration without requiring Kubernetes points to ECS.",
+    "reference": "https://docs.aws.amazon.com/ecs/"
+  },
+  "amazon-eks": {
+    "how": "Create a managed Kubernetes cluster and deploy applications using Kubernetes resources, with appropriate worker compute capacity.",
+    "example": "A team migrating existing Kubernetes manifests runs its services on an EKS cluster.",
+    "pitfall": "EKS manages the Kubernetes control plane; cluster workloads and configurations remain customer responsibilities.",
+    "exam": "A requirement for Kubernetes compatibility points to EKS instead of ECS.",
+    "reference": "https://docs.aws.amazon.com/eks/"
+  },
+  "aws-fargate": {
+    "how": "Specify CPU and memory for a container task or supported pod. AWS provisions the underlying compute and runs the container.",
+    "example": "An ECS service processes incoming jobs without a team managing EC2 worker hosts.",
+    "pitfall": "Fargate is a compute option for containers, not a container registry or orchestration platform.",
+    "exam": "Containers without provisioning or patching worker servers indicate Fargate.",
+    "reference": "https://docs.aws.amazon.com/fargate/"
+  },
+  "amazon-lightsail": {
+    "how": "Select a preconfigured instance or supported bundled resource through a simplified interface.",
+    "example": "An independent business launches a small WordPress site with a known resource bundle.",
+    "pitfall": "Lightsail offers simplified choices; more complex infrastructure requirements may warrant EC2 and other services.",
+    "exam": "Look for straightforward small sites, predictable bundles and simplified deployment.",
+    "reference": "https://docs.aws.amazon.com/lightsail/"
+  },
+  "aws-batch": {
+    "how": "Submit jobs to queues and configure compute environments. Batch schedules jobs when resources are available and manages job dependencies as configured.",
+    "example": "A research organization submits thousands of independent simulation jobs to run overnight.",
+    "pitfall": "Batch is designed for queued compute jobs, not general HTTP request routing.",
+    "exam": "Scheduled or queued large-scale processing jobs point to AWS Batch.",
+    "reference": "https://docs.aws.amazon.com/batch/"
+  },
+  "ec2-auto-scaling": {
+    "how": "Configure an Auto Scaling group with launch settings, capacity bounds and scaling policies. The group launches or terminates instances to maintain desired capacity.",
+    "example": "A store's group increases from two to five instances when demand rises and scales back afterward.",
+    "pitfall": "Auto Scaling changes instance capacity; Elastic Load Balancing distributes requests among healthy targets.",
+    "exam": "Look for automatically replacing unhealthy instances and adjusting EC2 instance count.",
+    "reference": "https://docs.aws.amazon.com/autoscaling/"
+  },
+  "elastic-load-balancing": {
+    "how": "Create a load balancer and register compatible targets. Health checks determine which targets can receive requests.",
+    "example": "A public application distributes user requests to healthy EC2 instances across AZs.",
+    "pitfall": "A load balancer routes requests; an Auto Scaling group controls instance quantity.",
+    "exam": "Incoming traffic distribution and target health checks indicate ELB.",
+    "reference": "https://docs.aws.amazon.com/elasticloadbalancing/"
+  },
+  "s3-storage-classes": {
+    "how": "Select an object storage class appropriate to access frequency, resilience requirements and expected retrieval. Lifecycle rules can transition eligible objects.",
+    "example": "A company keeps recent invoices in frequently accessed storage and moves older archives to an appropriate Glacier class.",
+    "pitfall": "Lower storage charges may come with retrieval costs, minimum durations or slower access. One Zone classes have different resilience.",
+    "exam": "Compare frequently accessed, infrequent, unknown access and long-term archival objects rather than comparing disk types.",
+    "reference": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/glacier-storage-classes.html"
+  },
+  "amazon-fsx": {
+    "how": "Choose a managed file system type appropriate to your workload, such as Windows File Server or Lustre, then connect compatible clients.",
+    "example": "A Windows application accesses a shared SMB file system managed through FSx for Windows File Server.",
+    "pitfall": "FSx covers specialized file systems; S3 is object storage and EBS provides block storage.",
+    "exam": "Windows SMB or high-performance specialized file workloads point to an appropriate FSx option.",
+    "reference": "https://docs.aws.amazon.com/fsx/"
+  },
+  "aws-storage-gateway": {
+    "how": "Deploy a gateway in a supported environment and configure its interface to link existing storage applications with AWS storage.",
+    "example": "A local backup application writes to a gateway connected to cloud-backed storage.",
+    "pitfall": "Storage Gateway provides hybrid storage integration; DataSync is oriented around transferring data between storage locations.",
+    "exam": "Recognize hybrid storage interfaces and keeping an existing local workflow connected to AWS.",
+    "reference": "https://docs.aws.amazon.com/storagegateway/"
+  },
+  "aws-backup": {
+    "how": "Create backup plans with schedules, retention and resource assignments. Backup vaults hold recovery points for supported resources.",
+    "example": "A company applies common backup policies to supported databases and storage across accounts.",
+    "pitfall": "A backup schedule is not the same as a live failover setup; recovery must be tested.",
+    "exam": "Centralized backup policy and retention for supported AWS resources indicate AWS Backup.",
+    "reference": "https://docs.aws.amazon.com/aws-backup/"
+  },
+  "amazon-aurora": {
+    "how": "Use a managed Aurora database cluster with MySQL- or PostgreSQL-compatible interfaces, and connect applications to its endpoints.",
+    "example": "A transactional application migrates to a compatible relational engine with managed distributed storage.",
+    "pitfall": "Aurora is relational; DynamoDB is key-value/document NoSQL and Redshift targets analytics.",
+    "exam": "Recognize managed relational databases and Aurora's MySQL/PostgreSQL compatibility.",
+    "reference": "https://docs.aws.amazon.com/rds/"
+  },
+  "amazon-redshift": {
+    "how": "Load or access analytical datasets in a managed warehouse and run SQL aggregations over them.",
+    "example": "Executives analyze years of order history by product, region and season using a warehouse.",
+    "pitfall": "Transactional row updates in a typical application fit an operational database; warehouse analytics is a different workload.",
+    "exam": "Large-scale analytical SQL, data warehousing and reporting point to Redshift.",
+    "reference": "https://docs.aws.amazon.com/redshift/"
+  },
+  "amazon-elasticache": {
+    "how": "Applications store frequently accessed data in a managed in-memory cache and fetch from the primary source on a miss.",
+    "example": "A product page reads frequently requested product metadata from cache rather than querying its database each time.",
+    "pitfall": "A cache can improve latency and reduce load but requires a strategy for freshness, durability and misses.",
+    "exam": "Repeated reads, low-latency cached responses and reducing database load suggest ElastiCache.",
+    "reference": "https://docs.aws.amazon.com/elasticache/"
+  },
+  "amazon-documentdb": {
+    "how": "Store and query documents through supported MongoDB-compatible APIs and operate the managed database cluster.",
+    "example": "A team stores product catalog documents using an application built around MongoDB-style queries.",
+    "pitfall": "MongoDB compatibility does not mean every feature or version is identical. DynamoDB uses a different access model.",
+    "exam": "Look for a managed document database with MongoDB-compatible APIs.",
+    "reference": "https://docs.aws.amazon.com/documentdb/"
+  },
+  "amazon-neptune": {
+    "how": "Store entities and relationships in a graph database and query how they are connected.",
+    "example": "A fraud team explores links among accounts, devices and transactions to uncover suspicious relationships.",
+    "pitfall": "Graph traversal is different from analytical warehousing or simple key-value lookups.",
+    "exam": "Connected data, relationship analysis and graph queries point to Neptune.",
+    "reference": "https://docs.aws.amazon.com/neptune/"
+  },
+  "amazon-route-53": {
+    "how": "Configure DNS records and optional routing policies for domains. DNS queries resolve to appropriate endpoints.",
+    "example": "An application domain resolves to an endpoint selected according to its configured routing rules.",
+    "pitfall": "DNS resolution does not cache website content or replace a load balancer.",
+    "exam": "Domain names, DNS, DNS failover and DNS routing policies indicate Route 53.",
+    "reference": "https://docs.aws.amazon.com/route53/"
+  },
+  "aws-direct-connect": {
+    "how": "Establish a dedicated network connection through an AWS Direct Connect location, then configure the required virtual interfaces and routing.",
+    "example": "An enterprise needs consistent private connectivity between its office network and AWS for frequent transfers.",
+    "pitfall": "A dedicated connection does not automatically encrypt all traffic and may need redundant connectivity.",
+    "exam": "Dedicated network connection, compared with encrypted internet-based VPN, points to Direct Connect.",
+    "reference": "https://docs.aws.amazon.com/directconnect/"
+  },
+  "aws-site-to-site-vpn": {
+    "how": "Configure VPN endpoints and routing to establish encrypted IPsec tunnels between an external network and AWS.",
+    "example": "A branch office connects its local network to a VPC over the internet.",
+    "pitfall": "VPN connectivity depends on the network path and configured tunnels; Direct Connect provides dedicated connectivity.",
+    "exam": "Encrypted site-to-site connectivity over an existing internet path points to VPN.",
+    "reference": "https://docs.aws.amazon.com/vpn/"
+  },
+  "amazon-api-gateway": {
+    "how": "Define an API, configure routes, authorization and integrations, and invoke backend services from client requests.",
+    "example": "A mobile app submits orders through an HTTPS API that invokes Lambda.",
+    "pitfall": "API Gateway provides the API interface; Lambda or another integration executes backend logic.",
+    "exam": "Managed REST or HTTP API endpoints and integrations point to API Gateway.",
+    "reference": "https://docs.aws.amazon.com/apigateway/"
+  },
+  "aws-transit-gateway": {
+    "how": "Attach VPCs and supported network connections to a central transit gateway and configure route tables.",
+    "example": "A company connects dozens of VPCs and an office network using a shared routing hub.",
+    "pitfall": "VPC peering provides point-to-point links; Transit Gateway centralizes routing across attachments.",
+    "exam": "A network hub for many VPCs and on-premises networks suggests Transit Gateway.",
+    "reference": "https://docs.aws.amazon.com/vpc/"
+  },
+  "aws-global-accelerator": {
+    "how": "Use static IP addresses to accept supported traffic at the AWS global network edge and route it to healthy configured endpoints.",
+    "example": "A global game service improves network routing to regional endpoints while keeping stable entry IPs.",
+    "pitfall": "Global Accelerator handles network traffic acceleration; CloudFront caches and delivers eligible content.",
+    "exam": "Static anycast entry IPs and TCP/UDP network acceleration point to Global Accelerator.",
+    "reference": "https://docs.aws.amazon.com/globalaccelerator/"
+  },
+  "internet-gateway": {
+    "how": "Attach an internet gateway to a VPC and configure appropriate public routes and security rules.",
+    "example": "A web server with public addressing uses a route to the internet gateway to serve clients.",
+    "pitfall": "A public subnet route alone does not grant internet reachability without addressing and security configuration.",
+    "exam": "Direct public internet routing for a VPC points to an internet gateway.",
+    "reference": "https://docs.aws.amazon.com/vpc/"
+  },
+  "nat-gateway": {
+    "how": "Place a public NAT gateway in a public subnet and route private IPv4 subnet outbound traffic through it to an internet gateway.",
+    "example": "Private EC2 instances download package updates while avoiding direct unsolicited inbound internet connections.",
+    "pitfall": "A NAT gateway does not make private instances directly reachable from the internet.",
+    "exam": "Outbound internet access for private IPv4 workloads points to NAT Gateway.",
+    "reference": "https://docs.aws.amazon.com/vpc/"
+  },
+  "security-groups": {
+    "how": "Attach stateful allow rules to supported resource network interfaces. Return traffic for permitted connections is automatically allowed.",
+    "example": "A web security group allows HTTPS from clients, while a database security group allows traffic from the application group.",
+    "pitfall": "Security groups support allow rules; network ACLs support allow and deny rules and are stateless.",
+    "exam": "Resource-level stateful traffic filtering indicates security groups.",
+    "reference": "https://docs.aws.amazon.com/vpc/"
+  },
+  "network-acls": {
+    "how": "Associate a network ACL with a subnet. Ordered rules evaluate inbound and outbound traffic separately.",
+    "example": "A team adds a subnet-level deny rule for a disallowed source range and configures required return traffic.",
+    "pitfall": "ACLs are stateless, so return traffic needs suitable rules; security groups are stateful.",
+    "exam": "Subnet-level stateless allow and deny filtering indicates network ACLs.",
+    "reference": "https://docs.aws.amazon.com/vpc/"
+  },
+  "aws-iam-identity-center": {
+    "how": "Connect or configure a workforce identity source, assign permission sets and provide users access to AWS accounts and supported applications.",
+    "example": "Employees sign in through an organizational identity portal and select the account and role assigned to them.",
+    "pitfall": "IAM Identity Center handles workforce access; Cognito commonly handles app end-user identity.",
+    "exam": "Central employee sign-in across accounts points to IAM Identity Center.",
+    "reference": "https://docs.aws.amazon.com/singlesignon/"
+  },
+  "aws-kms": {
+    "how": "Create or select a KMS key, configure permissions and use supported encryption operations or service integrations.",
+    "example": "An application encrypts data through an S3 or database integration with an appropriate KMS key.",
+    "pitfall": "KMS manages cryptographic keys; Secrets Manager stores values such as passwords and can rotate them.",
+    "exam": "Encryption keys, key access policies and envelope encryption point to KMS.",
+    "reference": "https://docs.aws.amazon.com/kms/"
+  },
+  "aws-secrets-manager": {
+    "how": "Store a secret value, grant applications permission to retrieve it and configure rotation when supported.",
+    "example": "A database application retrieves its credentials securely and uses configured automatic rotation.",
+    "pitfall": "Secrets Manager stores credentials; KMS manages cryptographic keys used to protect data.",
+    "exam": "Secret storage, retrieval and password rotation point to Secrets Manager.",
+    "reference": "https://docs.aws.amazon.com/secretsmanager/"
+  },
+  "aws-shield": {
+    "how": "Use AWS DDoS protection for supported public resources. Additional protection capabilities depend on the selected offering.",
+    "example": "A public application needs protection against distributed traffic floods.",
+    "pitfall": "Shield primarily addresses DDoS; WAF evaluates application-layer HTTP request rules.",
+    "exam": "Distributed denial-of-service protection indicates Shield.",
+    "reference": "https://docs.aws.amazon.com/waf/"
+  },
+  "aws-waf": {
+    "how": "Associate a web ACL with a supported web resource and configure rules to allow, block or otherwise handle matching HTTP requests.",
+    "example": "An application blocks common malicious HTTP request patterns before they reach its backend.",
+    "pitfall": "WAF inspects supported web requests; security groups filter resource network traffic.",
+    "exam": "SQL injection patterns, cross-site scripting patterns and HTTP filtering point to WAF.",
+    "reference": "https://docs.aws.amazon.com/waf/"
+  },
+  "aws-security-hub": {
+    "how": "Consolidate supported security findings and posture information, helping teams identify and prioritize issues across accounts.",
+    "example": "A security team reviews findings from Inspector, GuardDuty and other integrations in a centralized view.",
+    "pitfall": "Security Hub does not replace the specialized detection services that generate many findings.",
+    "exam": "Centralized security findings and security posture management indicate Security Hub.",
+    "reference": "https://docs.aws.amazon.com/securityhub/"
+  },
+  "aws-artifact": {
+    "how": "Use Artifact to obtain available AWS compliance reports and review agreements relevant to the organization.",
+    "example": "An auditor downloads an available independent AWS compliance report when assessing a workload.",
+    "pitfall": "AWS reports cover AWS responsibilities; the customer still needs evidence for its own controls.",
+    "exam": "Access to AWS compliance documents and agreements points to Artifact.",
+    "reference": "https://docs.aws.amazon.com/artifact/"
+  },
+  "amazon-cognito": {
+    "how": "Configure application user identities and authentication through user pools, with identity pools available for temporary AWS credentials where appropriate.",
+    "example": "A customer-facing mobile app offers user registration, sign-in and token-based authentication.",
+    "pitfall": "Workforce account access is a different use case typically addressed by IAM Identity Center.",
+    "exam": "Customer application sign-up, sign-in and identity federation point to Cognito.",
+    "reference": "https://docs.aws.amazon.com/cognito/"
+  },
+  "aws-certificate-manager": {
+    "how": "Request or import supported certificates, validate domain ownership when required, and associate certificates with compatible AWS resources.",
+    "example": "A team attaches a managed public TLS certificate to an Application Load Balancer for HTTPS.",
+    "pitfall": "A certificate helps establish authenticated encrypted connections; it does not define IAM access permissions.",
+    "exam": "Provisioning and managing TLS certificates points to ACM.",
+    "reference": "https://docs.aws.amazon.com/acm/"
+  },
+  "aws-audit-manager": {
+    "how": "Create an assessment based on a framework and collect supported evidence for audit preparation.",
+    "example": "A compliance team organizes evidence about AWS resource configurations for a planned assessment.",
+    "pitfall": "Audit Manager helps collect evidence; AWS Artifact provides AWS's available compliance reports.",
+    "exam": "Customer audit evidence collection and assessment preparation indicate Audit Manager.",
+    "reference": "https://docs.aws.amazon.com/audit-manager/"
+  },
+  "aws-trusted-advisor": {
+    "how": "Review available recommendation checks across areas such as cost, security, performance, resilience and quotas, depending on applicable access.",
+    "example": "A team identifies optimization opportunities and reviews the recommended next actions.",
+    "pitfall": "Trusted Advisor recommends improvements; it does not automatically fix all resources or replace monitoring.",
+    "exam": "Broad best-practice recommendations and optimization checks indicate Trusted Advisor.",
+    "reference": "https://docs.aws.amazon.com/trustedadvisor/"
+  },
+  "aws-organizations": {
+    "how": "Create or invite accounts, organize them into organizational units and establish centralized billing and organization policies.",
+    "example": "A company groups accounts by business unit and applies policy guardrails.",
+    "pitfall": "Service control policies define available permission boundaries for member accounts; they do not grant permissions themselves.",
+    "exam": "Multi-account management, consolidated billing and SCPs point to Organizations.",
+    "reference": "https://docs.aws.amazon.com/organizations/"
+  },
+  "aws-control-tower": {
+    "how": "Set up a governed multi-account landing zone using AWS Organizations and other services, then apply available controls.",
+    "example": "A company establishes a standardized process for vending new workload accounts.",
+    "pitfall": "Organizations provides the underlying account structure; Control Tower helps establish and govern a landing zone.",
+    "exam": "Standardized multi-account setup and governance controls indicate Control Tower.",
+    "reference": "https://docs.aws.amazon.com/controltower/"
+  },
+  "aws-cloudformation": {
+    "how": "Write templates describing AWS resources, then create or update stacks from those templates.",
+    "example": "A developer deploys consistent VPCs and application infrastructure in test and production accounts.",
+    "pitfall": "A template defines infrastructure; CloudFormation is not a continuous source-code build service.",
+    "exam": "Declarative infrastructure as code, templates and stacks point to CloudFormation.",
+    "reference": "https://docs.aws.amazon.com/cloudformation/"
+  },
+  "aws-systems-manager": {
+    "how": "Use capabilities such as Session Manager, run commands, inventory and patch management for configured supported nodes.",
+    "example": "An operations team patches a fleet of managed EC2 instances centrally.",
+    "pitfall": "Systems Manager needs relevant configuration and permissions; CloudWatch primarily observes metrics and logs.",
+    "exam": "Fleet operations, patching and managed node access suggest Systems Manager.",
+    "reference": "https://docs.aws.amazon.com/systems-manager/"
+  },
+  "aws-health-dashboard": {
+    "how": "Review AWS service events and account-specific events when available, including resource impacts and planned maintenance.",
+    "example": "A team receives notice of maintenance that may affect a resource and plans a response.",
+    "pitfall": "CloudWatch monitors application and resource metrics; Health reports relevant AWS events.",
+    "exam": "AWS service disruptions or scheduled maintenance notifications point to AWS Health Dashboard.",
+    "reference": "https://docs.aws.amazon.com/health/"
+  },
+  "aws-service-catalog": {
+    "how": "Administrators define approved infrastructure products and grant portfolios to users who need them.",
+    "example": "A developer launches an approved database configuration from a company catalog.",
+    "pitfall": "Service Catalog distributes approved products; CloudFormation can define the infrastructure behind those products.",
+    "exam": "Standardized approved self-service deployments indicate Service Catalog.",
+    "reference": "https://docs.aws.amazon.com/servicecatalog/"
+  },
+  "aws-step-functions": {
+    "how": "Define a state machine that coordinates tasks with choices, parallel execution, retries and error handling as applicable.",
+    "example": "A document pipeline invokes extraction, validates results and stores the processed document in a sequence.",
+    "pitfall": "Step Functions orchestrates a workflow; Lambda executes individual functions.",
+    "exam": "Multi-step serverless workflows with branching and retries point to Step Functions.",
+    "reference": "https://docs.aws.amazon.com/step-functions/"
+  },
+  "amazon-athena": {
+    "how": "Point Athena at data stored in S3, define or discover its schema and submit SQL queries.",
+    "example": "A team queries a month of access logs in S3 without loading them into a dedicated warehouse.",
+    "pitfall": "Athena directly queries supported data sources; Redshift provides an analytical warehouse.",
+    "exam": "Ad hoc SQL over S3 and minimal server administration point to Athena.",
+    "reference": "https://docs.aws.amazon.com/athena/"
+  },
+  "aws-glue": {
+    "how": "Discover dataset schemas in a catalog and run managed data integration or transformation jobs.",
+    "example": "A team cleans raw logs, converts them to a columnar format and catalogs them for analytics.",
+    "pitfall": "Glue prepares and catalogs data; Athena executes SQL queries over the prepared data.",
+    "exam": "ETL, data catalog and managed data integration indicate Glue.",
+    "reference": "https://docs.aws.amazon.com/glue/"
+  },
+  "amazon-kinesis": {
+    "how": "Collect continuous records through supported streaming services so consuming applications can process them as they arrive.",
+    "example": "A retail app streams click events and computes near-real-time trends.",
+    "pitfall": "Kinesis streaming differs from an SQS work queue and batch processing over stored datasets.",
+    "exam": "Real-time streams, telemetry ingestion and continuously arriving records point to Kinesis.",
+    "reference": "https://docs.aws.amazon.com/streams/"
+  },
+  "amazon-quicksight": {
+    "how": "Connect supported datasets, prepare visual analyses and share dashboards with authorized business users.",
+    "example": "An executive explores regional sales trends through an interactive dashboard built from a data source.",
+    "pitfall": "Business intelligence presentation differs from the underlying storage, ETL or query engine.",
+    "exam": "Visual analytics dashboards and business reporting point to the BI capabilities associated with QuickSight, now referenced by AWS as Amazon Quick.",
+    "reference": "https://docs.aws.amazon.com/quicksight/"
+  },
+  "amazon-emr": {
+    "how": "Run supported distributed data-processing frameworks such as Spark using appropriate EMR deployment options.",
+    "example": "A data team executes Spark transformations on a large historical dataset.",
+    "pitfall": "EMR is useful when distributed framework capabilities matter; Athena is simpler for interactive SQL over S3.",
+    "exam": "Big data processing with Spark or Hadoop-family frameworks points to EMR.",
+    "reference": "https://docs.aws.amazon.com/emr/"
+  },
+  "amazon-sagemaker-ai": {
+    "how": "Use managed machine-learning capabilities to prepare data, train models and deploy or operate inference workloads.",
+    "example": "A company trains a custom model to predict demand from historical sales data.",
+    "pitfall": "Bedrock provides access to foundation models; SageMaker AI offers broader custom ML development workflows.",
+    "exam": "Custom model training, deployment and ML lifecycle work point to SageMaker AI.",
+    "reference": "https://docs.aws.amazon.com/sagemaker/"
+  },
+  "amazon-bedrock": {
+    "how": "Choose a supported foundation model and invoke it through managed APIs, optionally adding application-specific capabilities.",
+    "example": "A support application uses a foundation model to summarize customer conversations.",
+    "pitfall": "Foundation-model applications differ from training a model from scratch; guardrails and data governance still matter.",
+    "exam": "Managed foundation model access and generative AI applications point to Bedrock.",
+    "reference": "https://docs.aws.amazon.com/bedrock/"
+  },
+  "amazon-rekognition": {
+    "how": "Submit supported images or videos to analysis APIs and consume results such as detected labels.",
+    "example": "A media application labels objects in uploaded photographs to help users search them.",
+    "pitfall": "Rekognition analyzes visual media; Textract extracts document text and structure.",
+    "exam": "Image and video analysis and object recognition point to Rekognition.",
+    "reference": "https://docs.aws.amazon.com/rekognition/"
+  },
+  "amazon-comprehend": {
+    "how": "Submit text for supported natural-language analysis such as sentiment and entity detection.",
+    "example": "A company analyzes written customer feedback to identify sentiment and recurring entities.",
+    "pitfall": "Comprehend analyzes meaning in existing text; Transcribe produces text from speech.",
+    "exam": "Sentiment analysis, entity detection and natural-language processing point to Comprehend.",
+    "reference": "https://docs.aws.amazon.com/comprehend/"
+  },
+  "amazon-polly": {
+    "how": "Submit text and select a supported voice configuration to produce synthesized speech.",
+    "example": "An accessibility application reads written articles aloud.",
+    "pitfall": "Polly converts text to speech; Transcribe converts speech to text.",
+    "exam": "Text-to-speech or generated voice narration indicates Polly.",
+    "reference": "https://docs.aws.amazon.com/polly/"
+  },
+  "amazon-transcribe": {
+    "how": "Provide audio or a supported audio stream and obtain a transcript.",
+    "example": "A contact center converts recorded conversations into text for review.",
+    "pitfall": "Transcribe creates text from speech; Translate converts text between languages.",
+    "exam": "Speech-to-text and automatic transcription point to Transcribe.",
+    "reference": "https://docs.aws.amazon.com/transcribe/"
+  },
+  "amazon-translate": {
+    "how": "Provide text and a target language to perform supported machine translation.",
+    "example": "An e-commerce site translates product descriptions into another language.",
+    "pitfall": "Translation changes language; transcription changes spoken audio into text.",
+    "exam": "Machine translation or multilingual content localization points to Translate.",
+    "reference": "https://docs.aws.amazon.com/translate/"
+  },
+  "amazon-textract": {
+    "how": "Send supported documents to extract text, forms, tables or other supported structures.",
+    "example": "An accounting application pulls invoice fields from scanned documents.",
+    "pitfall": "Textract specializes in document information; Rekognition analyzes general visual media.",
+    "exam": "OCR and structured extraction from forms or invoices point to Textract.",
+    "reference": "https://docs.aws.amazon.com/textract/"
+  },
+  "amazon-lex": {
+    "how": "Define conversational intents, slots and fulfillment integrations for text or voice interactions.",
+    "example": "A chatbot asks a customer for an order number and invokes a backend to retrieve status.",
+    "pitfall": "Lex builds conversational interfaces; Polly only synthesizes speech.",
+    "exam": "Chatbots, conversational intent recognition and voice interfaces point to Lex.",
+    "reference": "https://docs.aws.amazon.com/lex/"
+  },
+  "aws-migration-hub": {
+    "how": "Use migration tracking capabilities to view supported migration progress across tools and applications.",
+    "example": "A migration program tracks which servers and applications have completed their move.",
+    "pitfall": "Tracking migration progress differs from replicating servers or database data.",
+    "exam": "Central migration visibility points to Migration Hub; check current AWS service availability before starting a project.",
+    "reference": "https://docs.aws.amazon.com/migrationhub/"
+  },
+  "aws-application-migration-service": {
+    "how": "Replicate supported source servers into AWS, test launch and perform a planned cutover to target compute.",
+    "example": "A company replicates a legacy physical server and tests its EC2 launch before migration.",
+    "pitfall": "This migrates server workloads; DMS focuses on database migration and replication.",
+    "exam": "Automated server replication and lift-and-shift migration point to Application Migration Service.",
+    "reference": "https://docs.aws.amazon.com/mgn/"
+  },
+  "aws-database-migration-service": {
+    "how": "Configure source and target endpoints and a migration or replication task to transfer database data.",
+    "example": "A company migrates an operational database to a target database while minimizing interruption using supported replication.",
+    "pitfall": "Changing database engines may also require schema conversion and application compatibility work.",
+    "exam": "Database migration and ongoing data replication point to DMS.",
+    "reference": "https://docs.aws.amazon.com/dms/"
+  },
+  "aws-datasync": {
+    "how": "Configure supported source and destination storage locations and run transfer tasks, often using an agent for on-premises storage.",
+    "example": "A team copies a large local file share into S3 on a scheduled basis.",
+    "pitfall": "DataSync moves data; Storage Gateway integrates ongoing local storage workflows.",
+    "exam": "Automated bulk transfers between storage locations point to DataSync.",
+    "reference": "https://docs.aws.amazon.com/datasync/"
+  },
+  "aws-transfer-family": {
+    "how": "Create a managed file transfer endpoint with supported protocols, authenticate users and connect the endpoint to supported storage.",
+    "example": "An external partner sends nightly files over SFTP into an S3 bucket.",
+    "pitfall": "Transfer Family exposes file transfer protocols; DataSync orchestrates transfers between locations.",
+    "exam": "Managed SFTP, FTPS or FTP endpoints for exchanging files point to Transfer Family.",
+    "reference": "https://docs.aws.amazon.com/transfer/"
+  },
+  "aws-budgets": {
+    "how": "Set cost or usage targets and configure alerts based on actual or forecasted values; supported actions may be configured separately.",
+    "example": "A project owner gets an alert when forecast monthly spend crosses a defined limit.",
+    "pitfall": "A budget alert alone does not guarantee spending is automatically stopped.",
+    "exam": "Proactive threshold alerts and budget monitoring indicate AWS Budgets.",
+    "reference": "https://docs.aws.amazon.com/cost-management/"
+  },
+  "aws-cost-explorer": {
+    "how": "Filter and group historical cost and usage data, and explore supported forecasts and recommendations.",
+    "example": "A finance analyst compares monthly spend by AWS service and identifies the source of an increase.",
+    "pitfall": "Cost Explorer analyzes actual or forecast spend; Pricing Calculator estimates a planned configuration.",
+    "exam": "Historical cost trends and forecasts indicate Cost Explorer.",
+    "reference": "https://docs.aws.amazon.com/cost-management/"
+  },
+  "aws-pricing-calculator": {
+    "how": "Enter planned resource configurations and usage assumptions to produce an estimated cost.",
+    "example": "An architect estimates monthly compute, storage and transfer for a proposed web application.",
+    "pitfall": "Estimates depend on assumptions and are not invoices or guaranteed final charges.",
+    "exam": "Pre-deployment architecture estimates indicate AWS Pricing Calculator.",
+    "reference": "https://docs.aws.amazon.com/pricing-calculator/"
+  },
+  "aws-cost-and-usage-reports": {
+    "how": "Export detailed AWS billing and usage records using configured billing data exports or reporting capabilities.",
+    "example": "A large company imports itemized usage records into its analytics platform for chargeback.",
+    "pitfall": "Detailed exports are different from budget alerts or interactive high-level cost exploration.",
+    "exam": "Granular billing records and external detailed cost analysis indicate CUR/data exports.",
+    "reference": "https://docs.aws.amazon.com/cur/"
+  },
+  "aws-outposts": {
+    "how": "Deploy supported AWS infrastructure in a customer facility and integrate it with an AWS Region.",
+    "example": "A factory runs applications close to local equipment while using supported AWS infrastructure and management capabilities.",
+    "pitfall": "Outposts extends AWS infrastructure locally; Direct Connect only provides dedicated connectivity.",
+    "exam": "AWS infrastructure on customer premises and local latency requirements point to Outposts.",
+    "reference": "https://docs.aws.amazon.com/outposts/"
+  },
+  "amazon-ecr": {
+    "how": "Push versioned container images to repositories, manage repository access and pull images during deployment.",
+    "example": "A CI pipeline builds a Docker image, pushes it to ECR and ECS retrieves it to launch tasks.",
+    "pitfall": "ECR stores images; ECS and EKS orchestrate running containers.",
+    "exam": "Container image registry and image lifecycle management point to ECR.",
+    "reference": "https://docs.aws.amazon.com/ecr/"
+  },
+  "amazon-opensearch-service": {
+    "how": "Ingest and index searchable records, then query and visualize them using supported search and analytics capabilities.",
+    "example": "An operations team searches application logs by error type and time period.",
+    "pitfall": "OpenSearch is a search and analytics engine, not a relational transactional database.",
+    "exam": "Full-text search and indexed log analytics point to OpenSearch Service.",
+    "reference": "https://docs.aws.amazon.com/opensearch-service/"
+  },
+  "aws-compute-optimizer": {
+    "how": "Analyze supported resource utilization metrics and generate resource configuration recommendations.",
+    "example": "A team reviews an EC2 recommendation to identify a smaller instance suited to its observed demand.",
+    "pitfall": "Recommendations need workload validation and do not automatically resize all resources.",
+    "exam": "Utilization-based compute rightsizing recommendations point to Compute Optimizer.",
+    "reference": "https://docs.aws.amazon.com/compute-optimizer/"
+  },
+  "aws-license-manager": {
+    "how": "Define license rules and track eligible software license usage across supported resources.",
+    "example": "An enterprise tracks bring-your-own-license usage against agreed entitlement limits.",
+    "pitfall": "License Manager tracks license usage; the customer must still comply with vendor licensing terms.",
+    "exam": "Central software license tracking and BYOL management point to License Manager.",
+    "reference": "https://docs.aws.amazon.com/license-manager/"
+  },
+  "aws-well-architected-tool": {
+    "how": "Define a workload and review it against applicable lenses and questions, recording improvement opportunities.",
+    "example": "An architecture team reviews security, reliability, cost and other pillar practices before launch.",
+    "pitfall": "The tool supports a structured review; it does not automatically remediate risks.",
+    "exam": "Assessing architecture against Well-Architected best practices points to the Well-Architected Tool.",
+    "reference": "https://docs.aws.amazon.com/wellarchitected/"
+  },
+  "aws-service-quotas": {
+    "how": "Inspect supported account and regional service quotas and request increases where eligible.",
+    "example": "A team checks its EC2 quota and requests an increase before a launch requiring more capacity.",
+    "pitfall": "Increasing a quota does not reserve resources or guarantee physical capacity.",
+    "exam": "Service limits, viewing quotas and requesting increases point to Service Quotas.",
+    "reference": "https://docs.aws.amazon.com/servicequotas/"
+  },
+  "aws-management-console": {
+    "how": "Sign in with an authorized identity and use the browser-based service interfaces to inspect or configure resources.",
+    "example": "A new learner opens the S3 console to inspect buckets and their settings.",
+    "pitfall": "The console is an access interface; IAM controls which actions are available.",
+    "exam": "Browser-based management of AWS resources points to the Management Console.",
+    "reference": "https://docs.aws.amazon.com/console/"
+  },
+  "aws-cli": {
+    "how": "Configure an authorized identity and use commands that call AWS APIs from a terminal or script.",
+    "example": "An operator scripts a repeated S3 listing and transfer operation.",
+    "pitfall": "The CLI does not bypass IAM permissions; SDKs provide programmatic access from applications.",
+    "exam": "Command-line automation and scripting of AWS operations point to AWS CLI.",
+    "reference": "https://docs.aws.amazon.com/cli/"
+  },
+  "aws-codebuild": {
+    "how": "Configure a build project and build instructions. A managed environment runs compilation, tests and other specified build steps.",
+    "example": "A code change triggers a build that compiles a web app and publishes its build artifact.",
+    "pitfall": "CodeBuild performs build jobs; CodePipeline coordinates release stages.",
+    "exam": "Managed compilation, testing and build artifacts point to CodeBuild.",
+    "reference": "https://docs.aws.amazon.com/codebuild/"
+  },
+  "aws-codepipeline": {
+    "how": "Define pipeline stages and integrations that move a software change through source, build, approval and deployment actions.",
+    "example": "A new repository commit triggers build and test stages and then a deployment.",
+    "pitfall": "CodePipeline orchestrates the release; CodeBuild can execute its build stage.",
+    "exam": "Continuous delivery orchestration across stages points to CodePipeline.",
+    "reference": "https://docs.aws.amazon.com/codepipeline/"
+  },
+  "aws-x-ray": {
+    "how": "Instrument supported applications or integrations to collect traces of requests across components.",
+    "example": "A team follows a slow request through an API, function and database to locate latency.",
+    "pitfall": "CloudWatch summarizes metrics and logs; tracing follows individual distributed request paths.",
+    "exam": "Distributed tracing and identifying latency across service calls point to X-Ray capabilities.",
+    "reference": "https://docs.aws.amazon.com/xray/"
+  },
+  "aws-privatelink": {
+    "how": "Create supported VPC endpoints to connect privately to compatible AWS or endpoint services.",
+    "example": "An application in a private VPC accesses a service through a private endpoint without a public internet path.",
+    "pitfall": "PrivateLink provides service-level connectivity; Transit Gateway connects networks for broader routing.",
+    "exam": "Private service access using VPC interface endpoints points to PrivateLink.",
+    "reference": "https://docs.aws.amazon.com/vpc/"
+  },
+  "aws-cloudhsm": {
+    "how": "Provision dedicated hardware security module capacity and manage cryptographic operations and relevant access.",
+    "example": "A regulated application requires dedicated HSMs and customer-controlled cryptographic operations.",
+    "pitfall": "CloudHSM offers dedicated hardware control; KMS offers managed key service integrations.",
+    "exam": "Dedicated hardware security modules or specialized key-control requirements point to CloudHSM.",
+    "reference": "https://docs.aws.amazon.com/cloudhsm/"
+  },
+  "aws-firewall-manager": {
+    "how": "Configure centrally administered security policies and apply them to supported resources across organization accounts.",
+    "example": "A security team distributes common web ACL protections across many AWS accounts.",
+    "pitfall": "Firewall Manager coordinates supported policies; WAF evaluates HTTP requests on protected resources.",
+    "exam": "Centralized firewall policy management across accounts points to Firewall Manager.",
+    "reference": "https://docs.aws.amazon.com/fms/"
+  },
+  "aws-resource-access-manager": {
+    "how": "Create resource shares for supported resource types and authorized accounts or organizational units.",
+    "example": "A network team shares subnets so other accounts can deploy supported workloads in them.",
+    "pitfall": "Sharing resources does not merge accounts or automatically grant arbitrary permissions.",
+    "exam": "Cross-account sharing of supported AWS resources points to RAM.",
+    "reference": "https://docs.aws.amazon.com/ram/"
+  },
+  "amazon-detective": {
+    "how": "Use supported security data and relationships to investigate suspicious findings and understand context.",
+    "example": "An investigator explores which API calls and identities relate to an unusual security finding.",
+    "pitfall": "GuardDuty detects threats; Detective assists investigations using available security activity context.",
+    "exam": "Investigating relationships and root causes of security findings points to Detective.",
+    "reference": "https://docs.aws.amazon.com/detective/"
+  },
+  "aws-application-discovery-service": {
+    "how": "Collect available inventory and utilization information about existing servers for migration planning.",
+    "example": "A migration team records server characteristics and dependencies before selecting strategies.",
+    "pitfall": "Discovery informs migration planning; Application Migration Service replicates and moves servers.",
+    "exam": "Existing environment discovery and migration inventory point to Application Discovery Service; verify current service availability.",
+    "reference": "https://docs.aws.amazon.com/application-discovery/"
+  },
+  "aws-elastic-disaster-recovery": {
+    "how": "Replicate supported source workloads into AWS and use recovery launch settings to restore servers during a disruption.",
+    "example": "A business replicates its critical servers and rehearses launching recovery instances in AWS.",
+    "pitfall": "Recovery replication is different from merely storing static backups or planning a permanent migration.",
+    "exam": "Continuous server replication for disaster recovery and recovery launches point to Elastic Disaster Recovery.",
+    "reference": "https://docs.aws.amazon.com/drs/"
+  },
+  "amazon-simple-email-service": {
+    "how": "Configure sender identities, sending permissions and application integration to deliver supported email messages.",
+    "example": "An online retailer sends order confirmations and password-reset emails programmatically.",
+    "pitfall": "SES is an email delivery service, not a hosted employee inbox application.",
+    "exam": "Transactional email sending and programmatic email integration indicate SES.",
+    "reference": "https://docs.aws.amazon.com/ses/"
+  },
+  "amazon-connect": {
+    "how": "Configure a cloud contact center with queues, contact flows and agent interfaces.",
+    "example": "A customer support team routes incoming calls to the appropriate agents and collects service metrics.",
+    "pitfall": "Connect provides contact center capabilities; Lex can power conversational interactions within suitable flows.",
+    "exam": "Cloud-based customer contact centers and agent routing point to Amazon Connect.",
+    "reference": "https://docs.aws.amazon.com/connect/"
+  },
+  "aws-iot-core": {
+    "how": "Register or authorize connected devices and exchange supported messages with cloud applications through IoT Core.",
+    "example": "A sensor fleet sends measurements to AWS for processing and alerts.",
+    "pitfall": "IoT Core connects devices and messages; streaming and storage services may process and retain the data afterward.",
+    "exam": "Secure device connectivity, MQTT messaging and IoT telemetry point to IoT Core.",
+    "reference": "https://docs.aws.amazon.com/iot/"
+  },
+  "aws-amplify": {
+    "how": "Use supported Amplify tooling and hosting workflows to build and deploy web or mobile application capabilities.",
+    "example": "A frontend developer connects a source repository to hosting and deploys a web application after changes.",
+    "pitfall": "Amplify supports application development and hosting; EC2 offers virtual machine control.",
+    "exam": "Frontend web/mobile development and managed hosting workflows point to Amplify.",
+    "reference": "https://docs.aws.amazon.com/amplify/"
+  },
+  "amazon-workspaces": {
+    "how": "Provision managed virtual desktops for authorized users and configure access to the required applications.",
+    "example": "Remote staff connect to virtual desktops from their devices while IT manages the desktop environment.",
+    "pitfall": "A managed virtual desktop is different from a web server or generic application hosting.",
+    "exam": "Desktop-as-a-service and remote employee desktops point to WorkSpaces.",
+    "reference": "https://docs.aws.amazon.com/workspaces/"
+  },
+  "aws-marketplace": {
+    "how": "Find a listing, review its license and pricing terms, subscribe or purchase using the available procurement workflow, then deploy or access the product in its supported format.",
+    "example": "A security team purchases a vendor firewall appliance from Marketplace and launches the supported image in its AWS account.",
+    "pitfall": "Marketplace purchases may have separate product charges in addition to the AWS infrastructure consumed by the product.",
+    "exam": "Third-party software procurement, preconfigured vendor images and software subscriptions point to AWS Marketplace.",
+    "reference": "https://docs.aws.amazon.com/marketplace/latest/buyerguide/what-is-marketplace.html"
+  },
+  "amazon-appstream-2-0": {
+    "how": "Administrators prepare application images and configure streaming capacity and user access. Users launch remote applications and receive the rendered interface on their devices. The service documentation now uses the name Amazon WorkSpaces Applications.",
+    "example": "A university streams a specialized desktop design application to students using supported devices, without installing it on every student's machine.",
+    "pitfall": "Application streaming differs from provisioning a persistent virtual desktop and from hosting a website.",
+    "exam": "Streaming an existing desktop application to remote users points to AppStream 2.0, also known as WorkSpaces Applications.",
+    "reference": "https://docs.aws.amazon.com/appstream2/latest/developerguide/what-is-features.html"
+  },
+  "amazon-workspaces-secure-browser": {
+    "how": "Existing customers configure a web portal, identity access and browser policies. The browser runs on AWS and streams its rendered interface to the user. AWS documentation states that the service closed to new customers on October 29, 2026.",
+    "example": "An existing customer provides contractors with remote browser access to internal web applications and configures controls for file transfer and clipboard use.",
+    "pitfall": "Isolated browser access differs from a full virtual desktop or a network-level VPN. Check current availability and alternatives before implementation.",
+    "exam": "Isolating browser workloads and providing controlled web application access are the historical Secure Browser use cases listed in the exam guide.",
+    "reference": "https://docs.aws.amazon.com/workspaces-web/latest/adminguide/"
+  },
+  "amazon-q": {
+    "how": "Use the relevant Amazon Q assistant for the task. For example, Amazon Q Developer helps developers understand, build and operate applications through supported conversational and development integrations.",
+    "example": "A developer asks Q Developer to explain AWS code and suggest a way to resolve an application development issue, then reviews the result.",
+    "pitfall": "An assistant provides suggestions and can perform supported tasks, but generated content still requires appropriate verification and access controls.",
+    "exam": "Recognize Amazon Q as an AI assistant; Bedrock supplies foundation model APIs for building custom generative AI applications.",
+    "reference": "https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/what-is.html"
+  },
+  "aws-auto-scaling": {
+    "how": "Identify scalable resources and configure suitable service-specific scaling policies or supported scaling plans. Demand signals and targets determine when capacity should change.",
+    "example": "An application needs to adjust compute or database read capacity as request volume changes. The team configures suitable scaling targets for each supported resource.",
+    "pitfall": "EC2 Auto Scaling specifically manages EC2 groups; a load balancer distributes requests and does not directly set desired group capacity.",
+    "exam": "Matching supported resource capacity to demand points to auto scaling. Check the service's scaling options and current scaling-plan availability.",
+    "reference": "https://docs.aws.amazon.com/autoscaling/"
+  },
+  "migration-evaluator": {
+    "how": "Collect or import infrastructure and utilization information, then model migration scenarios and estimated AWS costs to help stakeholders evaluate the business case.",
+    "example": "A company considering moving its data center compares expected cloud costs with its existing server estate before committing to a migration.",
+    "pitfall": "A cost assessment supports planning; it does not replicate servers, convert schemas or carry out the migration.",
+    "exam": "Pre-migration business case and infrastructure cost modeling point to Migration Evaluator.",
+    "reference": "https://docs.aws.amazon.com/prescriptive-guidance/latest/migration-tools/business-case-migration-evaluator.html"
+  },
+  "aws-schema-conversion-tool": {
+    "how": "Connect to supported source and target database engines, assess the schema and convert compatible objects. Review items needing manual changes before migrating and validating data.",
+    "example": "A migration team evaluates converting a source relational database schema to Aurora PostgreSQL and reviews objects that cannot be converted automatically.",
+    "pitfall": "Schema conversion is not the same as copying database rows or continuously replicating changes; DMS and other migration tools can address data movement.",
+    "exam": "Heterogeneous database migration involving schema compatibility points to AWS SCT.",
+    "reference": "https://docs.aws.amazon.com/SchemaConversionTool/latest/userguide/CHAP_Welcome.html"
+  },
+  "aws-client-vpn": {
+    "how": "Create a Client VPN endpoint, configure authentication, authorization and routes, and provide users with supported client settings. Connected users can reach permitted network destinations.",
+    "example": "A remote employee uses a VPN client to access a private application running in an AWS VPC.",
+    "pitfall": "Client VPN connects individual remote clients; Site-to-Site VPN connects networks using gateway tunnels.",
+    "exam": "Remote employee VPN access to private AWS resources points to Client VPN.",
+    "reference": "https://docs.aws.amazon.com/vpn/latest/clientvpn-admin/what-is.html"
+  },
+  "aws-directory-service": {
+    "how": "Select an appropriate directory option, configure networking and access, then integrate applications that need directory-based users and groups or connect to an existing directory.",
+    "example": "An enterprise joins compatible Windows workloads on AWS to a managed Microsoft Active Directory deployment.",
+    "pitfall": "Directory Service addresses directory integration; IAM policies control access to AWS APIs and resources.",
+    "exam": "Microsoft Active Directory, domain-based identity and compatible directory-dependent applications point to Directory Service.",
+    "reference": "https://docs.aws.amazon.com/directoryservice/latest/admin-guide/what_is.html"
+  },
+  "amazon-s3-glacier": {
+    "how": "Select Glacier Instant Retrieval, Flexible Retrieval or Deep Archive according to retrieval requirements. Objects in the latter two generally need a restore request before direct access.",
+    "example": "A company keeps long-term compliance archives in S3 Glacier Deep Archive because retrieval can wait, while keeping frequently requested reports in a more suitable class.",
+    "pitfall": "Glacier Instant Retrieval supports low-latency access; other Glacier classes trade retrieval time and charges for archival storage economics. The legacy vault-based Glacier service is separate.",
+    "exam": "Long-term retention, rare access and acceptable restore delays point to an appropriate S3 Glacier class.",
+    "reference": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/glacier-storage-classes.html"
+  }
+}

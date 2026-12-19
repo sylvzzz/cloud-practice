@@ -1,0 +1,59 @@
+cloud-concepts|Cloud computing|Access IT resources on demand over a network|Provision computing without purchasing physical servers
+cloud-concepts|Elasticity|Adjust capacity automatically as demand rises and falls|Release unused resources after a traffic spike
+cloud-concepts|Horizontal scaling|Increase capacity by adding more resources|Add servers behind a load balancer
+cloud-concepts|Vertical scaling|Increase capacity of an individual resource|Resize a virtual machine to more memory
+cloud-concepts|High availability|Reduce downtime through redundant deployment|Use multiple Availability Zones to survive an outage
+cloud-concepts|Fault tolerance|Continue functioning despite component failure|Use redundant components to prevent interruption
+cloud-concepts|Disaster recovery|Restore workloads following a disruptive event|Recover from backups in another Region
+cloud-concepts|Agility|Deliver and experiment quickly through rapid provisioning|Create a test environment in minutes
+cloud-concepts|Economies of scale|Shared provider purchasing power can reduce unit costs|Benefit from provider-wide infrastructure efficiency
+cloud-concepts|CapEx|Upfront investment in long-lived assets|Purchase physical servers for a data center
+cloud-concepts|OpEx|Ongoing operating expenditure|Pay recurring cloud consumption charges
+cloud-concepts|IaaS|Rent infrastructure while controlling operating systems and applications|Run a customized virtual machine
+cloud-concepts|PaaS|Use a managed application platform|Deploy code without assembling underlying infrastructure
+cloud-concepts|SaaS|Use a complete provider-managed application|Access hosted email through a browser
+cloud-concepts|Public cloud|Use infrastructure offered to multiple customers by a cloud provider|Deploy an application in AWS
+cloud-concepts|Private cloud|Cloud infrastructure dedicated to one organization|Operate a private cloud for internal workloads
+cloud-concepts|Hybrid cloud|Combine cloud and on-premises environments|Keep a local application connected to cloud storage
+cloud-concepts|Operational excellence|Improve operations through monitoring and continuous improvement|Automate repeatable deployment procedures
+cloud-concepts|Security pillar|Protect information systems and assets|Apply identity controls and data protection
+cloud-concepts|Reliability pillar|Recover and consistently perform expected functions|Test recovery from failed components
+cloud-concepts|Performance efficiency|Use computing resources efficiently for requirements|Select an appropriate processor and instance type
+cloud-concepts|Cost optimization|Deliver business value while minimizing unnecessary expense|Remove idle resources
+cloud-concepts|Sustainability|Minimize environmental impact of workloads|Improve resource utilization and reduce waste
+cloud-concepts|AWS Cloud Adoption Framework|Coordinate organizational cloud transformation across six perspectives|Align business, people, governance, platform, security and operations
+cloud-concepts|Rehost|Move a workload with minimal changes|Lift and shift a server to EC2
+cloud-concepts|Replatform|Make limited optimizations during migration|Move a self-hosted database to a managed database
+cloud-concepts|Refactor|Redesign an application to exploit cloud capabilities|Replace a monolithic architecture with serverless components
+cloud-concepts|Retain|Keep a workload in its current environment|Leave a specialized system on premises for now
+cloud-concepts|Retire|Decommission an unnecessary workload|Remove an unused legacy application
+cloud-concepts|Repurchase|Replace an application with a different product|Move a local CRM to a SaaS offering
+cloud-concepts|Relocate|Move infrastructure without redesigning applications|Transfer a virtualization environment as a whole
+security|Shared responsibility model|AWS secures cloud infrastructure while customers secure their workloads according to service type|Distinguish physical data center security from customer access control
+security|Least privilege|Grant only permissions needed for a task|Allow a role to read one bucket
+security|MFA|Require an additional authentication factor|Protect account sign-in with a security key
+security|Root user|Highly privileged identity created with the account|Reserve root access for tasks requiring root credentials
+security|IAM user|Identity with a unique account principal|Identify an individual IAM principal
+security|IAM group|Collection of IAM users for shared permissions|Assign common permissions to a set of users
+security|IAM role|Assumable identity with temporary credentials|Allow an EC2 application to access S3
+security|IAM policy|Document defining permissions|Specify permitted AWS actions and resources
+security|Encryption at rest|Protect stored data with encryption|Encrypt database storage volumes
+security|Encryption in transit|Protect data moving over a network|Use TLS for a web connection
+security|Governance|Establish controls for consistent resource management|Enforce account-wide policies
+security|Compliance|Meet applicable regulatory and contractual requirements|Gather audit evidence for an assessment
+technology|Region|Separate geographic area containing multiple Availability Zones|Choose a location based on latency and data residency
+technology|Availability Zone|Isolated infrastructure location within a Region|Spread application instances across failure domains
+technology|Edge location|Network point near users for delivery and other edge services|Cache web assets close to viewers
+technology|Infrastructure as code|Define infrastructure in versioned templates|Deploy identical environments automatically
+technology|Serverless|Use services with infrastructure management abstracted by the provider|Execute functions without managing servers
+technology|Containers|Package application code and dependencies in portable units|Run the same container image in different environments
+billing|Pay-as-you-go|Pay for consumption according to service pricing|Avoid buying capacity before using it
+billing|On-Demand Instances|Purchase EC2 capacity without a long-term usage commitment|Run an unpredictable short-lived workload
+billing|Reserved Instances|Receive EC2 pricing benefits for eligible committed usage|Reduce cost of consistent instance usage
+billing|Savings Plans|Commit to an hourly amount of eligible compute usage|Reduce cost while allowing supported usage flexibility
+billing|Spot Instances|Use spare EC2 capacity that can be interrupted|Run fault-tolerant batch processing
+billing|Dedicated Hosts|Allocate physical servers dedicated to one customer|Support eligible server-bound software licensing
+billing|AWS Free Tier|Eligible free offers subject to account and offer terms|Experiment within applicable free allowances
+billing|Consolidated billing|Combine billing across member accounts|Receive one organizational bill
+billing|AWS Support plans|Choose technical support coverage according to business needs|Obtain appropriate support for production workloads
+billing|Rightsizing|Match resource capacity to actual requirements|Replace an over-provisioned instance with a smaller one
