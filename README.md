@@ -1,6 +1,6 @@
 # AWS Cloud Practice
 
-A local, frontend-only CLF-C02 learning platform. React, TypeScript, Vite, Tailwind, Lucide and Recharts.
+A local, frontend-only learning platform to train for the AWS Cloud Particioner certification. React, TypeScript, Vite, Tailwind, Lucide and Recharts.
 
 ## Getting started
 
