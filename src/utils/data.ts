@@ -1,3 +1,5 @@
+import {pairedQuestions} from './scenarios';
+import {decisions} from './decisions';
 import { courseQuestions } from './course';
 import type { Language } from "./language";
 import architectures from "../data/architectures.json";
@@ -11,7 +13,8 @@ import security from "../data/questions/security.json";
 import technology from "../data/questions/technology.json";
 import services from "../data/services.json";
 export { architectures, comparisons, concepts, domains, flashcards, services };
-export const questions = [...cloud, ...security, ...technology, ...billing, ...courseQuestions];
+const examBank = [...cloud, ...security, ...technology, ...billing, ...courseQuestions,...pairedQuestions];
+export const questions = [...examBank,...decisions];
 export type Question = (typeof questions)[number];
 const questionById = new Map(questions.map((q) => [q.id, q]));
 export type Concept = (typeof concepts)[number];
@@ -151,14 +154,14 @@ function examSelection(pool: Question[], size: number, history: Attempt[]) {
 export function makeExam(h: Attempt[], simulate = true): Exam {
   const scored = domains.flatMap((d, i) =>
     examSelection(
-      questions.filter((q) => q.domain === d.id),
+      examBank.filter((q) => q.domain === d.id),
       [12, 15, 17, 6][i],
       h,
     ),
   );
   const extra = domains.flatMap((d, i) =>
     examSelection(
-      questions.filter((q) => q.domain === d.id && !scored.includes(q)),
+      examBank.filter((q) => q.domain === d.id && !scored.includes(q)),
       [4, 5, 4, 2][i],
       h,
     ),

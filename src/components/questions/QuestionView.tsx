@@ -1,6 +1,6 @@
 import { useTranslation } from "../../hooks/progress";
 import { Bookmark, CheckCircle2, CircleAlert, Lightbulb } from "lucide-react";
-import { useMemo } from "react";
+import { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { title, useProgress } from "../../hooks/progress";
 import {
@@ -26,6 +26,8 @@ export default function QuestionView({
 }) {
   const t = useTranslation();
   const { p, set } = useProgress();
+  const [removed,remove] = useState<Record<string,string[]>>({});
+  const excluded=removed[q.id]??[];
   const opts = useMemo(() => shuffle(q.options), [q.id]);
   return (
     <div className="card question" key={q.id}>
@@ -65,10 +67,10 @@ export default function QuestionView({
       </p>
       <div className="options">
         {opts.map((o) => (
+          <div className="choice-row" key={o.id}>
           <label
-            key={o.id}
             className={
-              "option " +
+              "option " + (!feedback && excluded.includes(o.id) ? "excluded " : "") +
               (answer.includes(o.id) ? "chosen " : "") +
               (feedback
                 ? q.correctAnswers.includes(o.id)
@@ -81,7 +83,7 @@ export default function QuestionView({
           >
             <input
               disabled={
-                feedback ||
+                feedback || excluded.includes(o.id) ||
                 (q.type === "multiple" &&
                   !answer.includes(o.id) &&
                   answer.length >= q.requiredSelections)
@@ -122,6 +124,13 @@ export default function QuestionView({
                 />
               )}
           </label>
+          {!feedback && <button className="eliminate" disabled={answer.includes(o.id)}
+            aria-pressed={excluded.includes(o.id)}
+            aria-label={(p.language==="pt"?"Riscar ou repor ":"Strike or restore ")+t(o.text)}
+            onClick={()=>remove({...removed,[q.id]:excluded.includes(o.id)?excluded.filter(id=>id!==o.id):[...excluded,o.id]})}>
+            {excluded.includes(o.id)?(p.language==="pt"?"Repor":"Undo"):(p.language==="pt"?"Riscar":"Strike")}
+          </button>}
+          </div>
         ))}
       </div>
       {feedback && (

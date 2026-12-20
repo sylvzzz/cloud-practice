@@ -1,3 +1,4 @@
+import Decision from './Decision';
 import {courseQuestions} from '../../utils/course';
 import { useTranslation } from "../../hooks/progress";
 import {
@@ -142,6 +143,7 @@ export default function Lesson({
           <p>{t(detail.pitfall)}</p>
         </section>
       </div>
+      <Decision key={concept.id} id={concept.id} />
       <section className="card lesson-section exam-focus">
         <h2>
           <Target size={23} /> {t("How to recognize it on the exam")}

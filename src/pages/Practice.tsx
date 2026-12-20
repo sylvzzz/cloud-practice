@@ -1,3 +1,4 @@
+import {pairedQuestions} from '../utils/scenarios';
 import {courseQuestions,courseUrl} from '../utils/course';
 import {latestAnswers} from '../utils/readiness';
 import { useTranslation } from "../hooks/progress";
@@ -25,6 +26,7 @@ import {
   questions,
   select,
 } from "../utils/data";
+const courseSession=[...courseQuestions,...pairedQuestions];
 export default function Practice({
   smart = false,
   mode = "",
@@ -55,7 +57,7 @@ export default function Practice({
     (q) =>
       (domain === "all" || q.domain === domain) &&
       (difficulty === "all" || q.difficulty === difficulty) &&
-      (kind === "all" || q.type === kind) &&
+      (kind === "all" || (kind === "decision" ? q.id.startsWith("decision-") : q.type === kind)) &&
       (concept === "all" || q.conceptId === concept) &&
       (filter === "all" ||
         (filter === "new" && !latest.has(q.id)) ||
@@ -212,6 +214,7 @@ export default function Practice({
             />
           </div>
           <QuestionView
+            key={session[index].id}
             q={session[index]}
             answer={answer}
             change={setAnswer}
@@ -244,10 +247,10 @@ export default function Practice({
       ) : (
         <>
           {!mode && !smart && <section className="card readiness study-row">
-            <div><small>CLF-C02 · 12 {p.language==="pt"?"cenários":"scenarios"}</small>
+            <div><small>CLF-C02 · {courseSession.length} {p.language==="pt"?"cenários":"scenarios"}</small>
             <h2>{p.language==="pt"?"Qual é a pista decisiva?":"Which clue matters?"}</h2>
             <a href={courseUrl} target="_blank" rel="noreferrer">{p.language==="pt"?"Ver a aula de Soleyman":"Watch the course by Soleyman"} ↗</a></div>
-            <button className="secondary" onClick={()=>start(courseQuestions)}>{p.language==="pt"?"Treinar a aula":"Practice this course"} →</button>
+            <button className="secondary" onClick={()=>start(courseSession)}>{p.language==="pt"?"Treinar a aula":"Practice this course"} →</button>
           </section>}
           <div className="practice-setup-grid">
             <div className="card setup practice-setup">
@@ -337,6 +340,7 @@ export default function Practice({
                   >
                     {[
                       ["all", "All formats"],
+                      ["decision", p.language==="pt"?"Decisões rápidas":"Quick decisions"],
                       ["single", "Single answer"],
                       ["multiple", "Multiple answers"],
                     ].map(([value, label]) => (

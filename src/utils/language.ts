@@ -1,3 +1,5 @@
+import './scenarios';
+import {decisionText} from './decisions';
 import { courseText } from './course';
 import portuguese from "./pt.json";
 import portugueseContent from "../data/pt-content.json";
@@ -5,7 +7,7 @@ import portugueseContent from "../data/pt-content.json";
 export type Language = "en" | "pt";
 
 const translations: Record<string, string> = {
-  ...courseText, ...portugueseContent,
+  ...decisionText, ...courseText, ...portugueseContent,
   ...portuguese,
 };
 

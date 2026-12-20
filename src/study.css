@@ -1,0 +1,25 @@
+.decision-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:10px;margin:16px 0}
+.decision-grid button,.eliminate {border:1px solid var(--border);border-radius:10px;color:var(--text);background:var(--surface2);padding:14px;text-align:left;line-height:1.45}
+.decision-grid button:hover,.eliminate:hover:not(:disabled) {border-color:var(--accent)}
+.decision-grid .hit {border-color:var(--positive);color:var(--positive)}
+.decision-grid .miss {border-color:var(--negative);color:var(--negative)}
+.decision summary,.decision small {color:var(--accent);cursor:pointer}
+.decision details {margin-top:14px}
+.choice-row {display:flex;align-items:stretch;gap:6px}
+.choice-row .option {flex:1;min-width:0;margin:0;overflow-wrap:anywhere}
+.eliminate {font-size:12px;padding:8px;min-width:54px;text-align:center;color:var(--muted)}
+.eliminate[aria-pressed=true] {color:var(--accent)}
+.option.excluded {text-decoration:line-through;color:var(--muted)}
+.exam-jump,.exam-history {display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.exam-jump .secondary {padding:8px;font-size:12px;flex:1}
+.exam-history,.diagnostic-count,.exam-answer-progress small {font-size:13px;color:var(--muted)}
+.exam-history {border-top:1px solid var(--border);padding-top:14px;align-items:center}
+.exam-history strong {color:var(--text);background:var(--surface2);padding:3px 8px;border-radius:6px}
+.exam-history span:last-child {margin-left:auto}
+.study-domains a {background:var(--surface2);padding:16px;border-radius:12px;border:1px solid transparent}
+.study-domains a:hover {border-color:var(--accent)}
+.study-domains b {font-size:24px;font-variant-numeric:tabular-nums;margin-top:auto}
+.study-domains progress {margin-top:0}
+.study-domains a:nth-child(2) progress {accent-color:#249b80}
+.study-domains a:nth-child(3) progress {accent-color:#6683df}
+.study-domains a:nth-child(4) progress {accent-color:#a07bd3}

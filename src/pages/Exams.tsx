@@ -35,6 +35,8 @@ export default function Exams() {
   const isAnswered = (id: string) =>
     e?.answers[id]?.length === questionById.get(id)?.requiredSelections;
   const answered = e?.ids.filter(isAnswered).length ?? 0;
+  const pt=p.language==="pt";
+  const pending=(e?.ids.length??0)-answered;
   const scored =
     result?.ids.filter((id) => !result.unscored.includes(id)) ?? [];
   const isCorrect = (id: string) =>
@@ -94,6 +96,13 @@ export default function Exams() {
     update({ index });
     window.scrollTo(0, 0);
   };
+  function jump(flagged:boolean){
+    if(!e) return;
+    for(let n=1;n<=e.ids.length;n++){
+      const index=(e.index+n)%e.ids.length;
+      if(flagged?e.flags.includes(e.ids[index]):!isAnswered(e.ids[index])){ goTo(index); return; }
+    }
+  }
   return (
     <>
       <Heading
@@ -117,6 +126,7 @@ export default function Exams() {
                 {answered}
                 {t("/65 answered")}
               </span>
+              {pending>0 && <small>{Math.floor(time/pending)} {pt?"s por pergunta restante":"s per remaining question"}</small>}
               <div className="progress">
                 <div style={{ width: `${(answered / e.ids.length) * 100}%` }} />
               </div>
@@ -144,6 +154,7 @@ export default function Exams() {
                 {t("Question")} {e.index + 1} {t("of")} {e.ids.length}
               </div>
               <QuestionView
+                key={e.start}
                 exam
                 q={questionById.get(e.ids[e.index])!}
                 answer={e.answers[e.ids[e.index]] || []}
@@ -170,6 +181,10 @@ export default function Exams() {
             </div>
             <aside className="card exam-navigation">
               <h3>{t("Question navigator")}</h3>
+              <div className="exam-jump">
+                <button className="secondary" disabled={!pending} onClick={()=>jump(false)}>{pt?"Por concluir":"Incomplete"} · {pending}</button>
+                <button className="secondary" disabled={!e.flags.length} onClick={()=>jump(true)}>{pt?"Marcadas":"Flagged"} · {e.flags.length}</button>
+              </div>
               <div className="navigator">
                 {e.ids.map((id, i) => (
                   <button
@@ -204,7 +219,7 @@ export default function Exams() {
               <button
                 className="secondary"
                 onClick={() => {
-                  if (confirm(t("Finish and score this exam?"))) finish();
+                  if (confirm((pt?"Por concluir":"Incomplete")+" · "+pending+"\n"+(pt?"Marcadas":"Flagged")+" · "+e.flags.length+"\n\n"+t("Finish and score this exam?"))) finish();
                 }}
               >
                 {t("Finish exam")}
