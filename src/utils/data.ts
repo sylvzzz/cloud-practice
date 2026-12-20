@@ -1,3 +1,4 @@
+import { courseQuestions } from './course';
 import type { Language } from "./language";
 import architectures from "../data/architectures.json";
 import comparisons from "../data/comparisons.json";
@@ -10,7 +11,7 @@ import security from "../data/questions/security.json";
 import technology from "../data/questions/technology.json";
 import services from "../data/services.json";
 export { architectures, comparisons, concepts, domains, flashcards, services };
-export const questions = [...cloud, ...security, ...technology, ...billing];
+export const questions = [...cloud, ...security, ...technology, ...billing, ...courseQuestions];
 export type Question = (typeof questions)[number];
 const questionById = new Map(questions.map((q) => [q.id, q]));
 export type Concept = (typeof concepts)[number];

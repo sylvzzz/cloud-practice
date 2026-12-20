@@ -1,3 +1,4 @@
+import {courseQuestions} from '../../utils/course';
 import { useTranslation } from "../../hooks/progress";
 import {
   ArrowRight,
@@ -42,6 +43,7 @@ export default function Lesson({
 }) {
   const t = useTranslation();
   const { p, set } = useProgress();
+  const scenario = courseQuestions.find(q=>q.conceptId===concept.id);
   const detail = lessonDetails[concept.id];
   const completed = p.lessons.includes(concept.id);
   const domain = domains.find((d) => d.id === concept.domain);
@@ -126,6 +128,12 @@ export default function Lesson({
             <Code2 size={22} /> {t("Real-world example")}
           </h2>
           <p>{t(detail.example)}</p>
+          {scenario && <div className="case-study">
+            <strong>{p.language==="pt"?"Cenário da aula":"Course scenario"}</strong>
+            <p>{t(scenario.question)}</p>
+            <details><summary>{p.language==="pt"?"Comparar alternativas":"Compare alternatives"}</summary>
+            {scenario.options.map(o=><p key={o.id}><strong>{t(o.text)}</strong> · {t(o.explanation)}</p>)}</details>
+          </div>}
         </section>
         <section className="card lesson-section">
           <h2>

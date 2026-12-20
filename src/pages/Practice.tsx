@@ -1,3 +1,5 @@
+import {courseQuestions,courseUrl} from '../utils/course';
+import {latestAnswers} from '../utils/readiness';
 import { useTranslation } from "../hooks/progress";
 import {
   ArrowRight,
@@ -36,7 +38,7 @@ export default function Practice({
   const [domain, setDomain] = useState(params.get("domain") || "all"),
     [difficulty, setDifficulty] = useState("all"),
     [kind, setKind] = useState("all"),
-    [filter, setFilter] = useState(mode || "all"),
+    [filter, setFilter] = useState(mode || (params.get("filter")==="new" ? "new" : "all")),
     [concept, setConcept] = useState(params.get("concept") || "all"),
     [size, setSize] = useState(10),
     [session, setSession] = useState<Question[]>([]),
@@ -47,6 +49,8 @@ export default function Practice({
     [history, setHistory] = useState<Attempt[]>([]),
     [started, setStarted] = useState(""),
     [groupBy, setGroupBy] = useState("concept");
+  const latest = latestAnswers(p.attempts);
+  const skipped = session.filter(q=>!history.some(a=>a.id===q.id));
   const pool = questions.filter(
     (q) =>
       (domain === "all" || q.domain === domain) &&
@@ -54,9 +58,9 @@ export default function Practice({
       (kind === "all" || q.type === kind) &&
       (concept === "all" || q.conceptId === concept) &&
       (filter === "all" ||
-        (filter === "new" && !p.attempts.some((a) => a.id === q.id)) ||
+        (filter === "new" && !latest.has(q.id)) ||
         (filter === "wrong" &&
-          p.attempts.some((a) => a.id === q.id && !a.correct)) ||
+          latest.get(q.id)?.correct === false) ||
         (filter === "bookmarks" && p.bookmarks.includes(q.id))),
   );
   const weakConcepts =
@@ -66,11 +70,11 @@ export default function Practice({
   const wrongQuestions =
     !session.length && mode === "wrong"
       ? questions.filter((q) =>
-          p.attempts.some((a) => a.id === q.id && !a.correct),
+          latest.get(q.id)?.correct === false,
         )
       : [];
   function start(override?: Question[]) {
-    setSession(select(override || pool, size, p.attempts, smart));
+    setSession(select(override || pool, override?.length ?? size, p.attempts, smart));
     setIndex(0);
     setAnswer([]);
     setFeedback(false);
@@ -87,7 +91,7 @@ export default function Practice({
       selected: answer,
       date: Date.now(),
       session: started,
-      fresh: !p.attempts.some((a) => a.id === q.id),
+      fresh: !latest.has(q.id),
     };
     set((x) => ({ ...x, attempts: [...x.attempts, attempt] }));
     setHistory((h) => [...h, attempt]);
@@ -159,6 +163,7 @@ export default function Practice({
             </div>
           </div>
           <div className="actions result-actions">
+            {!!skipped.length && <button className="secondary" onClick={()=>start(skipped)}>{p.language==="pt"?"Responder às que saltaste":"Answer skipped questions"} ({skipped.length})</button>}
             {history.some((a) => !a.correct) && (
               <button
                 className="secondary"
@@ -238,6 +243,12 @@ export default function Practice({
         </>
       ) : (
         <>
+          {!mode && !smart && <section className="card readiness study-row">
+            <div><small>CLF-C02 · 12 {p.language==="pt"?"cenários":"scenarios"}</small>
+            <h2>{p.language==="pt"?"Qual é a pista decisiva?":"Which clue matters?"}</h2>
+            <a href={courseUrl} target="_blank" rel="noreferrer">{p.language==="pt"?"Ver a aula de Soleyman":"Watch the course by Soleyman"} ↗</a></div>
+            <button className="secondary" onClick={()=>start(courseQuestions)}>{p.language==="pt"?"Treinar a aula":"Practice this course"} →</button>
+          </section>}
           <div className="practice-setup-grid">
             <div className="card setup practice-setup">
               <h2>{t("Configure your session")}</h2>
@@ -508,7 +519,7 @@ export default function Practice({
                       const unseen = questions.filter(
                         (q) =>
                           q.conceptId === c.id &&
-                          !p.attempts.some((a) => a.id === q.id),
+                          !latest.has(q.id),
                       );
                       setFilter(unseen.length ? "new" : "all");
                       start(

@@ -1,3 +1,4 @@
+import Readiness from '../components/learning/Readiness';
 import { useTranslation, pct, useProgress } from "../hooks/progress";
 import { matchesSearch } from "../utils/language";
 import {
@@ -279,6 +280,7 @@ export default function Dashboard({ stats = false }: { stats?: boolean }) {
           </div>
         </section>
       )}
+      <Readiness />
       <div className="stats-grid dashboard-metrics">
         {metrics.map(
           ({ label, value, detail, icon: Icon, color, progress, unit }) => (
